@@ -40,7 +40,7 @@ fixed in the skill, never in the test.
 
 | ID | Amendment | Reason |
 |---|---|---|
-| A-02 | **Order of release.** O1 to O6 run on the release candidate `npfdo-mint-0.1.1-rc1.zip`, installed byte-identical to the candidate (SHA-256 recorded here and checked on the author's machine). The GitHub release is made only after acceptance, with exactly these bytes as its asset, and the served asset's SHA-256 is checked against the candidate's | A release asset is immutable; an unaccepted version must not become one. Byte identity is still checked twice (candidate installed; release served) |
+| A-02 | **Order of release.** O1 to O6 run on a release candidate (`npfdo-mint-0.1.1-rcN.zip`; rc2 after fix A-04), installed byte-identical to the candidate (SHA-256 recorded here and checked on the author's machine). The GitHub release is made only after acceptance, with exactly these bytes as its asset, and the served asset's SHA-256 is checked against the candidate's | A release asset is immutable; an unaccepted version must not become one. Byte identity is still checked twice (candidate installed; release served) |
 | A-03 | **O4 extended.** `check-template` on the unsigned assertion template v0.2 (#13) against the assertion meta-template it names: COMPLIES. A variant of #4 made from #13 and #12: COMPLIES in the assertion and in the pubinfo | #13 was drafted after the list was written; the test is added, none is relaxed |
 
 ## Acceptance
