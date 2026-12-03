@@ -36,8 +36,14 @@ fixed in the skill, never in the test.
 | O5 | Skill-alone dry run: a fresh session with only the skill and the request "describe the file `<a public OSF file>` as an np-FDO example record" reaches the gate command: search (step 0), elicitation of every declaration, shape validation CONFORMANT, `udtime`, signing **on the author's instruction**, `signedBy` equal to the declared ORCID, `check -v` clean, `check --network` exit 0. The signed file is then deleted, never published | all steps; number and kind of interventions recorded |
 | O6 | Supersession dry run on the example record #4: chain head resolved; draft re-introduces the same IRI with `npx:supersedes`; same-key check passes on the author's key; signed file deleted, never published | as stated |
 
+## Amendments registered before the online run (P08/R08, 2 December 2026)
+
+| ID | Amendment | Reason |
+|---|---|---|
+| A-02 | **Order of release.** O1 to O6 run on the release candidate `npfdo-mint-0.1.1-rc1.zip`, installed byte-identical to the candidate (SHA-256 recorded here and checked on the author's machine). The GitHub release is made only after acceptance, with exactly these bytes as its asset, and the served asset's SHA-256 is checked against the candidate's | A release asset is immutable; an unaccepted version must not become one. Byte identity is still checked twice (candidate installed; release served) |
+| A-03 | **O4 extended.** `check-template` on the unsigned assertion template v0.2 (#13) against the assertion meta-template it names: COMPLIES. A variant of #4 made from #13 and #12: COMPLIES in the assertion and in the pubinfo | #13 was drafted after the list was written; the test is added, none is relaxed |
+
 ## Acceptance
 
 v0.1.1 is accepted when S1 to S8 and O1 to O6 pass. The result is recorded in
-`ACCEPTANCE_v0_1_1.md` (date, versions, each test's output or its reference). The first minting
-round (#3 republished to the test registry; #12 and #13 to test, then live) follows acceptance.
+`ACCEPTANCE_v0_1_1.md` (date, versions, each test's output or its reference). After acceptance the release is made (A-02); the first minting round (#3 republished to the test registry; #12 and #13 to test, then live) follows it.
