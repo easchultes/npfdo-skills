@@ -1,0 +1,4 @@
+[main] INFO org.nanopub.extra.server.NanopubServerUtils - Using 3 registry instance(s): 3 bootstrap + 3 discovered
+COMPLIES: http://purl.org/nanopub/temp/npfdo-pubinfo-v02/
+Summary: 1 checked; 1 comply; 0 do not comply
+exit 0

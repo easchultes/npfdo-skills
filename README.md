@@ -40,7 +40,7 @@ skills/npfdo-mint/
   reference/shapes/            root, term-record and operation-definition shapes, with SHA256SUMS
   scripts/npfdo_validate.py    the shape harness of np-FDO core §6 (rdflib, pyshacl)
 CHANGELOG.md                   changes with their sources
-acceptance/                    acceptance record, regression script, Chat D source extract
+acceptance/                    acceptance record, evidence (block outputs), regression script, Chat D source extract
 ```
 
 ## Install

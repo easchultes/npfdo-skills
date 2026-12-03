@@ -1,0 +1,3 @@
+CONFORMANT      violations=0 warnings=0  5v2-RAuMVooxAx5HODlj7jCjP1RyA_I-spO5f9hdHoQxXFrJQ.trig
+CONFORMANT      violations=0 warnings=0  6v2-RAMYZAjX-E2HEj_3a9OgssY_l4xotscCfs76Ee1TedVmI.trig
+CONFORMANT      violations=0 warnings=0  7v2-RATvgMiFNNW1FHeWIDQNQS8Pj2rfU95o592p4YwtiCl5g.trig

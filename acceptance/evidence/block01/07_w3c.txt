@@ -1,0 +1,3 @@
+250d6274cadc8fa5359d5dbc28bc943f1de01adb7ffc3369681216b583122e4a  out/shacl-shacl.ttl
+   12614
+content-type: text/turtle; charset=utf-8

@@ -1,0 +1,4 @@
+NON-CONFORMANT  violations=3 warnings=0  13-assertion-template-v0_2.trig
+   [Violation] pubinfo: C4: npx:hasNanopubType must include npfdo:FDORecord. (focus rl.org/nanopub/temp/npfdo-assertion-v02/)
+   [Violation] pubinfo: C6: exactly one dct:conformsTo value must be an np-FDO specification record (v0.1: RAYTT7oW...); further values (shape records) are permitted. (focus rl.org/nanopub/temp/npfdo-assertion-v02/)
+   [Violation] pubinfo: C5: the record links to exactly one referent IRI by npx:introduces and/or npx:describes. (focus rl.org/nanopub/temp/npfdo-assertion-v02/)

@@ -1,0 +1,16 @@
+repository	access	name	guid_url	download_url	size_csv	size_downloaded	sha256	content_type	status
+osf_r625a_files.csv	open		https://osf.io/9tj6b/	https://osf.io/download/9tj6b/	2069899	2069899	1e60f71383ab88a0faf8bf928e8c9ef9d5bb57e548ed02f881591cad20bb3082	application/octet-stream	ok
+osf_r625a_files.csv	open		https://osf.io/6cqrk/	https://osf.io/download/6cqrk/	441268	441268	dae00fab6d4ba6e725bee56398c809ed6fb217d07e106ecf9dc3aec0821f130b	application/octet-stream	ok
+osf_r625a_files.csv	open		https://osf.io/csf8g/	https://osf.io/download/csf8g/	161978	161978	70cb2dc2fc86a17aa2349a697729bba227fd42bcff0992c326b22c6d08d3a8ea	application/octet-stream	ok
+osf_r625a_files.csv	open		https://osf.io/92snx/	https://osf.io/download/92snx/	2064433	2064433	ef7580b1d00e599c9ba086d6bc6d60ddac8f3119f015a55f6f8e6c6e65bfd58c	application/octet-stream	ok
+osf_r625a_files.csv	open		https://osf.io/emk49/	https://osf.io/download/emk49/	1469872	1469872	c26c49bfe78e530582b2dbaf5ed7ff005817adc107fdad981d7fc4a452987c2f	application/octet-stream	ok
+osf_r625a_files.csv	open		https://osf.io/bxae4/	https://osf.io/download/bxae4/	7339031	7339031	1dc6689a6c697ffc45aa834625d4546e573672a2746a7bc118370882f3a2bf36	application/octet-stream	ok
+osf_r625a_files.csv	open		https://osf.io/qd9sk/	https://osf.io/download/qd9sk/	177358	177358	0c91025be539d99c27e561bc8904fe8504bad7816910a623e316b31e371dc8c1	application/octet-stream	ok
+osf_r625a_files.csv	open		https://osf.io/b3u7r/	https://osf.io/download/b3u7r/	440332	440332	e71ce390464cb359d4721736e8ed534e7b6ca0ee614ab7cd7ea326a8258242d6	application/octet-stream	ok
+osf_r625a_files.csv	open		https://osf.io/vj7gp/	https://osf.io/download/vj7gp/	31579	31579	a601bc81d38f25a156dd1d2e51b11afcd294e0662833e9cc763b2b07db9467f4	application/octet-stream	ok
+osf_r625a_files.csv	open		https://osf.io/js8gc/	https://osf.io/download/js8gc/	437394	437394	0e41f184989d73f821f870713b271d7ccf78a269f60c3e9dc7d05b66821ca6a9	application/octet-stream	ok
+osf_r625a_files.csv	open		https://osf.io/ynjw8/	https://osf.io/download/ynjw8/	455037	455037	17a1d30fd8abc6f21a1c731ac255a8576d27ae53748cba3d039dc12a63bc9fcc	application/octet-stream	ok
+osf_r625a_files.csv	open		https://osf.io/cugrz/	https://osf.io/download/cugrz/	333394	333394	80b7f376c87fe111338142c4676893e9e5736e13a613c96b1cae90893fc4f473	application/octet-stream	ok
+osf_q9xcu_files.csv	restricted		https://osf.io/q7mp3/	https://osf.io/download/q7mp3/	91999				ERROR: HTTPError
+osf_q9xcu_files.csv	restricted		https://osf.io/e4yjx/	https://osf.io/download/e4yjx/	896713				ERROR: HTTPError
+osf_q9xcu_files.csv	restricted		https://osf.io/sgv7y/	https://osf.io/download/sgv7y/	578897				ERROR: HTTPError

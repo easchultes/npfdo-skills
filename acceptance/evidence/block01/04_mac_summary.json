@@ -1,0 +1,1101 @@
+[
+ {
+  "file": "RA3xtTinqm5M7-9mwqXZkU9Ngr8_0gPzBrzKWS_JY0uYg.trig",
+  "nanopub": "https://w3id.org/np/RA3xtTinqm5M7-9mwqXZkU9Ngr8_0gPzBrzKWS_JY0uYg",
+  "nanopub_types": [],
+  "introduces": [
+   "https://w3id.org/np/RA3xtTinqm5M7-9mwqXZkU9Ngr8_0gPzBrzKWS_JY0uYg/HORIZON.2.1.5-Programme"
+  ],
+  "describes": [],
+  "embeds": [],
+  "supersedes": [],
+  "conformsTo": [],
+  "created": [
+   "2025-07-13T17:50:52.628000+00:00"
+  ],
+  "signedBy": [
+   "https://orcid.org/0000-0001-8888-635X"
+  ],
+  "pubkey_sha256_12": "e21a1cb736a3",
+  "templates": {
+   "wasCreatedFromTemplate": [
+    "https://w3id.org/np/RA_cWVA7lhcFZUUcBrQ8p9qxysY7yXjlTlirjJgJ3J0IE"
+   ],
+   "wasCreatedFromProvenanceTemplate": [
+    "https://w3id.org/np/RA7lSq6MuK_TIC6JMSHvLtee3lpLoZDOqLJCLXevnrPoU"
+   ],
+   "wasCreatedFromPubinfoTemplate": [
+    "http://purl.org/np/RAxuGRKID6yNg63V5Mf0ot2NjncOnodh-mkN3qT_1txGI",
+    "https://w3id.org/np/RA0J4vUn_dekg-U1kK3AOEt02p9mT2WO03uGxLDec1jLw",
+    "https://w3id.org/np/RAukAcWHRDlkqxk7H2XNSegc1WnHI569INvNr-xdptDGI"
+   ]
+  },
+  "assertion_subjects": [
+   "https://osf.io/csf8g",
+   "https://w3id.org/np/RA3xtTinqm5M7-9mwqXZkU9Ngr8_0gPzBrzKWS_JY0uYg/HORIZON.2.1.5-Programme"
+  ],
+  "types_by_subject": {
+   "https://osf.io/csf8g": [],
+   "https://w3id.org/np/RA3xtTinqm5M7-9mwqXZkU9Ngr8_0gPzBrzKWS_JY0uYg/HORIZON.2.1.5-Programme": [
+    "https://w3id.org/fair/ff/terms/Research-Programme",
+    "https://w3id.org/fdof/ontology#FAIRDigitalObject"
+   ]
+  },
+  "labels_by_subject": {
+   "https://osf.io/csf8g": [],
+   "https://w3id.org/np/RA3xtTinqm5M7-9mwqXZkU9Ngr8_0gPzBrzKWS_JY0uYg/HORIZON.2.1.5-Programme": [
+    "HORIZON.2.1.5"
+   ]
+  },
+  "osf_links": [
+   "https://osf.io/download/csf8g/"
+  ],
+  "assertion_ntriples": [
+   "<https://osf.io/csf8g> <http://purl.org/dc/terms/issued> \"2025-07-01\"",
+   "<https://osf.io/csf8g> <http://purl.org/dc/terms/license> <http://purl.org/np/RAQ__sGdY_Qc7l1O_zmn4nr-pMBOxKU04Ur9s998rS6Fc#CC-BY-4.0>",
+   "<https://osf.io/csf8g> <https://w3id.org/fdof/ontology#hasEncodingFormat> <https://www.iana.org/assignments/media-types/application/pdf>",
+   "<https://osf.io/csf8g> <https://w3id.org/fdof/ontology#materializes> <https://w3id.org/np/RA3xtTinqm5M7-9mwqXZkU9Ngr8_0gPzBrzKWS_JY0uYg/HORIZON.2.1.5-Programme>",
+   "<https://osf.io/csf8g> <https://www.w3.org/ns/dcat#accessURL> <https://osf.io/download/csf8g/>",
+   "<https://w3id.org/np/RA3xtTinqm5M7-9mwqXZkU9Ngr8_0gPzBrzKWS_JY0uYg/HORIZON.2.1.5-Programme> <http://purl.org/dc/terms/creator> <https://orcid.org/0000-0001-8888-635X>",
+   "<https://w3id.org/np/RA3xtTinqm5M7-9mwqXZkU9Ngr8_0gPzBrzKWS_JY0uYg/HORIZON.2.1.5-Programme> <http://purl.org/dc/terms/hasVersion> \"v1.0.0\"",
+   "<https://w3id.org/np/RA3xtTinqm5M7-9mwqXZkU9Ngr8_0gPzBrzKWS_JY0uYg/HORIZON.2.1.5-Programme> <http://purl.org/dc/terms/language> <https://www.omg.org/spec/LCC/Languages/LaISO639-1-LanguageCodes/en>",
+   "<https://w3id.org/np/RA3xtTinqm5M7-9mwqXZkU9Ngr8_0gPzBrzKWS_JY0uYg/HORIZON.2.1.5-Programme> <http://purl.org/dc/terms/publisher> <https://ror.org/019w4f821>",
+   "<https://w3id.org/np/RA3xtTinqm5M7-9mwqXZkU9Ngr8_0gPzBrzKWS_JY0uYg/HORIZON.2.1.5-Programme> <http://purl.org/dc/terms/subject> <http://aims.fao.org/aos/agrovoc/c_4318>",
+   "<https://w3id.org/np/RA3xtTinqm5M7-9mwqXZkU9Ngr8_0gPzBrzKWS_JY0uYg/HORIZON.2.1.5-Programme> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/fair/ff/terms/Research-Programme>",
+   "<https://w3id.org/np/RA3xtTinqm5M7-9mwqXZkU9Ngr8_0gPzBrzKWS_JY0uYg/HORIZON.2.1.5-Programme> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/fdof/ontology#FAIRDigitalObject>",
+   "<https://w3id.org/np/RA3xtTinqm5M7-9mwqXZkU9Ngr8_0gPzBrzKWS_JY0uYg/HORIZON.2.1.5-Programme> <http://www.w3.org/2000/01/rdf-schema#comment> \"Tools, Technologies and Digital Solutions for Health and Care, including personalised medicine.\"",
+   "<https://w3id.org/np/RA3xtTinqm5M7-9mwqXZkU9Ngr8_0gPzBrzKWS_JY0uYg/HORIZON.2.1.5-Programme> <http://www.w3.org/2000/01/rdf-schema#label> \"HORIZON.2.1.5\"",
+   "<https://w3id.org/np/RA3xtTinqm5M7-9mwqXZkU9Ngr8_0gPzBrzKWS_JY0uYg/HORIZON.2.1.5-Programme> <https://w3id.org/fdof/ontology#hasMetadata> <https://w3id.org/np/RA3xtTinqm5M7-9mwqXZkU9Ngr8_0gPzBrzKWS_JY0uYg>",
+   "<https://w3id.org/np/RA3xtTinqm5M7-9mwqXZkU9Ngr8_0gPzBrzKWS_JY0uYg/HORIZON.2.1.5-Programme> <https://www.w3.org/ns/dcat#contactPoint> \"e.a.schultes@lacdr.leidenuniv.nl\"",
+   "<https://w3id.org/np/RA3xtTinqm5M7-9mwqXZkU9Ngr8_0gPzBrzKWS_JY0uYg/HORIZON.2.1.5-Programme> <https://www.w3.org/ns/dcat#endDate> \"2026-12-31\"",
+   "<https://w3id.org/np/RA3xtTinqm5M7-9mwqXZkU9Ngr8_0gPzBrzKWS_JY0uYg/HORIZON.2.1.5-Programme> <https://www.w3.org/ns/dcat#startDate> \"2021-07-19\""
+  ],
+  "provenance_ntriples": [
+   "<https://w3id.org/np/RA3xtTinqm5M7-9mwqXZkU9Ngr8_0gPzBrzKWS_JY0uYg/assertion> <http://www.w3.org/ns/prov#wasAttributedTo> <https://orcid.org/0000-0001-8888-635X>"
+  ]
+ },
+ {
+  "file": "RA9YxiABPRNy3rrJm20p1oanJchBcI22IPpSu36zj2MLs.trig",
+  "nanopub": "https://w3id.org/np/RA9YxiABPRNy3rrJm20p1oanJchBcI22IPpSu36zj2MLs",
+  "nanopub_types": [],
+  "introduces": [
+   "https://w3id.org/np/RA9YxiABPRNy3rrJm20p1oanJchBcI22IPpSu36zj2MLs/STAYAHEAD-Dataset2"
+  ],
+  "describes": [],
+  "embeds": [],
+  "supersedes": [],
+  "conformsTo": [],
+  "created": [
+   "2025-07-13T21:28:57.884000+00:00"
+  ],
+  "signedBy": [
+   "https://orcid.org/0000-0001-8888-635X"
+  ],
+  "pubkey_sha256_12": "e21a1cb736a3",
+  "templates": {
+   "wasCreatedFromTemplate": [
+    "https://w3id.org/np/RAnSHAFu_HMWIfNsjXAvL8441RQJCbg7Gu0nMTJUM-0sA"
+   ],
+   "wasCreatedFromProvenanceTemplate": [
+    "https://w3id.org/np/RA7lSq6MuK_TIC6JMSHvLtee3lpLoZDOqLJCLXevnrPoU"
+   ],
+   "wasCreatedFromPubinfoTemplate": [
+    "http://purl.org/np/RAxuGRKID6yNg63V5Mf0ot2NjncOnodh-mkN3qT_1txGI",
+    "https://w3id.org/np/RA0J4vUn_dekg-U1kK3AOEt02p9mT2WO03uGxLDec1jLw",
+    "https://w3id.org/np/RAMEgudZsQ1bh1fZhfYnkthqH6YSXpghSE_DEN1I-6eAI",
+    "https://w3id.org/np/RARW4MsFkHuwjycNElvEVtuMjpf4yWDL10-0C5l2MqqRQ",
+    "https://w3id.org/np/RAukAcWHRDlkqxk7H2XNSegc1WnHI569INvNr-xdptDGI"
+   ]
+  },
+  "assertion_subjects": [
+   "https://osf.io/emk49",
+   "https://w3id.org/np/RA9YxiABPRNy3rrJm20p1oanJchBcI22IPpSu36zj2MLs/STAYAHEAD-Dataset2"
+  ],
+  "types_by_subject": {
+   "https://osf.io/emk49": [],
+   "https://w3id.org/np/RA9YxiABPRNy3rrJm20p1oanJchBcI22IPpSu36zj2MLs/STAYAHEAD-Dataset2": [
+    "https://w3id.org/fair/ff/terms/Dataset",
+    "https://w3id.org/fdof/ontology#FAIRDigitalObject"
+   ]
+  },
+  "labels_by_subject": {
+   "https://osf.io/emk49": [],
+   "https://w3id.org/np/RA9YxiABPRNy3rrJm20p1oanJchBcI22IPpSu36zj2MLs/STAYAHEAD-Dataset2": [
+    "ESM Dataset STAYAHEAD"
+   ]
+  },
+  "osf_links": [
+   "https://osf.io/download/emk49/"
+  ],
+  "assertion_ntriples": [
+   "<https://osf.io/emk49> <http://purl.org/dc/terms/issued> \"2025-07-01\"",
+   "<https://osf.io/emk49> <http://purl.org/dc/terms/license> <http://purl.org/np/RAQ__sGdY_Qc7l1O_zmn4nr-pMBOxKU04Ur9s998rS6Fc#CC-BY-4.0>",
+   "<https://osf.io/emk49> <https://w3id.org/fdof/ontology#hasEncodingFormat> <https://www.iana.org/assignments/media-types/text/csv>",
+   "<https://osf.io/emk49> <https://w3id.org/fdof/ontology#materializes> <https://w3id.org/np/RA9YxiABPRNy3rrJm20p1oanJchBcI22IPpSu36zj2MLs/STAYAHEAD-Dataset2>",
+   "<https://osf.io/emk49> <https://www.w3.org/ns/dcat#accessURL> <https://osf.io/download/emk49/>",
+   "<https://w3id.org/np/RA9YxiABPRNy3rrJm20p1oanJchBcI22IPpSu36zj2MLs/STAYAHEAD-Dataset2> <http://purl.org/dc/terms/contributor> <https://orcid.org/0000-0001-8888-635X>",
+   "<https://w3id.org/np/RA9YxiABPRNy3rrJm20p1oanJchBcI22IPpSu36zj2MLs/STAYAHEAD-Dataset2> <http://purl.org/dc/terms/creator> <https://orcid.org/0009-0004-2188-0817>",
+   "<https://w3id.org/np/RA9YxiABPRNy3rrJm20p1oanJchBcI22IPpSu36zj2MLs/STAYAHEAD-Dataset2> <http://purl.org/dc/terms/hasVersion> \"v1.0.0\"",
+   "<https://w3id.org/np/RA9YxiABPRNy3rrJm20p1oanJchBcI22IPpSu36zj2MLs/STAYAHEAD-Dataset2> <http://purl.org/dc/terms/isPartOf> <https://w3id.org/np/RAqpkNMBQyEWP_jhK1R8IBobPzCrWVL6NEID8gmxDeYOs/StayAhead-Project>",
+   "<https://w3id.org/np/RA9YxiABPRNy3rrJm20p1oanJchBcI22IPpSu36zj2MLs/STAYAHEAD-Dataset2> <http://purl.org/dc/terms/language> <https://www.omg.org/spec/LCC/Languages/LaISO639-1-LanguageCodes/en>",
+   "<https://w3id.org/np/RA9YxiABPRNy3rrJm20p1oanJchBcI22IPpSu36zj2MLs/STAYAHEAD-Dataset2> <http://purl.org/dc/terms/publisher> <https://ror.org/027bh9e22>",
+   "<https://w3id.org/np/RA9YxiABPRNy3rrJm20p1oanJchBcI22IPpSu36zj2MLs/STAYAHEAD-Dataset2> <http://purl.org/dc/terms/subject> <http://aims.fao.org/aos/agrovoc/c_4318>",
+   "<https://w3id.org/np/RA9YxiABPRNy3rrJm20p1oanJchBcI22IPpSu36zj2MLs/STAYAHEAD-Dataset2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/fair/ff/terms/Dataset>",
+   "<https://w3id.org/np/RA9YxiABPRNy3rrJm20p1oanJchBcI22IPpSu36zj2MLs/STAYAHEAD-Dataset2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/fdof/ontology#FAIRDigitalObject>",
+   "<https://w3id.org/np/RA9YxiABPRNy3rrJm20p1oanJchBcI22IPpSu36zj2MLs/STAYAHEAD-Dataset2> <http://www.w3.org/2000/01/rdf-schema#comment> \"SARS-COV-2 Spike protein RBD variant structural features calculated with ESM\"",
+   "<https://w3id.org/np/RA9YxiABPRNy3rrJm20p1oanJchBcI22IPpSu36zj2MLs/STAYAHEAD-Dataset2> <http://www.w3.org/2000/01/rdf-schema#label> \"ESM Dataset STAYAHEAD\"",
+   "<https://w3id.org/np/RA9YxiABPRNy3rrJm20p1oanJchBcI22IPpSu36zj2MLs/STAYAHEAD-Dataset2> <https://schema.org/funder> <https://ror.org/056cwr036>",
+   "<https://w3id.org/np/RA9YxiABPRNy3rrJm20p1oanJchBcI22IPpSu36zj2MLs/STAYAHEAD-Dataset2> <https://w3id.org/fdof/ontology#hasMetadata> <https://w3id.org/np/RA9YxiABPRNy3rrJm20p1oanJchBcI22IPpSu36zj2MLs>",
+   "<https://w3id.org/np/RA9YxiABPRNy3rrJm20p1oanJchBcI22IPpSu36zj2MLs/STAYAHEAD-Dataset2> <https://www.w3.org/ns/dcat#contactPoint> \"e.a.schultes@lacdr.leidenuniv.nl\""
+  ],
+  "provenance_ntriples": [
+   "<https://w3id.org/np/RA9YxiABPRNy3rrJm20p1oanJchBcI22IPpSu36zj2MLs/assertion> <http://www.w3.org/ns/prov#wasAttributedTo> <https://orcid.org/0000-0001-8888-635X>"
+  ]
+ },
+ {
+  "file": "RACLycWm4_ns4UEtRse4uY3bPZGHBdW1fufvn7ivAlAf8.trig",
+  "nanopub": "https://w3id.org/np/RACLycWm4_ns4UEtRse4uY3bPZGHBdW1fufvn7ivAlAf8",
+  "nanopub_types": [],
+  "introduces": [
+   "https://w3id.org/np/RACLycWm4_ns4UEtRse4uY3bPZGHBdW1fufvn7ivAlAf8/HYPERMARKER-DMP"
+  ],
+  "describes": [],
+  "embeds": [],
+  "supersedes": [],
+  "conformsTo": [],
+  "created": [
+   "2025-07-13T21:41:06.804000+00:00"
+  ],
+  "signedBy": [
+   "https://orcid.org/0000-0001-8888-635X"
+  ],
+  "pubkey_sha256_12": "e21a1cb736a3",
+  "templates": {
+   "wasCreatedFromTemplate": [
+    "https://w3id.org/np/RAu6at0gGoRR49TXoTlvHUouq4I_hCctW5R947_SIw3J4"
+   ],
+   "wasCreatedFromProvenanceTemplate": [
+    "https://w3id.org/np/RA7lSq6MuK_TIC6JMSHvLtee3lpLoZDOqLJCLXevnrPoU"
+   ],
+   "wasCreatedFromPubinfoTemplate": [
+    "http://purl.org/np/RAxuGRKID6yNg63V5Mf0ot2NjncOnodh-mkN3qT_1txGI",
+    "https://w3id.org/np/RA0J4vUn_dekg-U1kK3AOEt02p9mT2WO03uGxLDec1jLw",
+    "https://w3id.org/np/RARW4MsFkHuwjycNElvEVtuMjpf4yWDL10-0C5l2MqqRQ",
+    "https://w3id.org/np/RAukAcWHRDlkqxk7H2XNSegc1WnHI569INvNr-xdptDGI"
+   ]
+  },
+  "assertion_subjects": [
+   "https://osf.io/q7mp3",
+   "https://w3id.org/np/RACLycWm4_ns4UEtRse4uY3bPZGHBdW1fufvn7ivAlAf8/HYPERMARKER-DMP"
+  ],
+  "types_by_subject": {
+   "https://osf.io/q7mp3": [],
+   "https://w3id.org/np/RACLycWm4_ns4UEtRse4uY3bPZGHBdW1fufvn7ivAlAf8/HYPERMARKER-DMP": [
+    "https://w3id.org/fair/ff/terms/Data-Management-Plan",
+    "https://w3id.org/fdof/ontology#FAIRDigitalObject"
+   ]
+  },
+  "labels_by_subject": {
+   "https://osf.io/q7mp3": [],
+   "https://w3id.org/np/RACLycWm4_ns4UEtRse4uY3bPZGHBdW1fufvn7ivAlAf8/HYPERMARKER-DMP": [
+    "Data Management Pland for Hypermarker"
+   ]
+  },
+  "osf_links": [
+   "https://osf.io/download/q7mp3/"
+  ],
+  "assertion_ntriples": [
+   "<https://osf.io/q7mp3> <http://purl.org/dc/terms/issued> \"2025-07-01\"",
+   "<https://osf.io/q7mp3> <http://purl.org/dc/terms/license> <http://purl.org/np/RAQ__sGdY_Qc7l1O_zmn4nr-pMBOxKU04Ur9s998rS6Fc#CC-BY-4.0>",
+   "<https://osf.io/q7mp3> <https://w3id.org/fdof/ontology#hasEncodingFormat> <https://www.iana.org/assignments/media-types/application/pdf>",
+   "<https://osf.io/q7mp3> <https://w3id.org/fdof/ontology#materializes> <https://w3id.org/np/RACLycWm4_ns4UEtRse4uY3bPZGHBdW1fufvn7ivAlAf8/HYPERMARKER-DMP>",
+   "<https://osf.io/q7mp3> <https://www.w3.org/ns/dcat#accessURL> <https://osf.io/download/q7mp3/>",
+   "<https://w3id.org/np/RACLycWm4_ns4UEtRse4uY3bPZGHBdW1fufvn7ivAlAf8/HYPERMARKER-DMP> <http://purl.org/dc/terms/creator> <https://orcid.org/0000-0001-8888-635X>",
+   "<https://w3id.org/np/RACLycWm4_ns4UEtRse4uY3bPZGHBdW1fufvn7ivAlAf8/HYPERMARKER-DMP> <http://purl.org/dc/terms/hasVersion> \"v1.0.0\"",
+   "<https://w3id.org/np/RACLycWm4_ns4UEtRse4uY3bPZGHBdW1fufvn7ivAlAf8/HYPERMARKER-DMP> <http://purl.org/dc/terms/language> <https://www.omg.org/spec/LCC/Languages/LaISO639-1-LanguageCodes/en>",
+   "<https://w3id.org/np/RACLycWm4_ns4UEtRse4uY3bPZGHBdW1fufvn7ivAlAf8/HYPERMARKER-DMP> <http://purl.org/dc/terms/publisher> <https://ror.org/019w4f821>",
+   "<https://w3id.org/np/RACLycWm4_ns4UEtRse4uY3bPZGHBdW1fufvn7ivAlAf8/HYPERMARKER-DMP> <http://purl.org/dc/terms/subject> <http://aims.fao.org/aos/agrovoc/c_4318>",
+   "<https://w3id.org/np/RACLycWm4_ns4UEtRse4uY3bPZGHBdW1fufvn7ivAlAf8/HYPERMARKER-DMP> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/fair/ff/terms/Data-Management-Plan>",
+   "<https://w3id.org/np/RACLycWm4_ns4UEtRse4uY3bPZGHBdW1fufvn7ivAlAf8/HYPERMARKER-DMP> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/fdof/ontology#FAIRDigitalObject>",
+   "<https://w3id.org/np/RACLycWm4_ns4UEtRse4uY3bPZGHBdW1fufvn7ivAlAf8/HYPERMARKER-DMP> <http://www.w3.org/2000/01/rdf-schema#comment> \"The data management plan for project Hypermarker\"",
+   "<https://w3id.org/np/RACLycWm4_ns4UEtRse4uY3bPZGHBdW1fufvn7ivAlAf8/HYPERMARKER-DMP> <http://www.w3.org/2000/01/rdf-schema#label> \"Data Management Pland for Hypermarker\"",
+   "<https://w3id.org/np/RACLycWm4_ns4UEtRse4uY3bPZGHBdW1fufvn7ivAlAf8/HYPERMARKER-DMP> <https://schema.org/funder> <https://ror.org/019w4f821>",
+   "<https://w3id.org/np/RACLycWm4_ns4UEtRse4uY3bPZGHBdW1fufvn7ivAlAf8/HYPERMARKER-DMP> <https://w3id.org/dcso/ns/core#hasProject> <https://w3id.org/np/RAL2KgUmr9_peIN4S6Q-GuPviiJuSaYG3MfYGHpBeXZBI/Hypermarker-Project>",
+   "<https://w3id.org/np/RACLycWm4_ns4UEtRse4uY3bPZGHBdW1fufvn7ivAlAf8/HYPERMARKER-DMP> <https://w3id.org/fdof/ontology#hasMetadata> <https://w3id.org/np/RACLycWm4_ns4UEtRse4uY3bPZGHBdW1fufvn7ivAlAf8>",
+   "<https://w3id.org/np/RACLycWm4_ns4UEtRse4uY3bPZGHBdW1fufvn7ivAlAf8/HYPERMARKER-DMP> <https://www.w3.org/ns/dcat#contactPoint> \"e.a.schultes@lacdr.leidenuniv.nl\"",
+   "<https://w3id.org/np/RACLycWm4_ns4UEtRse4uY3bPZGHBdW1fufvn7ivAlAf8/HYPERMARKER-DMP> <https://www.w3.org/ns/dcat#endDate> \"2026-12-31\"",
+   "<https://w3id.org/np/RACLycWm4_ns4UEtRse4uY3bPZGHBdW1fufvn7ivAlAf8/HYPERMARKER-DMP> <https://www.w3.org/ns/dcat#startDate> \"2023-01-01\""
+  ],
+  "provenance_ntriples": [
+   "<https://w3id.org/np/RACLycWm4_ns4UEtRse4uY3bPZGHBdW1fufvn7ivAlAf8/assertion> <http://www.w3.org/ns/prov#wasAttributedTo> <https://orcid.org/0000-0001-8888-635X>"
+  ]
+ },
+ {
+  "file": "RAFPOe4OIl_urs-U_7-FostjzcUo8ra6LasfSvGplOvto.trig",
+  "nanopub": "https://w3id.org/np/RAFPOe4OIl_urs-U_7-FostjzcUo8ra6LasfSvGplOvto",
+  "nanopub_types": [],
+  "introduces": [
+   "https://w3id.org/np/RAFPOe4OIl_urs-U_7-FostjzcUo8ra6LasfSvGplOvto/StayAhead-Project"
+  ],
+  "describes": [],
+  "embeds": [],
+  "supersedes": [],
+  "conformsTo": [],
+  "created": [
+   "2025-07-13T21:32:51.668000+00:00"
+  ],
+  "signedBy": [
+   "https://orcid.org/0000-0001-8888-635X"
+  ],
+  "pubkey_sha256_12": "e21a1cb736a3",
+  "templates": {
+   "wasCreatedFromTemplate": [
+    "https://w3id.org/np/RAD1ncuyMZ55LXSbgzqrVSs4RVjb9VjmNmrsN1TAvmokc"
+   ],
+   "wasCreatedFromProvenanceTemplate": [
+    "https://w3id.org/np/RA7lSq6MuK_TIC6JMSHvLtee3lpLoZDOqLJCLXevnrPoU"
+   ],
+   "wasCreatedFromPubinfoTemplate": [
+    "http://purl.org/np/RAxuGRKID6yNg63V5Mf0ot2NjncOnodh-mkN3qT_1txGI",
+    "https://w3id.org/np/RA0J4vUn_dekg-U1kK3AOEt02p9mT2WO03uGxLDec1jLw",
+    "https://w3id.org/np/RAMEgudZsQ1bh1fZhfYnkthqH6YSXpghSE_DEN1I-6eAI",
+    "https://w3id.org/np/RARW4MsFkHuwjycNElvEVtuMjpf4yWDL10-0C5l2MqqRQ",
+    "https://w3id.org/np/RAukAcWHRDlkqxk7H2XNSegc1WnHI569INvNr-xdptDGI"
+   ]
+  },
+  "assertion_subjects": [
+   "https://osf.io/js8gc",
+   "https://w3id.org/np/RAFPOe4OIl_urs-U_7-FostjzcUo8ra6LasfSvGplOvto/StayAhead-Project"
+  ],
+  "types_by_subject": {
+   "https://osf.io/js8gc": [],
+   "https://w3id.org/np/RAFPOe4OIl_urs-U_7-FostjzcUo8ra6LasfSvGplOvto/StayAhead-Project": [
+    "https://w3id.org/fair/ff/terms/Project",
+    "https://w3id.org/fdof/ontology#FAIRDigitalObject"
+   ]
+  },
+  "labels_by_subject": {
+   "https://osf.io/js8gc": [],
+   "https://w3id.org/np/RAFPOe4OIl_urs-U_7-FostjzcUo8ra6LasfSvGplOvto/StayAhead-Project": [
+    "STAYAHEAD"
+   ]
+  },
+  "osf_links": [
+   "https://osf.io/download/js8gc/"
+  ],
+  "assertion_ntriples": [
+   "<https://osf.io/js8gc> <http://purl.org/dc/terms/issued> \"2023-03-01\"",
+   "<https://osf.io/js8gc> <http://purl.org/dc/terms/license> <http://purl.org/np/RAQ__sGdY_Qc7l1O_zmn4nr-pMBOxKU04Ur9s998rS6Fc#CC-BY-4.0>",
+   "<https://osf.io/js8gc> <https://w3id.org/fdof/ontology#hasEncodingFormat> <https://www.iana.org/assignments/media-types/application/pdf>",
+   "<https://osf.io/js8gc> <https://w3id.org/fdof/ontology#materializes> <https://w3id.org/np/RAFPOe4OIl_urs-U_7-FostjzcUo8ra6LasfSvGplOvto/StayAhead-Project>",
+   "<https://osf.io/js8gc> <https://www.w3.org/ns/dcat#accessURL> <https://osf.io/download/js8gc/>",
+   "<https://w3id.org/np/RAFPOe4OIl_urs-U_7-FostjzcUo8ra6LasfSvGplOvto/StayAhead-Project> <http://purl.org/dc/terms/contributor> <https://orcid.org/0000-0001-7871-2073>",
+   "<https://w3id.org/np/RAFPOe4OIl_urs-U_7-FostjzcUo8ra6LasfSvGplOvto/StayAhead-Project> <http://purl.org/dc/terms/contributor> <https://orcid.org/0009-0004-2188-0817>",
+   "<https://w3id.org/np/RAFPOe4OIl_urs-U_7-FostjzcUo8ra6LasfSvGplOvto/StayAhead-Project> <http://purl.org/dc/terms/creator> <https://orcid.org/0000-0001-8888-635X>",
+   "<https://w3id.org/np/RAFPOe4OIl_urs-U_7-FostjzcUo8ra6LasfSvGplOvto/StayAhead-Project> <http://purl.org/dc/terms/isPartOf> <https://w3id.org/np/RAof6kN_keiB675cM6GwHmqqlX47ekF-yZ5jKowZsvzSE>",
+   "<https://w3id.org/np/RAFPOe4OIl_urs-U_7-FostjzcUo8ra6LasfSvGplOvto/StayAhead-Project> <http://purl.org/dc/terms/language> <https://www.omg.org/spec/LCC/Languages/LaISO639-1-LanguageCodes/en>",
+   "<https://w3id.org/np/RAFPOe4OIl_urs-U_7-FostjzcUo8ra6LasfSvGplOvto/StayAhead-Project> <http://purl.org/dc/terms/publisher> <https://ror.org/027bh9e22>",
+   "<https://w3id.org/np/RAFPOe4OIl_urs-U_7-FostjzcUo8ra6LasfSvGplOvto/StayAhead-Project> <http://purl.org/dc/terms/subject> <http://aims.fao.org/aos/agrovoc/c_4318>",
+   "<https://w3id.org/np/RAFPOe4OIl_urs-U_7-FostjzcUo8ra6LasfSvGplOvto/StayAhead-Project> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/fair/ff/terms/Project>",
+   "<https://w3id.org/np/RAFPOe4OIl_urs-U_7-FostjzcUo8ra6LasfSvGplOvto/StayAhead-Project> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/fdof/ontology#FAIRDigitalObject>",
+   "<https://w3id.org/np/RAFPOe4OIl_urs-U_7-FostjzcUo8ra6LasfSvGplOvto/StayAhead-Project> <http://www.w3.org/2000/01/rdf-schema#comment> \"This project will develop rapid SARS-CoV-2 detection and variant characterization using mass spectrometry, FAIR Digital Twins of variants, and coupled to AI predictions of variants of high risk.\"",
+   "<https://w3id.org/np/RAFPOe4OIl_urs-U_7-FostjzcUo8ra6LasfSvGplOvto/StayAhead-Project> <http://www.w3.org/2000/01/rdf-schema#label> \"STAYAHEAD\"",
+   "<https://w3id.org/np/RAFPOe4OIl_urs-U_7-FostjzcUo8ra6LasfSvGplOvto/StayAhead-Project> <https://schema.org/funder> <https://ror.org/056cwr036>",
+   "<https://w3id.org/np/RAFPOe4OIl_urs-U_7-FostjzcUo8ra6LasfSvGplOvto/StayAhead-Project> <https://w3id.org/fair/ff/has-article> <https://w3id.org/np/RAnQSVXSxfY3fIdW4f25K_j4imftJ_ijyigLIvS907R8c>",
+   "<https://w3id.org/np/RAFPOe4OIl_urs-U_7-FostjzcUo8ra6LasfSvGplOvto/StayAhead-Project> <https://w3id.org/fair/ff/has-dataset> <https://w3id.org/np/RA9YxiABPRNy3rrJm20p1oanJchBcI22IPpSu36zj2MLs>",
+   "<https://w3id.org/np/RAFPOe4OIl_urs-U_7-FostjzcUo8ra6LasfSvGplOvto/StayAhead-Project> <https://w3id.org/fair/ff/has-dataset> <https://w3id.org/np/RAv6JJe-lvoadhNwml8pzSLs5aOtbU1xbHT5qgFtgwQ-s>",
+   "<https://w3id.org/np/RAFPOe4OIl_urs-U_7-FostjzcUo8ra6LasfSvGplOvto/StayAhead-Project> <https://w3id.org/fair/ff/has-dmp> <https://w3id.org/np/RAU1Mo98h2lw3zWADMKx8V7Q03uQNyu2mkTJkRjRQQUOE>",
+   "<https://w3id.org/np/RAFPOe4OIl_urs-U_7-FostjzcUo8ra6LasfSvGplOvto/StayAhead-Project> <https://w3id.org/fair/ff/has-grant-id> \"LSHM22038-H026\"",
+   "<https://w3id.org/np/RAFPOe4OIl_urs-U_7-FostjzcUo8ra6LasfSvGplOvto/StayAhead-Project> <https://w3id.org/fair/ff/has-method> <https://w3id.org/np/RAjVt8HI8gn9WJwSVIeRRfyVLixF0yKx258RRDM1S2sKI>",
+   "<https://w3id.org/np/RAFPOe4OIl_urs-U_7-FostjzcUo8ra6LasfSvGplOvto/StayAhead-Project> <https://w3id.org/fair/ff/terms/is-in-response-to> <https://w3id.org/np/RArJ3YwHg1LtlbDkHmz3I1BTrJeSuohfsJy4pfmCFnN7w>",
+   "<https://w3id.org/np/RAFPOe4OIl_urs-U_7-FostjzcUo8ra6LasfSvGplOvto/StayAhead-Project> <https://w3id.org/fdof/ontology#hasMetadata> <https://w3id.org/np/RAFPOe4OIl_urs-U_7-FostjzcUo8ra6LasfSvGplOvto>",
+   "<https://w3id.org/np/RAFPOe4OIl_urs-U_7-FostjzcUo8ra6LasfSvGplOvto/StayAhead-Project> <https://www.w3.org/ns/dcat#contactPoint> \"e.a.schultes@lacdr.leidenuniv.nl\"",
+   "<https://w3id.org/np/RAFPOe4OIl_urs-U_7-FostjzcUo8ra6LasfSvGplOvto/StayAhead-Project> <https://www.w3.org/ns/dcat#endDate> \"2026-03-31\"",
+   "<https://w3id.org/np/RAFPOe4OIl_urs-U_7-FostjzcUo8ra6LasfSvGplOvto/StayAhead-Project> <https://www.w3.org/ns/dcat#startDate> \"2023-03-01\""
+  ],
+  "provenance_ntriples": [
+   "<https://w3id.org/np/RAFPOe4OIl_urs-U_7-FostjzcUo8ra6LasfSvGplOvto/assertion> <http://www.w3.org/ns/prov#wasAttributedTo> <https://orcid.org/0000-0001-8888-635X>"
+  ]
+ },
+ {
+  "file": "RASAA0Dou25uBsH6Z4wBNVKCmnfNj2rFYZ90qpX60tCeo.trig",
+  "nanopub": "https://w3id.org/np/RASAA0Dou25uBsH6Z4wBNVKCmnfNj2rFYZ90qpX60tCeo",
+  "nanopub_types": [],
+  "introduces": [
+   "https://w3id.org/np/RASAA0Dou25uBsH6Z4wBNVKCmnfNj2rFYZ90qpX60tCeo/HORIZON.2.1.5-Call"
+  ],
+  "describes": [],
+  "embeds": [],
+  "supersedes": [],
+  "conformsTo": [],
+  "created": [
+   "2025-07-13T17:59:17.340000+00:00"
+  ],
+  "signedBy": [
+   "https://orcid.org/0000-0001-8888-635X"
+  ],
+  "pubkey_sha256_12": "e21a1cb736a3",
+  "templates": {
+   "wasCreatedFromTemplate": [
+    "https://w3id.org/np/RAymbENMDQq3pPdI4TdIlFMqeIT_xwRf4ovVlKe7BgRUk"
+   ],
+   "wasCreatedFromProvenanceTemplate": [
+    "https://w3id.org/np/RA7lSq6MuK_TIC6JMSHvLtee3lpLoZDOqLJCLXevnrPoU"
+   ],
+   "wasCreatedFromPubinfoTemplate": [
+    "http://purl.org/np/RAxuGRKID6yNg63V5Mf0ot2NjncOnodh-mkN3qT_1txGI",
+    "https://w3id.org/np/RA0J4vUn_dekg-U1kK3AOEt02p9mT2WO03uGxLDec1jLw",
+    "https://w3id.org/np/RAukAcWHRDlkqxk7H2XNSegc1WnHI569INvNr-xdptDGI"
+   ]
+  },
+  "assertion_subjects": [
+   "https://osf.io/6cqrk",
+   "https://w3id.org/np/RASAA0Dou25uBsH6Z4wBNVKCmnfNj2rFYZ90qpX60tCeo/HORIZON.2.1.5-Call"
+  ],
+  "types_by_subject": {
+   "https://osf.io/6cqrk": [],
+   "https://w3id.org/np/RASAA0Dou25uBsH6Z4wBNVKCmnfNj2rFYZ90qpX60tCeo/HORIZON.2.1.5-Call": [
+    "https://w3id.org/fair/ff/terms/Call-For-Proposals",
+    "https://w3id.org/fdof/ontology#FAIRDigitalObject"
+   ]
+  },
+  "labels_by_subject": {
+   "https://osf.io/6cqrk": [],
+   "https://w3id.org/np/RASAA0Dou25uBsH6Z4wBNVKCmnfNj2rFYZ90qpX60tCeo/HORIZON.2.1.5-Call": [
+    "HORIZON.2.1.5 call for proposals"
+   ]
+  },
+  "osf_links": [
+   "https://osf.io/download/6cqrk/"
+  ],
+  "assertion_ntriples": [
+   "<https://osf.io/6cqrk> <http://purl.org/dc/terms/issued> \"2025-07-01\"",
+   "<https://osf.io/6cqrk> <http://purl.org/dc/terms/license> <http://purl.org/np/RAQ__sGdY_Qc7l1O_zmn4nr-pMBOxKU04Ur9s998rS6Fc#CC-BY-4.0>",
+   "<https://osf.io/6cqrk> <https://w3id.org/fdof/ontology#hasEncodingFormat> <https://www.iana.org/assignments/media-types/application/pdf>",
+   "<https://osf.io/6cqrk> <https://w3id.org/fdof/ontology#materializes> <https://w3id.org/np/RASAA0Dou25uBsH6Z4wBNVKCmnfNj2rFYZ90qpX60tCeo/HORIZON.2.1.5-Call>",
+   "<https://osf.io/6cqrk> <https://www.w3.org/ns/dcat#accessURL> <https://osf.io/download/6cqrk/>",
+   "<https://w3id.org/np/RASAA0Dou25uBsH6Z4wBNVKCmnfNj2rFYZ90qpX60tCeo/HORIZON.2.1.5-Call> <http://purl.org/dc/terms/creator> <https://orcid.org/0000-0001-8888-635X>",
+   "<https://w3id.org/np/RASAA0Dou25uBsH6Z4wBNVKCmnfNj2rFYZ90qpX60tCeo/HORIZON.2.1.5-Call> <http://purl.org/dc/terms/hasVersion> \"v1.0.0\"",
+   "<https://w3id.org/np/RASAA0Dou25uBsH6Z4wBNVKCmnfNj2rFYZ90qpX60tCeo/HORIZON.2.1.5-Call> <http://purl.org/dc/terms/isPartOf> <https://w3id.org/np/RA3xtTinqm5M7-9mwqXZkU9Ngr8_0gPzBrzKWS_JY0uYg>",
+   "<https://w3id.org/np/RASAA0Dou25uBsH6Z4wBNVKCmnfNj2rFYZ90qpX60tCeo/HORIZON.2.1.5-Call> <http://purl.org/dc/terms/language> <https://www.omg.org/spec/LCC/Languages/LaISO639-1-LanguageCodes/en>",
+   "<https://w3id.org/np/RASAA0Dou25uBsH6Z4wBNVKCmnfNj2rFYZ90qpX60tCeo/HORIZON.2.1.5-Call> <http://purl.org/dc/terms/publisher> <https://ror.org/019w4f821>",
+   "<https://w3id.org/np/RASAA0Dou25uBsH6Z4wBNVKCmnfNj2rFYZ90qpX60tCeo/HORIZON.2.1.5-Call> <http://purl.org/dc/terms/subject> <http://aims.fao.org/aos/agrovoc/c_4318>",
+   "<https://w3id.org/np/RASAA0Dou25uBsH6Z4wBNVKCmnfNj2rFYZ90qpX60tCeo/HORIZON.2.1.5-Call> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/fair/ff/terms/Call-For-Proposals>",
+   "<https://w3id.org/np/RASAA0Dou25uBsH6Z4wBNVKCmnfNj2rFYZ90qpX60tCeo/HORIZON.2.1.5-Call> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/fdof/ontology#FAIRDigitalObject>",
+   "<https://w3id.org/np/RASAA0Dou25uBsH6Z4wBNVKCmnfNj2rFYZ90qpX60tCeo/HORIZON.2.1.5-Call> <http://www.w3.org/2000/01/rdf-schema#comment> \"Call for new methods for the effective use of real-world data and/or synthetic data in regulatory decision-making and/or in health technology assessment\"",
+   "<https://w3id.org/np/RASAA0Dou25uBsH6Z4wBNVKCmnfNj2rFYZ90qpX60tCeo/HORIZON.2.1.5-Call> <http://www.w3.org/2000/01/rdf-schema#label> \"HORIZON.2.1.5 call for proposals\"",
+   "<https://w3id.org/np/RASAA0Dou25uBsH6Z4wBNVKCmnfNj2rFYZ90qpX60tCeo/HORIZON.2.1.5-Call> <https://w3id.org/fdof/ontology#hasMetadata> <https://w3id.org/np/RASAA0Dou25uBsH6Z4wBNVKCmnfNj2rFYZ90qpX60tCeo>",
+   "<https://w3id.org/np/RASAA0Dou25uBsH6Z4wBNVKCmnfNj2rFYZ90qpX60tCeo/HORIZON.2.1.5-Call> <https://www.w3.org/ns/dcat#contactPoint> \"e.a.schultes@lacdr.leidenuniv.nl\"",
+   "<https://w3id.org/np/RASAA0Dou25uBsH6Z4wBNVKCmnfNj2rFYZ90qpX60tCeo/HORIZON.2.1.5-Call> <https://www.w3.org/ns/dcat#endDate> \"2026-12-31\"",
+   "<https://w3id.org/np/RASAA0Dou25uBsH6Z4wBNVKCmnfNj2rFYZ90qpX60tCeo/HORIZON.2.1.5-Call> <https://www.w3.org/ns/dcat#startDate> \"2022-10-06\""
+  ],
+  "provenance_ntriples": [
+   "<https://w3id.org/np/RASAA0Dou25uBsH6Z4wBNVKCmnfNj2rFYZ90qpX60tCeo/assertion> <http://www.w3.org/ns/prov#wasAttributedTo> <https://orcid.org/0000-0001-8888-635X>"
+  ]
+ },
+ {
+  "file": "RAU1Mo98h2lw3zWADMKx8V7Q03uQNyu2mkTJkRjRQQUOE.trig",
+  "nanopub": "https://w3id.org/np/RAU1Mo98h2lw3zWADMKx8V7Q03uQNyu2mkTJkRjRQQUOE",
+  "nanopub_types": [],
+  "introduces": [
+   "https://w3id.org/np/RAU1Mo98h2lw3zWADMKx8V7Q03uQNyu2mkTJkRjRQQUOE/STAYAHEAD-DMP"
+  ],
+  "describes": [],
+  "embeds": [],
+  "supersedes": [],
+  "conformsTo": [],
+  "created": [
+   "2025-07-13T21:23:53.500000+00:00"
+  ],
+  "signedBy": [
+   "https://orcid.org/0000-0001-8888-635X"
+  ],
+  "pubkey_sha256_12": "e21a1cb736a3",
+  "templates": {
+   "wasCreatedFromTemplate": [
+    "https://w3id.org/np/RAu6at0gGoRR49TXoTlvHUouq4I_hCctW5R947_SIw3J4"
+   ],
+   "wasCreatedFromProvenanceTemplate": [
+    "https://w3id.org/np/RA7lSq6MuK_TIC6JMSHvLtee3lpLoZDOqLJCLXevnrPoU"
+   ],
+   "wasCreatedFromPubinfoTemplate": [
+    "http://purl.org/np/RAxuGRKID6yNg63V5Mf0ot2NjncOnodh-mkN3qT_1txGI",
+    "https://w3id.org/np/RA0J4vUn_dekg-U1kK3AOEt02p9mT2WO03uGxLDec1jLw",
+    "https://w3id.org/np/RAMEgudZsQ1bh1fZhfYnkthqH6YSXpghSE_DEN1I-6eAI",
+    "https://w3id.org/np/RARW4MsFkHuwjycNElvEVtuMjpf4yWDL10-0C5l2MqqRQ",
+    "https://w3id.org/np/RAukAcWHRDlkqxk7H2XNSegc1WnHI569INvNr-xdptDGI"
+   ]
+  },
+  "assertion_subjects": [
+   "https://osf.io/ynjw8",
+   "https://w3id.org/np/RAU1Mo98h2lw3zWADMKx8V7Q03uQNyu2mkTJkRjRQQUOE/STAYAHEAD-DMP"
+  ],
+  "types_by_subject": {
+   "https://osf.io/ynjw8": [],
+   "https://w3id.org/np/RAU1Mo98h2lw3zWADMKx8V7Q03uQNyu2mkTJkRjRQQUOE/STAYAHEAD-DMP": [
+    "https://w3id.org/fair/ff/terms/Data-Management-Plan",
+    "https://w3id.org/fdof/ontology#FAIRDigitalObject"
+   ]
+  },
+  "labels_by_subject": {
+   "https://osf.io/ynjw8": [],
+   "https://w3id.org/np/RAU1Mo98h2lw3zWADMKx8V7Q03uQNyu2mkTJkRjRQQUOE/STAYAHEAD-DMP": [
+    "Data Management Plan for STAYAHEAD"
+   ]
+  },
+  "osf_links": [
+   "https://osf.io/download/ynjw8/"
+  ],
+  "assertion_ntriples": [
+   "<https://osf.io/ynjw8> <http://purl.org/dc/terms/issued> \"2025-07-09\"",
+   "<https://osf.io/ynjw8> <http://purl.org/dc/terms/license> <http://purl.org/np/RAQ__sGdY_Qc7l1O_zmn4nr-pMBOxKU04Ur9s998rS6Fc#CC-BY-4.0>",
+   "<https://osf.io/ynjw8> <https://w3id.org/fdof/ontology#hasEncodingFormat> <https://www.iana.org/assignments/media-types/application/pdf>",
+   "<https://osf.io/ynjw8> <https://w3id.org/fdof/ontology#materializes> <https://w3id.org/np/RAU1Mo98h2lw3zWADMKx8V7Q03uQNyu2mkTJkRjRQQUOE/STAYAHEAD-DMP>",
+   "<https://osf.io/ynjw8> <https://www.w3.org/ns/dcat#accessURL> <https://osf.io/download/ynjw8/>",
+   "<https://w3id.org/np/RAU1Mo98h2lw3zWADMKx8V7Q03uQNyu2mkTJkRjRQQUOE/STAYAHEAD-DMP> <http://purl.org/dc/terms/creator> <https://orcid.org/0000-0001-8888-635X>",
+   "<https://w3id.org/np/RAU1Mo98h2lw3zWADMKx8V7Q03uQNyu2mkTJkRjRQQUOE/STAYAHEAD-DMP> <http://purl.org/dc/terms/hasVersion> \"v1.0.0\"",
+   "<https://w3id.org/np/RAU1Mo98h2lw3zWADMKx8V7Q03uQNyu2mkTJkRjRQQUOE/STAYAHEAD-DMP> <http://purl.org/dc/terms/language> <https://www.omg.org/spec/LCC/Languages/LaISO639-1-LanguageCodes/en>",
+   "<https://w3id.org/np/RAU1Mo98h2lw3zWADMKx8V7Q03uQNyu2mkTJkRjRQQUOE/STAYAHEAD-DMP> <http://purl.org/dc/terms/publisher> <https://ror.org/027bh9e22>",
+   "<https://w3id.org/np/RAU1Mo98h2lw3zWADMKx8V7Q03uQNyu2mkTJkRjRQQUOE/STAYAHEAD-DMP> <http://purl.org/dc/terms/subject> <http://aims.fao.org/aos/agrovoc/c_4318>",
+   "<https://w3id.org/np/RAU1Mo98h2lw3zWADMKx8V7Q03uQNyu2mkTJkRjRQQUOE/STAYAHEAD-DMP> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/fair/ff/terms/Data-Management-Plan>",
+   "<https://w3id.org/np/RAU1Mo98h2lw3zWADMKx8V7Q03uQNyu2mkTJkRjRQQUOE/STAYAHEAD-DMP> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/fdof/ontology#FAIRDigitalObject>",
+   "<https://w3id.org/np/RAU1Mo98h2lw3zWADMKx8V7Q03uQNyu2mkTJkRjRQQUOE/STAYAHEAD-DMP> <http://www.w3.org/2000/01/rdf-schema#comment> \"The data management plan for project StayAhead.\"",
+   "<https://w3id.org/np/RAU1Mo98h2lw3zWADMKx8V7Q03uQNyu2mkTJkRjRQQUOE/STAYAHEAD-DMP> <http://www.w3.org/2000/01/rdf-schema#label> \"Data Management Plan for STAYAHEAD\"",
+   "<https://w3id.org/np/RAU1Mo98h2lw3zWADMKx8V7Q03uQNyu2mkTJkRjRQQUOE/STAYAHEAD-DMP> <https://schema.org/funder> <https://ror.org/056cwr036>",
+   "<https://w3id.org/np/RAU1Mo98h2lw3zWADMKx8V7Q03uQNyu2mkTJkRjRQQUOE/STAYAHEAD-DMP> <https://w3id.org/dcso/ns/core#hasProject> <https://w3id.org/np/RAqpkNMBQyEWP_jhK1R8IBobPzCrWVL6NEID8gmxDeYOs/StayAhead-Project>",
+   "<https://w3id.org/np/RAU1Mo98h2lw3zWADMKx8V7Q03uQNyu2mkTJkRjRQQUOE/STAYAHEAD-DMP> <https://w3id.org/fdof/ontology#hasMetadata> <https://w3id.org/np/RAU1Mo98h2lw3zWADMKx8V7Q03uQNyu2mkTJkRjRQQUOE>",
+   "<https://w3id.org/np/RAU1Mo98h2lw3zWADMKx8V7Q03uQNyu2mkTJkRjRQQUOE/STAYAHEAD-DMP> <https://www.w3.org/ns/dcat#contactPoint> \"e.a.schultes@lacdr.leidenuniv.nl\"",
+   "<https://w3id.org/np/RAU1Mo98h2lw3zWADMKx8V7Q03uQNyu2mkTJkRjRQQUOE/STAYAHEAD-DMP> <https://www.w3.org/ns/dcat#endDate> \"2026-03-31\"",
+   "<https://w3id.org/np/RAU1Mo98h2lw3zWADMKx8V7Q03uQNyu2mkTJkRjRQQUOE/STAYAHEAD-DMP> <https://www.w3.org/ns/dcat#startDate> \"2022-03-01\""
+  ],
+  "provenance_ntriples": [
+   "<https://w3id.org/np/RAU1Mo98h2lw3zWADMKx8V7Q03uQNyu2mkTJkRjRQQUOE/assertion> <http://www.w3.org/ns/prov#wasAttributedTo> <https://orcid.org/0000-0001-8888-635X>"
+  ]
+ },
+ {
+  "file": "RAhhJkJfQF31Lmo7ReoPTEKfVImYoouPZQ5_tmAUMomW8.trig",
+  "nanopub": "https://w3id.org/np/RAhhJkJfQF31Lmo7ReoPTEKfVImYoouPZQ5_tmAUMomW8",
+  "nanopub_types": [],
+  "introduces": [
+   "https://w3id.org/np/RAhhJkJfQF31Lmo7ReoPTEKfVImYoouPZQ5_tmAUMomW8/Hypermarker-Project"
+  ],
+  "describes": [],
+  "embeds": [],
+  "supersedes": [],
+  "conformsTo": [],
+  "created": [
+   "2025-07-13T21:51:05.851000+00:00"
+  ],
+  "signedBy": [
+   "https://orcid.org/0000-0001-8888-635X"
+  ],
+  "pubkey_sha256_12": "e21a1cb736a3",
+  "templates": {
+   "wasCreatedFromTemplate": [
+    "https://w3id.org/np/RAD1ncuyMZ55LXSbgzqrVSs4RVjb9VjmNmrsN1TAvmokc"
+   ],
+   "wasCreatedFromProvenanceTemplate": [
+    "https://w3id.org/np/RA7lSq6MuK_TIC6JMSHvLtee3lpLoZDOqLJCLXevnrPoU"
+   ],
+   "wasCreatedFromPubinfoTemplate": [
+    "http://purl.org/np/RAxuGRKID6yNg63V5Mf0ot2NjncOnodh-mkN3qT_1txGI",
+    "https://w3id.org/np/RA0J4vUn_dekg-U1kK3AOEt02p9mT2WO03uGxLDec1jLw",
+    "https://w3id.org/np/RARW4MsFkHuwjycNElvEVtuMjpf4yWDL10-0C5l2MqqRQ",
+    "https://w3id.org/np/RAukAcWHRDlkqxk7H2XNSegc1WnHI569INvNr-xdptDGI"
+   ]
+  },
+  "assertion_subjects": [
+   "https://osf.io/b3u7r",
+   "https://w3id.org/np/RAhhJkJfQF31Lmo7ReoPTEKfVImYoouPZQ5_tmAUMomW8/Hypermarker-Project"
+  ],
+  "types_by_subject": {
+   "https://osf.io/b3u7r": [],
+   "https://w3id.org/np/RAhhJkJfQF31Lmo7ReoPTEKfVImYoouPZQ5_tmAUMomW8/Hypermarker-Project": [
+    "https://w3id.org/fair/ff/terms/Project",
+    "https://w3id.org/fdof/ontology#FAIRDigitalObject"
+   ]
+  },
+  "labels_by_subject": {
+   "https://osf.io/b3u7r": [],
+   "https://w3id.org/np/RAhhJkJfQF31Lmo7ReoPTEKfVImYoouPZQ5_tmAUMomW8/Hypermarker-Project": [
+    "HYPERMARKER"
+   ]
+  },
+  "osf_links": [
+   "https://osf.io/download/b3u7r/"
+  ],
+  "assertion_ntriples": [
+   "<https://osf.io/b3u7r> <http://purl.org/dc/terms/issued> \"2022-12-08\"",
+   "<https://osf.io/b3u7r> <http://purl.org/dc/terms/license> <http://purl.org/np/RAQ__sGdY_Qc7l1O_zmn4nr-pMBOxKU04Ur9s998rS6Fc#CC-BY-4.0>",
+   "<https://osf.io/b3u7r> <https://w3id.org/fdof/ontology#hasEncodingFormat> <https://www.iana.org/assignments/media-types/application/pdf>",
+   "<https://osf.io/b3u7r> <https://w3id.org/fdof/ontology#materializes> <https://w3id.org/np/RAhhJkJfQF31Lmo7ReoPTEKfVImYoouPZQ5_tmAUMomW8/Hypermarker-Project>",
+   "<https://osf.io/b3u7r> <https://www.w3.org/ns/dcat#accessURL> <https://osf.io/download/b3u7r/>",
+   "<https://w3id.org/np/RAhhJkJfQF31Lmo7ReoPTEKfVImYoouPZQ5_tmAUMomW8/Hypermarker-Project> <http://purl.org/dc/terms/creator> <https://orcid.org/0000-0001-8888-635X>",
+   "<https://w3id.org/np/RAhhJkJfQF31Lmo7ReoPTEKfVImYoouPZQ5_tmAUMomW8/Hypermarker-Project> <http://purl.org/dc/terms/isPartOf> <https://w3id.org/np/RA3xtTinqm5M7-9mwqXZkU9Ngr8_0gPzBrzKWS_JY0uYg>",
+   "<https://w3id.org/np/RAhhJkJfQF31Lmo7ReoPTEKfVImYoouPZQ5_tmAUMomW8/Hypermarker-Project> <http://purl.org/dc/terms/language> <https://www.omg.org/spec/LCC/Languages/LaISO639-1-LanguageCodes/en>",
+   "<https://w3id.org/np/RAhhJkJfQF31Lmo7ReoPTEKfVImYoouPZQ5_tmAUMomW8/Hypermarker-Project> <http://purl.org/dc/terms/publisher> <https://ror.org/019w4f821>",
+   "<https://w3id.org/np/RAhhJkJfQF31Lmo7ReoPTEKfVImYoouPZQ5_tmAUMomW8/Hypermarker-Project> <http://purl.org/dc/terms/subject> <http://aims.fao.org/aos/agrovoc/c_4318>",
+   "<https://w3id.org/np/RAhhJkJfQF31Lmo7ReoPTEKfVImYoouPZQ5_tmAUMomW8/Hypermarker-Project> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/fair/ff/terms/Project>",
+   "<https://w3id.org/np/RAhhJkJfQF31Lmo7ReoPTEKfVImYoouPZQ5_tmAUMomW8/Hypermarker-Project> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/fdof/ontology#FAIRDigitalObject>",
+   "<https://w3id.org/np/RAhhJkJfQF31Lmo7ReoPTEKfVImYoouPZQ5_tmAUMomW8/Hypermarker-Project> <http://www.w3.org/2000/01/rdf-schema#comment> \"Personalised pharmacometabolomic optimisation of treatment for hypertension\"",
+   "<https://w3id.org/np/RAhhJkJfQF31Lmo7ReoPTEKfVImYoouPZQ5_tmAUMomW8/Hypermarker-Project> <http://www.w3.org/2000/01/rdf-schema#label> \"HYPERMARKER\"",
+   "<https://w3id.org/np/RAhhJkJfQF31Lmo7ReoPTEKfVImYoouPZQ5_tmAUMomW8/Hypermarker-Project> <https://schema.org/funder> <https://ror.org/019w4f821>",
+   "<https://w3id.org/np/RAhhJkJfQF31Lmo7ReoPTEKfVImYoouPZQ5_tmAUMomW8/Hypermarker-Project> <https://w3id.org/fair/ff/has-dmp> <https://w3id.org/np/RACLycWm4_ns4UEtRse4uY3bPZGHBdW1fufvn7ivAlAf8>",
+   "<https://w3id.org/np/RAhhJkJfQF31Lmo7ReoPTEKfVImYoouPZQ5_tmAUMomW8/Hypermarker-Project> <https://w3id.org/fair/ff/has-grant-id> \"101095480\"",
+   "<https://w3id.org/np/RAhhJkJfQF31Lmo7ReoPTEKfVImYoouPZQ5_tmAUMomW8/Hypermarker-Project> <https://w3id.org/fair/ff/has-method> <https://w3id.org/np/RAhpepqj9IWw8uiQMIsr9hlpU-zGSUJGpC7xGeZGulZPc>",
+   "<https://w3id.org/np/RAhhJkJfQF31Lmo7ReoPTEKfVImYoouPZQ5_tmAUMomW8/Hypermarker-Project> <https://w3id.org/fair/ff/has-method> <https://w3id.org/np/RAnMhoLfY62A-HgMqw5fbkjTBM5nDP765bUGRGJGNy_dw>",
+   "<https://w3id.org/np/RAhhJkJfQF31Lmo7ReoPTEKfVImYoouPZQ5_tmAUMomW8/Hypermarker-Project> <https://w3id.org/fair/ff/terms/is-in-response-to> <https://w3id.org/np/RASAA0Dou25uBsH6Z4wBNVKCmnfNj2rFYZ90qpX60tCeo>",
+   "<https://w3id.org/np/RAhhJkJfQF31Lmo7ReoPTEKfVImYoouPZQ5_tmAUMomW8/Hypermarker-Project> <https://w3id.org/fdof/ontology#hasMetadata> <https://w3id.org/np/RAhhJkJfQF31Lmo7ReoPTEKfVImYoouPZQ5_tmAUMomW8>",
+   "<https://w3id.org/np/RAhhJkJfQF31Lmo7ReoPTEKfVImYoouPZQ5_tmAUMomW8/Hypermarker-Project> <https://www.w3.org/ns/dcat#contactPoint> \"e.a.schultes@lacdr.leidenuniv.nl\"",
+   "<https://w3id.org/np/RAhhJkJfQF31Lmo7ReoPTEKfVImYoouPZQ5_tmAUMomW8/Hypermarker-Project> <https://www.w3.org/ns/dcat#endDate> \"2026-12-31\"",
+   "<https://w3id.org/np/RAhhJkJfQF31Lmo7ReoPTEKfVImYoouPZQ5_tmAUMomW8/Hypermarker-Project> <https://www.w3.org/ns/dcat#startDate> \"2023-01-01\""
+  ],
+  "provenance_ntriples": [
+   "<https://w3id.org/np/RAhhJkJfQF31Lmo7ReoPTEKfVImYoouPZQ5_tmAUMomW8/assertion> <http://www.w3.org/ns/prov#wasAttributedTo> <https://orcid.org/0000-0001-8888-635X>"
+  ]
+ },
+ {
+  "file": "RAhpepqj9IWw8uiQMIsr9hlpU-zGSUJGpC7xGeZGulZPc.trig",
+  "nanopub": "https://w3id.org/np/RAhpepqj9IWw8uiQMIsr9hlpU-zGSUJGpC7xGeZGulZPc",
+  "nanopub_types": [],
+  "introduces": [
+   "https://w3id.org/np/RAhpepqj9IWw8uiQMIsr9hlpU-zGSUJGpC7xGeZGulZPc/HYPERMARKER-Methods2"
+  ],
+  "describes": [],
+  "embeds": [],
+  "supersedes": [],
+  "conformsTo": [],
+  "created": [
+   "2025-07-13T21:45:17.302000+00:00"
+  ],
+  "signedBy": [
+   "https://orcid.org/0000-0001-8888-635X"
+  ],
+  "pubkey_sha256_12": "e21a1cb736a3",
+  "templates": {
+   "wasCreatedFromTemplate": [
+    "https://w3id.org/np/RAiTC_0sDVwAxjmIQ3aXotBJ-sdtkcILLTFDfULH61SBU"
+   ],
+   "wasCreatedFromProvenanceTemplate": [
+    "https://w3id.org/np/RA7lSq6MuK_TIC6JMSHvLtee3lpLoZDOqLJCLXevnrPoU"
+   ],
+   "wasCreatedFromPubinfoTemplate": [
+    "http://purl.org/np/RAxuGRKID6yNg63V5Mf0ot2NjncOnodh-mkN3qT_1txGI",
+    "https://w3id.org/np/RA0J4vUn_dekg-U1kK3AOEt02p9mT2WO03uGxLDec1jLw",
+    "https://w3id.org/np/RAMEgudZsQ1bh1fZhfYnkthqH6YSXpghSE_DEN1I-6eAI",
+    "https://w3id.org/np/RARW4MsFkHuwjycNElvEVtuMjpf4yWDL10-0C5l2MqqRQ",
+    "https://w3id.org/np/RAukAcWHRDlkqxk7H2XNSegc1WnHI569INvNr-xdptDGI"
+   ]
+  },
+  "assertion_subjects": [
+   "https://osf.io/sgv7y",
+   "https://w3id.org/np/RAhpepqj9IWw8uiQMIsr9hlpU-zGSUJGpC7xGeZGulZPc/HYPERMARKER-Methods2"
+  ],
+  "types_by_subject": {
+   "https://osf.io/sgv7y": [],
+   "https://w3id.org/np/RAhpepqj9IWw8uiQMIsr9hlpU-zGSUJGpC7xGeZGulZPc/HYPERMARKER-Methods2": [
+    "https://w3id.org/fair/ff/terms/Method",
+    "https://w3id.org/fdof/ontology#FAIRDigitalObject"
+   ]
+  },
+  "labels_by_subject": {
+   "https://osf.io/sgv7y": [],
+   "https://w3id.org/np/RAhpepqj9IWw8uiQMIsr9hlpU-zGSUJGpC7xGeZGulZPc/HYPERMARKER-Methods2": [
+    "Measurements for Global Polar analysis in project Hypermarker"
+   ]
+  },
+  "osf_links": [
+   "https://osf.io/download/sgv7y/"
+  ],
+  "assertion_ntriples": [
+   "<https://osf.io/sgv7y> <http://purl.org/dc/terms/issued> \"2025-07-01\"",
+   "<https://osf.io/sgv7y> <http://purl.org/dc/terms/license> <http://purl.org/np/RAQ__sGdY_Qc7l1O_zmn4nr-pMBOxKU04Ur9s998rS6Fc#CC-BY-4.0>",
+   "<https://osf.io/sgv7y> <https://w3id.org/fdof/ontology#hasEncodingFormat> <https://www.iana.org/assignments/media-types/application/pdf>",
+   "<https://osf.io/sgv7y> <https://w3id.org/fdof/ontology#materializes> <https://w3id.org/np/RAhpepqj9IWw8uiQMIsr9hlpU-zGSUJGpC7xGeZGulZPc/HYPERMARKER-Methods2>",
+   "<https://osf.io/sgv7y> <https://www.w3.org/ns/dcat#accessURL> <https://osf.io/download/sgv7y/>",
+   "<https://w3id.org/np/RAhpepqj9IWw8uiQMIsr9hlpU-zGSUJGpC7xGeZGulZPc/HYPERMARKER-Methods2> <http://purl.org/dc/terms/creator> <https://orcid.org/0000-0001-8888-635X>",
+   "<https://w3id.org/np/RAhpepqj9IWw8uiQMIsr9hlpU-zGSUJGpC7xGeZGulZPc/HYPERMARKER-Methods2> <http://purl.org/dc/terms/hasVersion> \"v1.0.0\"",
+   "<https://w3id.org/np/RAhpepqj9IWw8uiQMIsr9hlpU-zGSUJGpC7xGeZGulZPc/HYPERMARKER-Methods2> <http://purl.org/dc/terms/isPartOf> <https://w3id.org/np/RAL2KgUmr9_peIN4S6Q-GuPviiJuSaYG3MfYGHpBeXZBI/Hypermarker-Project>",
+   "<https://w3id.org/np/RAhpepqj9IWw8uiQMIsr9hlpU-zGSUJGpC7xGeZGulZPc/HYPERMARKER-Methods2> <http://purl.org/dc/terms/language> <https://www.omg.org/spec/LCC/Languages/LaISO639-1-LanguageCodes/en>",
+   "<https://w3id.org/np/RAhpepqj9IWw8uiQMIsr9hlpU-zGSUJGpC7xGeZGulZPc/HYPERMARKER-Methods2> <http://purl.org/dc/terms/publisher> <https://ror.org/027bh9e22>",
+   "<https://w3id.org/np/RAhpepqj9IWw8uiQMIsr9hlpU-zGSUJGpC7xGeZGulZPc/HYPERMARKER-Methods2> <http://purl.org/dc/terms/subject> <http://aims.fao.org/aos/agrovoc/c_4318>",
+   "<https://w3id.org/np/RAhpepqj9IWw8uiQMIsr9hlpU-zGSUJGpC7xGeZGulZPc/HYPERMARKER-Methods2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/fair/ff/terms/Method>",
+   "<https://w3id.org/np/RAhpepqj9IWw8uiQMIsr9hlpU-zGSUJGpC7xGeZGulZPc/HYPERMARKER-Methods2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/fdof/ontology#FAIRDigitalObject>",
+   "<https://w3id.org/np/RAhpepqj9IWw8uiQMIsr9hlpU-zGSUJGpC7xGeZGulZPc/HYPERMARKER-Methods2> <http://www.w3.org/2000/01/rdf-schema#comment> \"Measurements for Global Polar analysis. SOP124B01 version: 01\"",
+   "<https://w3id.org/np/RAhpepqj9IWw8uiQMIsr9hlpU-zGSUJGpC7xGeZGulZPc/HYPERMARKER-Methods2> <http://www.w3.org/2000/01/rdf-schema#label> \"Measurements for Global Polar analysis in project Hypermarker\"",
+   "<https://w3id.org/np/RAhpepqj9IWw8uiQMIsr9hlpU-zGSUJGpC7xGeZGulZPc/HYPERMARKER-Methods2> <https://schema.org/funder> <https://ror.org/019w4f821>",
+   "<https://w3id.org/np/RAhpepqj9IWw8uiQMIsr9hlpU-zGSUJGpC7xGeZGulZPc/HYPERMARKER-Methods2> <https://w3id.org/fdof/ontology#hasMetadata> <https://w3id.org/np/RAhpepqj9IWw8uiQMIsr9hlpU-zGSUJGpC7xGeZGulZPc>",
+   "<https://w3id.org/np/RAhpepqj9IWw8uiQMIsr9hlpU-zGSUJGpC7xGeZGulZPc/HYPERMARKER-Methods2> <https://www.w3.org/ns/dcat#contactPoint> \"e.a.schultes@lacdr.leidenuniv.nl\""
+  ],
+  "provenance_ntriples": [
+   "<https://w3id.org/np/RAhpepqj9IWw8uiQMIsr9hlpU-zGSUJGpC7xGeZGulZPc/assertion> <http://www.w3.org/ns/prov#wasAttributedTo> <https://orcid.org/0000-0001-8888-635X>"
+  ]
+ },
+ {
+  "file": "RAjVt8HI8gn9WJwSVIeRRfyVLixF0yKx258RRDM1S2sKI.trig",
+  "nanopub": "https://w3id.org/np/RAjVt8HI8gn9WJwSVIeRRfyVLixF0yKx258RRDM1S2sKI",
+  "nanopub_types": [],
+  "introduces": [
+   "https://w3id.org/np/RAjVt8HI8gn9WJwSVIeRRfyVLixF0yKx258RRDM1S2sKI/STAYAHEAD-Methods1"
+  ],
+  "describes": [],
+  "embeds": [],
+  "supersedes": [],
+  "conformsTo": [],
+  "created": [
+   "2025-07-13T21:26:33.383000+00:00"
+  ],
+  "signedBy": [
+   "https://orcid.org/0000-0001-8888-635X"
+  ],
+  "pubkey_sha256_12": "e21a1cb736a3",
+  "templates": {
+   "wasCreatedFromTemplate": [
+    "https://w3id.org/np/RAiTC_0sDVwAxjmIQ3aXotBJ-sdtkcILLTFDfULH61SBU"
+   ],
+   "wasCreatedFromProvenanceTemplate": [
+    "https://w3id.org/np/RA7lSq6MuK_TIC6JMSHvLtee3lpLoZDOqLJCLXevnrPoU"
+   ],
+   "wasCreatedFromPubinfoTemplate": [
+    "http://purl.org/np/RAxuGRKID6yNg63V5Mf0ot2NjncOnodh-mkN3qT_1txGI",
+    "https://w3id.org/np/RA0J4vUn_dekg-U1kK3AOEt02p9mT2WO03uGxLDec1jLw",
+    "https://w3id.org/np/RAMEgudZsQ1bh1fZhfYnkthqH6YSXpghSE_DEN1I-6eAI",
+    "https://w3id.org/np/RARW4MsFkHuwjycNElvEVtuMjpf4yWDL10-0C5l2MqqRQ",
+    "https://w3id.org/np/RAukAcWHRDlkqxk7H2XNSegc1WnHI569INvNr-xdptDGI"
+   ]
+  },
+  "assertion_subjects": [
+   "https://osf.io/bxae4",
+   "https://w3id.org/np/RAjVt8HI8gn9WJwSVIeRRfyVLixF0yKx258RRDM1S2sKI/STAYAHEAD-Methods1"
+  ],
+  "types_by_subject": {
+   "https://osf.io/bxae4": [],
+   "https://w3id.org/np/RAjVt8HI8gn9WJwSVIeRRfyVLixF0yKx258RRDM1S2sKI/STAYAHEAD-Methods1": [
+    "https://w3id.org/fair/ff/terms/Method",
+    "https://w3id.org/fdof/ontology#FAIRDigitalObject"
+   ]
+  },
+  "labels_by_subject": {
+   "https://osf.io/bxae4": [],
+   "https://w3id.org/np/RAjVt8HI8gn9WJwSVIeRRfyVLixF0yKx258RRDM1S2sKI/STAYAHEAD-Methods1": [
+    "Methods for project STAYAHEAD"
+   ]
+  },
+  "osf_links": [
+   "https://osf.io/download/bxae4/"
+  ],
+  "assertion_ntriples": [
+   "<https://osf.io/bxae4> <http://purl.org/dc/terms/issued> \"2025-07-01\"",
+   "<https://osf.io/bxae4> <http://purl.org/dc/terms/license> <http://purl.org/np/RAQ__sGdY_Qc7l1O_zmn4nr-pMBOxKU04Ur9s998rS6Fc#CC-BY-4.0>",
+   "<https://osf.io/bxae4> <https://w3id.org/fdof/ontology#hasEncodingFormat> <https://www.iana.org/assignments/media-types/application/pdf>",
+   "<https://osf.io/bxae4> <https://w3id.org/fdof/ontology#materializes> <https://w3id.org/np/RAjVt8HI8gn9WJwSVIeRRfyVLixF0yKx258RRDM1S2sKI/STAYAHEAD-Methods1>",
+   "<https://osf.io/bxae4> <https://www.w3.org/ns/dcat#accessURL> <https://osf.io/download/bxae4/>",
+   "<https://w3id.org/np/RAjVt8HI8gn9WJwSVIeRRfyVLixF0yKx258RRDM1S2sKI/STAYAHEAD-Methods1> <http://purl.org/dc/terms/contributor> <https://orcid.org/0000-0001-8888-635X>",
+   "<https://w3id.org/np/RAjVt8HI8gn9WJwSVIeRRfyVLixF0yKx258RRDM1S2sKI/STAYAHEAD-Methods1> <http://purl.org/dc/terms/creator> <https://orcid.org/0009-0004-2188-0817>",
+   "<https://w3id.org/np/RAjVt8HI8gn9WJwSVIeRRfyVLixF0yKx258RRDM1S2sKI/STAYAHEAD-Methods1> <http://purl.org/dc/terms/hasVersion> \"v1.0.0\"",
+   "<https://w3id.org/np/RAjVt8HI8gn9WJwSVIeRRfyVLixF0yKx258RRDM1S2sKI/STAYAHEAD-Methods1> <http://purl.org/dc/terms/isPartOf> <https://w3id.org/np/RAqpkNMBQyEWP_jhK1R8IBobPzCrWVL6NEID8gmxDeYOs/StayAhead-Project>",
+   "<https://w3id.org/np/RAjVt8HI8gn9WJwSVIeRRfyVLixF0yKx258RRDM1S2sKI/STAYAHEAD-Methods1> <http://purl.org/dc/terms/language> <https://www.omg.org/spec/LCC/Languages/LaISO639-1-LanguageCodes/en>",
+   "<https://w3id.org/np/RAjVt8HI8gn9WJwSVIeRRfyVLixF0yKx258RRDM1S2sKI/STAYAHEAD-Methods1> <http://purl.org/dc/terms/publisher> <https://ror.org/027bh9e22>",
+   "<https://w3id.org/np/RAjVt8HI8gn9WJwSVIeRRfyVLixF0yKx258RRDM1S2sKI/STAYAHEAD-Methods1> <http://purl.org/dc/terms/subject> <http://aims.fao.org/aos/agrovoc/c_4318>",
+   "<https://w3id.org/np/RAjVt8HI8gn9WJwSVIeRRfyVLixF0yKx258RRDM1S2sKI/STAYAHEAD-Methods1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/fair/ff/terms/Method>",
+   "<https://w3id.org/np/RAjVt8HI8gn9WJwSVIeRRfyVLixF0yKx258RRDM1S2sKI/STAYAHEAD-Methods1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/fdof/ontology#FAIRDigitalObject>",
+   "<https://w3id.org/np/RAjVt8HI8gn9WJwSVIeRRfyVLixF0yKx258RRDM1S2sKI/STAYAHEAD-Methods1> <http://www.w3.org/2000/01/rdf-schema#comment> \"This is a master's thesis that gives detailed computational and data handeling methods for project StayAhead.\"",
+   "<https://w3id.org/np/RAjVt8HI8gn9WJwSVIeRRfyVLixF0yKx258RRDM1S2sKI/STAYAHEAD-Methods1> <http://www.w3.org/2000/01/rdf-schema#label> \"Methods for project STAYAHEAD\"",
+   "<https://w3id.org/np/RAjVt8HI8gn9WJwSVIeRRfyVLixF0yKx258RRDM1S2sKI/STAYAHEAD-Methods1> <https://schema.org/funder> <https://ror.org/056cwr036>",
+   "<https://w3id.org/np/RAjVt8HI8gn9WJwSVIeRRfyVLixF0yKx258RRDM1S2sKI/STAYAHEAD-Methods1> <https://w3id.org/fdof/ontology#hasMetadata> <https://w3id.org/np/RAjVt8HI8gn9WJwSVIeRRfyVLixF0yKx258RRDM1S2sKI>",
+   "<https://w3id.org/np/RAjVt8HI8gn9WJwSVIeRRfyVLixF0yKx258RRDM1S2sKI/STAYAHEAD-Methods1> <https://www.w3.org/ns/dcat#contactPoint> \"e.a.schultes@lacdr.leidenuniv.nl\""
+  ],
+  "provenance_ntriples": [
+   "<https://w3id.org/np/RAjVt8HI8gn9WJwSVIeRRfyVLixF0yKx258RRDM1S2sKI/assertion> <http://www.w3.org/ns/prov#wasAttributedTo> <https://orcid.org/0000-0001-8888-635X>"
+  ]
+ },
+ {
+  "file": "RAnMhoLfY62A-HgMqw5fbkjTBM5nDP765bUGRGJGNy_dw.trig",
+  "nanopub": "https://w3id.org/np/RAnMhoLfY62A-HgMqw5fbkjTBM5nDP765bUGRGJGNy_dw",
+  "nanopub_types": [],
+  "introduces": [
+   "https://w3id.org/np/RAnMhoLfY62A-HgMqw5fbkjTBM5nDP765bUGRGJGNy_dw/HYPERMARKER-Methods1"
+  ],
+  "describes": [],
+  "embeds": [],
+  "supersedes": [],
+  "conformsTo": [],
+  "created": [
+   "2025-07-13T21:42:51.688000+00:00"
+  ],
+  "signedBy": [
+   "https://orcid.org/0000-0001-8888-635X"
+  ],
+  "pubkey_sha256_12": "e21a1cb736a3",
+  "templates": {
+   "wasCreatedFromTemplate": [
+    "https://w3id.org/np/RAiTC_0sDVwAxjmIQ3aXotBJ-sdtkcILLTFDfULH61SBU"
+   ],
+   "wasCreatedFromProvenanceTemplate": [
+    "https://w3id.org/np/RA7lSq6MuK_TIC6JMSHvLtee3lpLoZDOqLJCLXevnrPoU"
+   ],
+   "wasCreatedFromPubinfoTemplate": [
+    "http://purl.org/np/RAxuGRKID6yNg63V5Mf0ot2NjncOnodh-mkN3qT_1txGI",
+    "https://w3id.org/np/RA0J4vUn_dekg-U1kK3AOEt02p9mT2WO03uGxLDec1jLw",
+    "https://w3id.org/np/RAMEgudZsQ1bh1fZhfYnkthqH6YSXpghSE_DEN1I-6eAI",
+    "https://w3id.org/np/RARW4MsFkHuwjycNElvEVtuMjpf4yWDL10-0C5l2MqqRQ",
+    "https://w3id.org/np/RAukAcWHRDlkqxk7H2XNSegc1WnHI569INvNr-xdptDGI"
+   ]
+  },
+  "assertion_subjects": [
+   "https://osf.io/e4yjx",
+   "https://w3id.org/np/RAnMhoLfY62A-HgMqw5fbkjTBM5nDP765bUGRGJGNy_dw/HYPERMARKER-Methods1"
+  ],
+  "types_by_subject": {
+   "https://osf.io/e4yjx": [],
+   "https://w3id.org/np/RAnMhoLfY62A-HgMqw5fbkjTBM5nDP765bUGRGJGNy_dw/HYPERMARKER-Methods1": [
+    "https://w3id.org/fair/ff/terms/Method",
+    "https://w3id.org/fdof/ontology#FAIRDigitalObject"
+   ]
+  },
+  "labels_by_subject": {
+   "https://osf.io/e4yjx": [],
+   "https://w3id.org/np/RAnMhoLfY62A-HgMqw5fbkjTBM5nDP765bUGRGJGNy_dw/HYPERMARKER-Methods1": [
+    "Methods for sample preparation in project Hypermarker"
+   ]
+  },
+  "osf_links": [
+   "https://osf.io/download/e4yjx/"
+  ],
+  "assertion_ntriples": [
+   "<https://osf.io/e4yjx> <http://purl.org/dc/terms/issued> \"2025-07-01\"",
+   "<https://osf.io/e4yjx> <http://purl.org/dc/terms/license> <http://purl.org/np/RAQ__sGdY_Qc7l1O_zmn4nr-pMBOxKU04Ur9s998rS6Fc#CC-BY-4.0>",
+   "<https://osf.io/e4yjx> <https://w3id.org/fdof/ontology#hasEncodingFormat> <https://www.iana.org/assignments/media-types/application/pdf>",
+   "<https://osf.io/e4yjx> <https://w3id.org/fdof/ontology#materializes> <https://w3id.org/np/RAnMhoLfY62A-HgMqw5fbkjTBM5nDP765bUGRGJGNy_dw/HYPERMARKER-Methods1>",
+   "<https://osf.io/e4yjx> <https://www.w3.org/ns/dcat#accessURL> <https://osf.io/download/e4yjx/>",
+   "<https://w3id.org/np/RAnMhoLfY62A-HgMqw5fbkjTBM5nDP765bUGRGJGNy_dw/HYPERMARKER-Methods1> <http://purl.org/dc/terms/creator> <https://orcid.org/0000-0001-8888-635X>",
+   "<https://w3id.org/np/RAnMhoLfY62A-HgMqw5fbkjTBM5nDP765bUGRGJGNy_dw/HYPERMARKER-Methods1> <http://purl.org/dc/terms/hasVersion> \"v1.0.0\"",
+   "<https://w3id.org/np/RAnMhoLfY62A-HgMqw5fbkjTBM5nDP765bUGRGJGNy_dw/HYPERMARKER-Methods1> <http://purl.org/dc/terms/isPartOf> <https://w3id.org/np/RAL2KgUmr9_peIN4S6Q-GuPviiJuSaYG3MfYGHpBeXZBI/Hypermarker-Project>",
+   "<https://w3id.org/np/RAnMhoLfY62A-HgMqw5fbkjTBM5nDP765bUGRGJGNy_dw/HYPERMARKER-Methods1> <http://purl.org/dc/terms/language> <https://www.omg.org/spec/LCC/Languages/LaISO639-1-LanguageCodes/en>",
+   "<https://w3id.org/np/RAnMhoLfY62A-HgMqw5fbkjTBM5nDP765bUGRGJGNy_dw/HYPERMARKER-Methods1> <http://purl.org/dc/terms/publisher> <https://ror.org/027bh9e22>",
+   "<https://w3id.org/np/RAnMhoLfY62A-HgMqw5fbkjTBM5nDP765bUGRGJGNy_dw/HYPERMARKER-Methods1> <http://purl.org/dc/terms/subject> <http://aims.fao.org/aos/agrovoc/c_4318>",
+   "<https://w3id.org/np/RAnMhoLfY62A-HgMqw5fbkjTBM5nDP765bUGRGJGNy_dw/HYPERMARKER-Methods1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/fair/ff/terms/Method>",
+   "<https://w3id.org/np/RAnMhoLfY62A-HgMqw5fbkjTBM5nDP765bUGRGJGNy_dw/HYPERMARKER-Methods1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/fdof/ontology#FAIRDigitalObject>",
+   "<https://w3id.org/np/RAnMhoLfY62A-HgMqw5fbkjTBM5nDP765bUGRGJGNy_dw/HYPERMARKER-Methods1> <http://www.w3.org/2000/01/rdf-schema#comment> \"Sample preparation for Polar Global Untargeted RPLC-ESI-TOF analysis. SOP 124 version: 01\"",
+   "<https://w3id.org/np/RAnMhoLfY62A-HgMqw5fbkjTBM5nDP765bUGRGJGNy_dw/HYPERMARKER-Methods1> <http://www.w3.org/2000/01/rdf-schema#label> \"Methods for sample preparation in project Hypermarker\"",
+   "<https://w3id.org/np/RAnMhoLfY62A-HgMqw5fbkjTBM5nDP765bUGRGJGNy_dw/HYPERMARKER-Methods1> <https://schema.org/funder> <https://ror.org/019w4f821>",
+   "<https://w3id.org/np/RAnMhoLfY62A-HgMqw5fbkjTBM5nDP765bUGRGJGNy_dw/HYPERMARKER-Methods1> <https://w3id.org/fdof/ontology#hasMetadata> <https://w3id.org/np/RAnMhoLfY62A-HgMqw5fbkjTBM5nDP765bUGRGJGNy_dw>",
+   "<https://w3id.org/np/RAnMhoLfY62A-HgMqw5fbkjTBM5nDP765bUGRGJGNy_dw/HYPERMARKER-Methods1> <https://www.w3.org/ns/dcat#contactPoint> \"e.a.schultes@lacdr.leidenuniv.nl\""
+  ],
+  "provenance_ntriples": [
+   "<https://w3id.org/np/RAnMhoLfY62A-HgMqw5fbkjTBM5nDP765bUGRGJGNy_dw/assertion> <http://www.w3.org/ns/prov#wasAttributedTo> <https://orcid.org/0000-0001-8888-635X>"
+  ]
+ },
+ {
+  "file": "RAnQSVXSxfY3fIdW4f25K_j4imftJ_ijyigLIvS907R8c.trig",
+  "nanopub": "https://w3id.org/np/RAnQSVXSxfY3fIdW4f25K_j4imftJ_ijyigLIvS907R8c",
+  "nanopub_types": [],
+  "introduces": [
+   "https://w3id.org/np/RAnQSVXSxfY3fIdW4f25K_j4imftJ_ijyigLIvS907R8c/STAYAHEAD-Article1"
+  ],
+  "describes": [],
+  "embeds": [],
+  "supersedes": [],
+  "conformsTo": [],
+  "created": [
+   "2025-07-13T21:29:37.084000+00:00"
+  ],
+  "signedBy": [
+   "https://orcid.org/0000-0001-8888-635X"
+  ],
+  "pubkey_sha256_12": "e21a1cb736a3",
+  "templates": {
+   "wasCreatedFromTemplate": [
+    "https://w3id.org/np/RArM5GTwgxg9qslGX-XiQ-KTTUwdoM0KB1YqmT4GqTizA"
+   ],
+   "wasCreatedFromProvenanceTemplate": [
+    "https://w3id.org/np/RA7lSq6MuK_TIC6JMSHvLtee3lpLoZDOqLJCLXevnrPoU"
+   ],
+   "wasCreatedFromPubinfoTemplate": [
+    "http://purl.org/np/RAxuGRKID6yNg63V5Mf0ot2NjncOnodh-mkN3qT_1txGI",
+    "https://w3id.org/np/RA0J4vUn_dekg-U1kK3AOEt02p9mT2WO03uGxLDec1jLw",
+    "https://w3id.org/np/RAMEgudZsQ1bh1fZhfYnkthqH6YSXpghSE_DEN1I-6eAI",
+    "https://w3id.org/np/RARW4MsFkHuwjycNElvEVtuMjpf4yWDL10-0C5l2MqqRQ",
+    "https://w3id.org/np/RAukAcWHRDlkqxk7H2XNSegc1WnHI569INvNr-xdptDGI"
+   ]
+  },
+  "assertion_subjects": [
+   "https://osf.io/92snx",
+   "https://w3id.org/np/RAnQSVXSxfY3fIdW4f25K_j4imftJ_ijyigLIvS907R8c/STAYAHEAD-Article1"
+  ],
+  "types_by_subject": {
+   "https://osf.io/92snx": [],
+   "https://w3id.org/np/RAnQSVXSxfY3fIdW4f25K_j4imftJ_ijyigLIvS907R8c/STAYAHEAD-Article1": [
+    "https://w3id.org/fair/ff/terms/article",
+    "https://w3id.org/fdof/ontology#FAIRDigitalObject"
+   ]
+  },
+  "labels_by_subject": {
+   "https://osf.io/92snx": [],
+   "https://w3id.org/np/RAnQSVXSxfY3fIdW4f25K_j4imftJ_ijyigLIvS907R8c/STAYAHEAD-Article1": [
+    "STAYAHEAD research article"
+   ]
+  },
+  "osf_links": [
+   "https://osf.io/download/92snx/"
+  ],
+  "assertion_ntriples": [
+   "<https://osf.io/92snx> <http://purl.org/dc/terms/issued> \"2025-07-01\"",
+   "<https://osf.io/92snx> <http://purl.org/dc/terms/license> <http://purl.org/np/RAQ__sGdY_Qc7l1O_zmn4nr-pMBOxKU04Ur9s998rS6Fc#CC-BY-4.0>",
+   "<https://osf.io/92snx> <https://w3id.org/fdof/ontology#hasEncodingFormat> <https://www.iana.org/assignments/media-types/application/pdf>",
+   "<https://osf.io/92snx> <https://w3id.org/fdof/ontology#materializes> <https://w3id.org/np/RAnQSVXSxfY3fIdW4f25K_j4imftJ_ijyigLIvS907R8c/STAYAHEAD-Article1>",
+   "<https://osf.io/92snx> <https://www.w3.org/ns/dcat#accessURL> <https://osf.io/download/92snx/>",
+   "<https://w3id.org/np/RAnQSVXSxfY3fIdW4f25K_j4imftJ_ijyigLIvS907R8c/STAYAHEAD-Article1> <http://purl.org/dc/terms/contributor> <https://orcid.org/0000-0001-8888-635X>",
+   "<https://w3id.org/np/RAnQSVXSxfY3fIdW4f25K_j4imftJ_ijyigLIvS907R8c/STAYAHEAD-Article1> <http://purl.org/dc/terms/creator> <https://orcid.org/0009-0004-2188-0817>",
+   "<https://w3id.org/np/RAnQSVXSxfY3fIdW4f25K_j4imftJ_ijyigLIvS907R8c/STAYAHEAD-Article1> <http://purl.org/dc/terms/hasVersion> \"v1.0.0\"",
+   "<https://w3id.org/np/RAnQSVXSxfY3fIdW4f25K_j4imftJ_ijyigLIvS907R8c/STAYAHEAD-Article1> <http://purl.org/dc/terms/isPartOf> <https://w3id.org/np/RAqpkNMBQyEWP_jhK1R8IBobPzCrWVL6NEID8gmxDeYOs/StayAhead-Project>",
+   "<https://w3id.org/np/RAnQSVXSxfY3fIdW4f25K_j4imftJ_ijyigLIvS907R8c/STAYAHEAD-Article1> <http://purl.org/dc/terms/language> <https://www.omg.org/spec/LCC/Languages/LaISO639-1-LanguageCodes/en>",
+   "<https://w3id.org/np/RAnQSVXSxfY3fIdW4f25K_j4imftJ_ijyigLIvS907R8c/STAYAHEAD-Article1> <http://purl.org/dc/terms/publisher> <https://ror.org/027bh9e22>",
+   "<https://w3id.org/np/RAnQSVXSxfY3fIdW4f25K_j4imftJ_ijyigLIvS907R8c/STAYAHEAD-Article1> <http://purl.org/dc/terms/subject> <http://aims.fao.org/aos/agrovoc/c_4318>",
+   "<https://w3id.org/np/RAnQSVXSxfY3fIdW4f25K_j4imftJ_ijyigLIvS907R8c/STAYAHEAD-Article1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/fair/ff/terms/article>",
+   "<https://w3id.org/np/RAnQSVXSxfY3fIdW4f25K_j4imftJ_ijyigLIvS907R8c/STAYAHEAD-Article1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/fdof/ontology#FAIRDigitalObject>",
+   "<https://w3id.org/np/RAnQSVXSxfY3fIdW4f25K_j4imftJ_ijyigLIvS907R8c/STAYAHEAD-Article1> <http://www.w3.org/2000/01/rdf-schema#comment> \"Structure-Based Prediction of SARS-CoV-2 Variant Properties Using Machine Learning on Mutational Neighborhoods\"",
+   "<https://w3id.org/np/RAnQSVXSxfY3fIdW4f25K_j4imftJ_ijyigLIvS907R8c/STAYAHEAD-Article1> <http://www.w3.org/2000/01/rdf-schema#label> \"STAYAHEAD research article\"",
+   "<https://w3id.org/np/RAnQSVXSxfY3fIdW4f25K_j4imftJ_ijyigLIvS907R8c/STAYAHEAD-Article1> <https://schema.org/funder> <https://ror.org/056cwr036>",
+   "<https://w3id.org/np/RAnQSVXSxfY3fIdW4f25K_j4imftJ_ijyigLIvS907R8c/STAYAHEAD-Article1> <https://w3id.org/fdof/ontology#hasMetadata> <https://w3id.org/np/RAnQSVXSxfY3fIdW4f25K_j4imftJ_ijyigLIvS907R8c>",
+   "<https://w3id.org/np/RAnQSVXSxfY3fIdW4f25K_j4imftJ_ijyigLIvS907R8c/STAYAHEAD-Article1> <https://www.w3.org/ns/dcat#contactPoint> \"e.a.schultes@lacdr.leidenuniv.nl\"",
+   "<https://w3id.org/np/RAnQSVXSxfY3fIdW4f25K_j4imftJ_ijyigLIvS907R8c/STAYAHEAD-Article1> <https://www.w3.org/ns/dcat#endDate> \"2025-07-01\"",
+   "<https://w3id.org/np/RAnQSVXSxfY3fIdW4f25K_j4imftJ_ijyigLIvS907R8c/STAYAHEAD-Article1> <https://www.w3.org/ns/dcat#startDate> \"2025-05-01\""
+  ],
+  "provenance_ntriples": [
+   "<https://w3id.org/np/RAnQSVXSxfY3fIdW4f25K_j4imftJ_ijyigLIvS907R8c/assertion> <http://www.w3.org/ns/prov#wasAttributedTo> <https://orcid.org/0000-0001-8888-635X>"
+  ]
+ },
+ {
+  "file": "RAof6kN_keiB675cM6GwHmqqlX47ekF-yZ5jKowZsvzSE.trig",
+  "nanopub": "https://w3id.org/np/RAof6kN_keiB675cM6GwHmqqlX47ekF-yZ5jKowZsvzSE",
+  "nanopub_types": [],
+  "introduces": [
+   "https://w3id.org/np/RAof6kN_keiB675cM6GwHmqqlX47ekF-yZ5jKowZsvzSE/PPP‑Allowance-Programme"
+  ],
+  "describes": [],
+  "embeds": [],
+  "supersedes": [],
+  "conformsTo": [],
+  "created": [
+   "2025-07-13T16:17:32.902000+00:00"
+  ],
+  "signedBy": [
+   "https://orcid.org/0000-0001-8888-635X"
+  ],
+  "pubkey_sha256_12": "e21a1cb736a3",
+  "templates": {
+   "wasCreatedFromTemplate": [
+    "https://w3id.org/np/RA_cWVA7lhcFZUUcBrQ8p9qxysY7yXjlTlirjJgJ3J0IE"
+   ],
+   "wasCreatedFromProvenanceTemplate": [
+    "https://w3id.org/np/RA7lSq6MuK_TIC6JMSHvLtee3lpLoZDOqLJCLXevnrPoU"
+   ],
+   "wasCreatedFromPubinfoTemplate": [
+    "http://purl.org/np/RAxuGRKID6yNg63V5Mf0ot2NjncOnodh-mkN3qT_1txGI",
+    "https://w3id.org/np/RA0J4vUn_dekg-U1kK3AOEt02p9mT2WO03uGxLDec1jLw",
+    "https://w3id.org/np/RARW4MsFkHuwjycNElvEVtuMjpf4yWDL10-0C5l2MqqRQ",
+    "https://w3id.org/np/RAukAcWHRDlkqxk7H2XNSegc1WnHI569INvNr-xdptDGI"
+   ]
+  },
+  "assertion_subjects": [
+   "https://osf.io/vj7gp",
+   "https://w3id.org/np/RAof6kN_keiB675cM6GwHmqqlX47ekF-yZ5jKowZsvzSE/PPP‑Allowance-Programme"
+  ],
+  "types_by_subject": {
+   "https://osf.io/vj7gp": [],
+   "https://w3id.org/np/RAof6kN_keiB675cM6GwHmqqlX47ekF-yZ5jKowZsvzSE/PPP‑Allowance-Programme": [
+    "https://w3id.org/fair/ff/terms/Research-Programme",
+    "https://w3id.org/fdof/ontology#FAIRDigitalObject"
+   ]
+  },
+  "labels_by_subject": {
+   "https://osf.io/vj7gp": [],
+   "https://w3id.org/np/RAof6kN_keiB675cM6GwHmqqlX47ekF-yZ5jKowZsvzSE/PPP‑Allowance-Programme": [
+    "Health~Holland’s public–private partnership subsidy"
+   ]
+  },
+  "osf_links": [
+   "https://osf.io/download/vj7gp/"
+  ],
+  "assertion_ntriples": [
+   "<https://osf.io/vj7gp> <http://purl.org/dc/terms/issued> \"2022\"",
+   "<https://osf.io/vj7gp> <http://purl.org/dc/terms/license> <http://purl.org/np/RAQ__sGdY_Qc7l1O_zmn4nr-pMBOxKU04Ur9s998rS6Fc#CC-BY-4.0>",
+   "<https://osf.io/vj7gp> <https://w3id.org/fdof/ontology#hasEncodingFormat> <https://www.iana.org/assignments/media-types/application/pdf>",
+   "<https://osf.io/vj7gp> <https://w3id.org/fdof/ontology#materializes> <https://w3id.org/np/RAof6kN_keiB675cM6GwHmqqlX47ekF-yZ5jKowZsvzSE/PPP‑Allowance-Programme>",
+   "<https://osf.io/vj7gp> <https://www.w3.org/ns/dcat#accessURL> <https://osf.io/download/vj7gp/>",
+   "<https://w3id.org/np/RAof6kN_keiB675cM6GwHmqqlX47ekF-yZ5jKowZsvzSE/PPP‑Allowance-Programme> <http://purl.org/dc/terms/creator> <https://orcid.org/0000-0001-8888-635X>",
+   "<https://w3id.org/np/RAof6kN_keiB675cM6GwHmqqlX47ekF-yZ5jKowZsvzSE/PPP‑Allowance-Programme> <http://purl.org/dc/terms/hasVersion> \"v1.0.0\"",
+   "<https://w3id.org/np/RAof6kN_keiB675cM6GwHmqqlX47ekF-yZ5jKowZsvzSE/PPP‑Allowance-Programme> <http://purl.org/dc/terms/language> <https://www.omg.org/spec/LCC/Languages/LaISO639-1-LanguageCodes/en>",
+   "<https://w3id.org/np/RAof6kN_keiB675cM6GwHmqqlX47ekF-yZ5jKowZsvzSE/PPP‑Allowance-Programme> <http://purl.org/dc/terms/publisher> <https://ror.org/056cwr036>",
+   "<https://w3id.org/np/RAof6kN_keiB675cM6GwHmqqlX47ekF-yZ5jKowZsvzSE/PPP‑Allowance-Programme> <http://purl.org/dc/terms/subject> <http://aims.fao.org/aos/agrovoc/c_4318>",
+   "<https://w3id.org/np/RAof6kN_keiB675cM6GwHmqqlX47ekF-yZ5jKowZsvzSE/PPP‑Allowance-Programme> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/fair/ff/terms/Research-Programme>",
+   "<https://w3id.org/np/RAof6kN_keiB675cM6GwHmqqlX47ekF-yZ5jKowZsvzSE/PPP‑Allowance-Programme> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/fdof/ontology#FAIRDigitalObject>",
+   "<https://w3id.org/np/RAof6kN_keiB675cM6GwHmqqlX47ekF-yZ5jKowZsvzSE/PPP‑Allowance-Programme> <http://www.w3.org/2000/01/rdf-schema#comment> \"Health~Holland’s public–private partnership subsidy, commonly referred to as the PPP-Allowance (previously known as PPS-toeslag or PPS-innovatie) is a funding instrument that operates under the Top Sector Life Sciences & Health, supporting collaborative R&D between academic institutions and industry partners.\"",
+   "<https://w3id.org/np/RAof6kN_keiB675cM6GwHmqqlX47ekF-yZ5jKowZsvzSE/PPP‑Allowance-Programme> <http://www.w3.org/2000/01/rdf-schema#label> \"Health~Holland’s public–private partnership subsidy\"",
+   "<https://w3id.org/np/RAof6kN_keiB675cM6GwHmqqlX47ekF-yZ5jKowZsvzSE/PPP‑Allowance-Programme> <https://w3id.org/fdof/ontology#hasMetadata> <https://w3id.org/np/RAof6kN_keiB675cM6GwHmqqlX47ekF-yZ5jKowZsvzSE>",
+   "<https://w3id.org/np/RAof6kN_keiB675cM6GwHmqqlX47ekF-yZ5jKowZsvzSE/PPP‑Allowance-Programme> <https://www.w3.org/ns/dcat#contactPoint> \"e.a.schultes@lacdr.leidenuniv.nl\"",
+   "<https://w3id.org/np/RAof6kN_keiB675cM6GwHmqqlX47ekF-yZ5jKowZsvzSE/PPP‑Allowance-Programme> <https://www.w3.org/ns/dcat#endDate> \"2025-12-31\"",
+   "<https://w3id.org/np/RAof6kN_keiB675cM6GwHmqqlX47ekF-yZ5jKowZsvzSE/PPP‑Allowance-Programme> <https://www.w3.org/ns/dcat#startDate> \"2022-01-01\""
+  ],
+  "provenance_ntriples": [
+   "<https://w3id.org/np/RAof6kN_keiB675cM6GwHmqqlX47ekF-yZ5jKowZsvzSE/assertion> <http://www.w3.org/ns/prov#wasAttributedTo> <https://orcid.org/0000-0001-8888-635X>"
+  ]
+ },
+ {
+  "file": "RArJ3YwHg1LtlbDkHmz3I1BTrJeSuohfsJy4pfmCFnN7w.trig",
+  "nanopub": "https://w3id.org/np/RArJ3YwHg1LtlbDkHmz3I1BTrJeSuohfsJy4pfmCFnN7w",
+  "nanopub_types": [],
+  "introduces": [
+   "https://w3id.org/np/RArJ3YwHg1LtlbDkHmz3I1BTrJeSuohfsJy4pfmCFnN7w/PPP‑Allowance-Call"
+  ],
+  "describes": [],
+  "embeds": [],
+  "supersedes": [],
+  "conformsTo": [],
+  "created": [
+   "2025-07-13T16:34:49.265000+00:00"
+  ],
+  "signedBy": [
+   "https://orcid.org/0000-0001-8888-635X"
+  ],
+  "pubkey_sha256_12": "e21a1cb736a3",
+  "templates": {
+   "wasCreatedFromTemplate": [
+    "https://w3id.org/np/RAymbENMDQq3pPdI4TdIlFMqeIT_xwRf4ovVlKe7BgRUk"
+   ],
+   "wasCreatedFromProvenanceTemplate": [
+    "https://w3id.org/np/RA7lSq6MuK_TIC6JMSHvLtee3lpLoZDOqLJCLXevnrPoU"
+   ],
+   "wasCreatedFromPubinfoTemplate": [
+    "http://purl.org/np/RAxuGRKID6yNg63V5Mf0ot2NjncOnodh-mkN3qT_1txGI",
+    "https://w3id.org/np/RA0J4vUn_dekg-U1kK3AOEt02p9mT2WO03uGxLDec1jLw",
+    "https://w3id.org/np/RAMEgudZsQ1bh1fZhfYnkthqH6YSXpghSE_DEN1I-6eAI",
+    "https://w3id.org/np/RARW4MsFkHuwjycNElvEVtuMjpf4yWDL10-0C5l2MqqRQ",
+    "https://w3id.org/np/RAukAcWHRDlkqxk7H2XNSegc1WnHI569INvNr-xdptDGI"
+   ]
+  },
+  "assertion_subjects": [
+   "https://osf.io/vj7gp",
+   "https://w3id.org/np/RArJ3YwHg1LtlbDkHmz3I1BTrJeSuohfsJy4pfmCFnN7w/PPP‑Allowance-Call"
+  ],
+  "types_by_subject": {
+   "https://osf.io/vj7gp": [],
+   "https://w3id.org/np/RArJ3YwHg1LtlbDkHmz3I1BTrJeSuohfsJy4pfmCFnN7w/PPP‑Allowance-Call": [
+    "https://w3id.org/fair/ff/terms/Call-For-Proposals",
+    "https://w3id.org/fdof/ontology#FAIRDigitalObject"
+   ]
+  },
+  "labels_by_subject": {
+   "https://osf.io/vj7gp": [],
+   "https://w3id.org/np/RArJ3YwHg1LtlbDkHmz3I1BTrJeSuohfsJy4pfmCFnN7w/PPP‑Allowance-Call": [
+    "PPP_Allowance_Call_for_Proposals"
+   ]
+  },
+  "osf_links": [
+   "https://osf.io/download/vj7gp/"
+  ],
+  "assertion_ntriples": [
+   "<https://osf.io/vj7gp> <http://purl.org/dc/terms/issued> \"2022\"",
+   "<https://osf.io/vj7gp> <http://purl.org/dc/terms/license> <http://purl.org/np/RAQ__sGdY_Qc7l1O_zmn4nr-pMBOxKU04Ur9s998rS6Fc#CC-BY-4.0>",
+   "<https://osf.io/vj7gp> <https://w3id.org/fdof/ontology#hasEncodingFormat> <https://www.iana.org/assignments/media-types/application/pdf>",
+   "<https://osf.io/vj7gp> <https://w3id.org/fdof/ontology#materializes> <https://w3id.org/np/RArJ3YwHg1LtlbDkHmz3I1BTrJeSuohfsJy4pfmCFnN7w/PPP‑Allowance-Call>",
+   "<https://osf.io/vj7gp> <https://www.w3.org/ns/dcat#accessURL> <https://osf.io/download/vj7gp/>",
+   "<https://w3id.org/np/RArJ3YwHg1LtlbDkHmz3I1BTrJeSuohfsJy4pfmCFnN7w/PPP‑Allowance-Call> <http://purl.org/dc/terms/creator> <https://orcid.org/0000-0001-8888-635X>",
+   "<https://w3id.org/np/RArJ3YwHg1LtlbDkHmz3I1BTrJeSuohfsJy4pfmCFnN7w/PPP‑Allowance-Call> <http://purl.org/dc/terms/hasVersion> \"v1.0.0\"",
+   "<https://w3id.org/np/RArJ3YwHg1LtlbDkHmz3I1BTrJeSuohfsJy4pfmCFnN7w/PPP‑Allowance-Call> <http://purl.org/dc/terms/isPartOf> <https://w3id.org/np/RAof6kN_keiB675cM6GwHmqqlX47ekF-yZ5jKowZsvzSE>",
+   "<https://w3id.org/np/RArJ3YwHg1LtlbDkHmz3I1BTrJeSuohfsJy4pfmCFnN7w/PPP‑Allowance-Call> <http://purl.org/dc/terms/language> <https://www.omg.org/spec/LCC/Languages/LaISO639-1-LanguageCodes/en>",
+   "<https://w3id.org/np/RArJ3YwHg1LtlbDkHmz3I1BTrJeSuohfsJy4pfmCFnN7w/PPP‑Allowance-Call> <http://purl.org/dc/terms/publisher> <https://ror.org/056cwr036>",
+   "<https://w3id.org/np/RArJ3YwHg1LtlbDkHmz3I1BTrJeSuohfsJy4pfmCFnN7w/PPP‑Allowance-Call> <http://purl.org/dc/terms/subject> <http://aims.fao.org/aos/agrovoc/c_4318>",
+   "<https://w3id.org/np/RArJ3YwHg1LtlbDkHmz3I1BTrJeSuohfsJy4pfmCFnN7w/PPP‑Allowance-Call> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/fair/ff/terms/Call-For-Proposals>",
+   "<https://w3id.org/np/RArJ3YwHg1LtlbDkHmz3I1BTrJeSuohfsJy4pfmCFnN7w/PPP‑Allowance-Call> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/fdof/ontology#FAIRDigitalObject>",
+   "<https://w3id.org/np/RArJ3YwHg1LtlbDkHmz3I1BTrJeSuohfsJy4pfmCFnN7w/PPP‑Allowance-Call> <http://www.w3.org/2000/01/rdf-schema#comment> \"A call for research project proposals under Health~Holland’s public–private partnership subsidy programme.\"",
+   "<https://w3id.org/np/RArJ3YwHg1LtlbDkHmz3I1BTrJeSuohfsJy4pfmCFnN7w/PPP‑Allowance-Call> <http://www.w3.org/2000/01/rdf-schema#label> \"PPP_Allowance_Call_for_Proposals\"",
+   "<https://w3id.org/np/RArJ3YwHg1LtlbDkHmz3I1BTrJeSuohfsJy4pfmCFnN7w/PPP‑Allowance-Call> <https://w3id.org/fdof/ontology#hasMetadata> <https://w3id.org/np/RArJ3YwHg1LtlbDkHmz3I1BTrJeSuohfsJy4pfmCFnN7w>",
+   "<https://w3id.org/np/RArJ3YwHg1LtlbDkHmz3I1BTrJeSuohfsJy4pfmCFnN7w/PPP‑Allowance-Call> <https://www.w3.org/ns/dcat#contactPoint> \"e.a.schultes@lacdr.leidenuniv.nl\"",
+   "<https://w3id.org/np/RArJ3YwHg1LtlbDkHmz3I1BTrJeSuohfsJy4pfmCFnN7w/PPP‑Allowance-Call> <https://www.w3.org/ns/dcat#endDate> \"2025-12-31\"",
+   "<https://w3id.org/np/RArJ3YwHg1LtlbDkHmz3I1BTrJeSuohfsJy4pfmCFnN7w/PPP‑Allowance-Call> <https://www.w3.org/ns/dcat#startDate> \"2022-01-01\""
+  ],
+  "provenance_ntriples": [
+   "<https://w3id.org/np/RArJ3YwHg1LtlbDkHmz3I1BTrJeSuohfsJy4pfmCFnN7w/assertion> <http://www.w3.org/ns/prov#wasAttributedTo> <https://orcid.org/0000-0001-8888-635X>"
+  ]
+ },
+ {
+  "file": "RAv6JJe-lvoadhNwml8pzSLs5aOtbU1xbHT5qgFtgwQ-s.trig",
+  "nanopub": "https://w3id.org/np/RAv6JJe-lvoadhNwml8pzSLs5aOtbU1xbHT5qgFtgwQ-s",
+  "nanopub_types": [],
+  "introduces": [
+   "https://w3id.org/np/RAv6JJe-lvoadhNwml8pzSLs5aOtbU1xbHT5qgFtgwQ-s/STAYAHEAD-Dataset1"
+  ],
+  "describes": [],
+  "embeds": [],
+  "supersedes": [],
+  "conformsTo": [],
+  "created": [
+   "2025-07-13T21:28:07.075000+00:00"
+  ],
+  "signedBy": [
+   "https://orcid.org/0000-0001-8888-635X"
+  ],
+  "pubkey_sha256_12": "e21a1cb736a3",
+  "templates": {
+   "wasCreatedFromTemplate": [
+    "https://w3id.org/np/RAnSHAFu_HMWIfNsjXAvL8441RQJCbg7Gu0nMTJUM-0sA"
+   ],
+   "wasCreatedFromProvenanceTemplate": [
+    "https://w3id.org/np/RA7lSq6MuK_TIC6JMSHvLtee3lpLoZDOqLJCLXevnrPoU"
+   ],
+   "wasCreatedFromPubinfoTemplate": [
+    "http://purl.org/np/RAxuGRKID6yNg63V5Mf0ot2NjncOnodh-mkN3qT_1txGI",
+    "https://w3id.org/np/RA0J4vUn_dekg-U1kK3AOEt02p9mT2WO03uGxLDec1jLw",
+    "https://w3id.org/np/RAMEgudZsQ1bh1fZhfYnkthqH6YSXpghSE_DEN1I-6eAI",
+    "https://w3id.org/np/RARW4MsFkHuwjycNElvEVtuMjpf4yWDL10-0C5l2MqqRQ",
+    "https://w3id.org/np/RAukAcWHRDlkqxk7H2XNSegc1WnHI569INvNr-xdptDGI"
+   ]
+  },
+  "assertion_subjects": [
+   "https://osf.io/9tj6b",
+   "https://w3id.org/np/RAv6JJe-lvoadhNwml8pzSLs5aOtbU1xbHT5qgFtgwQ-s/STAYAHEAD-Dataset1"
+  ],
+  "types_by_subject": {
+   "https://osf.io/9tj6b": [],
+   "https://w3id.org/np/RAv6JJe-lvoadhNwml8pzSLs5aOtbU1xbHT5qgFtgwQ-s/STAYAHEAD-Dataset1": [
+    "https://w3id.org/fair/ff/terms/Dataset",
+    "https://w3id.org/fdof/ontology#FAIRDigitalObject"
+   ]
+  },
+  "labels_by_subject": {
+   "https://osf.io/9tj6b": [],
+   "https://w3id.org/np/RAv6JJe-lvoadhNwml8pzSLs5aOtbU1xbHT5qgFtgwQ-s/STAYAHEAD-Dataset1": [
+    "AphaFold2 Dataset STAYAHEAD"
+   ]
+  },
+  "osf_links": [
+   "https://osf.io/download/9tj6b/"
+  ],
+  "assertion_ntriples": [
+   "<https://osf.io/9tj6b> <http://purl.org/dc/terms/issued> \"2025-07-01\"",
+   "<https://osf.io/9tj6b> <http://purl.org/dc/terms/license> <http://purl.org/np/RAQ__sGdY_Qc7l1O_zmn4nr-pMBOxKU04Ur9s998rS6Fc#CC-BY-4.0>",
+   "<https://osf.io/9tj6b> <https://w3id.org/fdof/ontology#hasEncodingFormat> <https://www.iana.org/assignments/media-types/text/csv>",
+   "<https://osf.io/9tj6b> <https://w3id.org/fdof/ontology#materializes> <https://w3id.org/np/RAv6JJe-lvoadhNwml8pzSLs5aOtbU1xbHT5qgFtgwQ-s/STAYAHEAD-Dataset1>",
+   "<https://osf.io/9tj6b> <https://www.w3.org/ns/dcat#accessURL> <https://osf.io/download/9tj6b/>",
+   "<https://w3id.org/np/RAv6JJe-lvoadhNwml8pzSLs5aOtbU1xbHT5qgFtgwQ-s/STAYAHEAD-Dataset1> <http://purl.org/dc/terms/contributor> <https://orcid.org/0000-0001-8888-635X>",
+   "<https://w3id.org/np/RAv6JJe-lvoadhNwml8pzSLs5aOtbU1xbHT5qgFtgwQ-s/STAYAHEAD-Dataset1> <http://purl.org/dc/terms/creator> <https://orcid.org/0009-0004-2188-0817>",
+   "<https://w3id.org/np/RAv6JJe-lvoadhNwml8pzSLs5aOtbU1xbHT5qgFtgwQ-s/STAYAHEAD-Dataset1> <http://purl.org/dc/terms/hasVersion> \"v1.0.0\"",
+   "<https://w3id.org/np/RAv6JJe-lvoadhNwml8pzSLs5aOtbU1xbHT5qgFtgwQ-s/STAYAHEAD-Dataset1> <http://purl.org/dc/terms/isPartOf> <https://w3id.org/np/RAqpkNMBQyEWP_jhK1R8IBobPzCrWVL6NEID8gmxDeYOs/StayAhead-Project>",
+   "<https://w3id.org/np/RAv6JJe-lvoadhNwml8pzSLs5aOtbU1xbHT5qgFtgwQ-s/STAYAHEAD-Dataset1> <http://purl.org/dc/terms/language> <https://www.omg.org/spec/LCC/Languages/LaISO639-1-LanguageCodes/en>",
+   "<https://w3id.org/np/RAv6JJe-lvoadhNwml8pzSLs5aOtbU1xbHT5qgFtgwQ-s/STAYAHEAD-Dataset1> <http://purl.org/dc/terms/publisher> <https://ror.org/027bh9e22>",
+   "<https://w3id.org/np/RAv6JJe-lvoadhNwml8pzSLs5aOtbU1xbHT5qgFtgwQ-s/STAYAHEAD-Dataset1> <http://purl.org/dc/terms/subject> <http://aims.fao.org/aos/agrovoc/c_4318>",
+   "<https://w3id.org/np/RAv6JJe-lvoadhNwml8pzSLs5aOtbU1xbHT5qgFtgwQ-s/STAYAHEAD-Dataset1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/fair/ff/terms/Dataset>",
+   "<https://w3id.org/np/RAv6JJe-lvoadhNwml8pzSLs5aOtbU1xbHT5qgFtgwQ-s/STAYAHEAD-Dataset1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/fdof/ontology#FAIRDigitalObject>",
+   "<https://w3id.org/np/RAv6JJe-lvoadhNwml8pzSLs5aOtbU1xbHT5qgFtgwQ-s/STAYAHEAD-Dataset1> <http://www.w3.org/2000/01/rdf-schema#comment> \"SARS-COV-2 Spike protein RBD variant structural features calculated with AlphaFold2\"",
+   "<https://w3id.org/np/RAv6JJe-lvoadhNwml8pzSLs5aOtbU1xbHT5qgFtgwQ-s/STAYAHEAD-Dataset1> <http://www.w3.org/2000/01/rdf-schema#label> \"AphaFold2 Dataset STAYAHEAD\"",
+   "<https://w3id.org/np/RAv6JJe-lvoadhNwml8pzSLs5aOtbU1xbHT5qgFtgwQ-s/STAYAHEAD-Dataset1> <https://schema.org/funder> <https://ror.org/056cwr036>",
+   "<https://w3id.org/np/RAv6JJe-lvoadhNwml8pzSLs5aOtbU1xbHT5qgFtgwQ-s/STAYAHEAD-Dataset1> <https://w3id.org/fdof/ontology#hasMetadata> <https://w3id.org/np/RAv6JJe-lvoadhNwml8pzSLs5aOtbU1xbHT5qgFtgwQ-s>",
+   "<https://w3id.org/np/RAv6JJe-lvoadhNwml8pzSLs5aOtbU1xbHT5qgFtgwQ-s/STAYAHEAD-Dataset1> <https://www.w3.org/ns/dcat#contactPoint> \"e.a.schultes@lacdr.leidenuniv.nl\""
+  ],
+  "provenance_ntriples": [
+   "<https://w3id.org/np/RAv6JJe-lvoadhNwml8pzSLs5aOtbU1xbHT5qgFtgwQ-s/assertion> <http://www.w3.org/ns/prov#wasAttributedTo> <https://orcid.org/0000-0001-8888-635X>"
+  ]
+ }
+]

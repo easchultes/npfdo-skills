@@ -1,0 +1,33 @@
+[main] INFO org.nanopub.extra.server.NanopubServerUtils - Using 3 registry instance(s): 3 bootstrap + 3 discovered
+DOES NOT COMPLY: http://purl.org/nanopub/temp/root-shape-record/
+- ERROR: Nothing matches the statement s1 (?referent <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ?type) of the assertion template
+- ERROR: The assertion triple <https://w3id.org/npfdo/shapes/root> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/shacl#NodeShape> matches no statement of the assertion template; it does not fit the statement s1 because: <http://www.w3.org/ns/shacl#NodeShape> is not among the values to choose from for 'type of the object'
+- ERROR: The publication info template <https://w3id.org/np/PLACEHOLDER-12-pubinfo-template-v0_2/templateVersion> cannot be used: nanopublication could not be retrieved
+- ERROR: The value of 'timestamp of the nanopublication' is of type xsd:dateTime instead of xsd:string
+DOES NOT COMPLY: http://purl.org/nanopub/temp/shacl-shacl-record/
+- ERROR: Nothing matches the statement s1 (?referent <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ?type) of the assertion template
+- ERROR: The assertion triple <http://purl.org/nanopub/temp/shacl-shacl-record/checksum> <http://spdx.org/rdf/terms#algorithm> <http://spdx.org/rdf/terms#checksumAlgorithm_sha256> matches no statement of the assertion template
+- ERROR: The assertion triple <http://purl.org/nanopub/temp/shacl-shacl-record/checksum> <http://spdx.org/rdf/terms#checksumValue> "PLACEHOLDER-SHA256" matches no statement of the assertion template
+- ERROR: The assertion triple <http://purl.org/nanopub/temp/shacl-shacl-record/checksum> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://spdx.org/rdf/terms#Checksum> matches no statement of the assertion template; it does not fit the statement s1 because: 'IRI of the object' already has the value <http://www.w3.org/ns/shacl-shacl#ShapeShape>, which differs from <http://purl.org/nanopub/temp/shacl-shacl-record/checksum>; <http://spdx.org/rdf/terms#Checksum> is not among the values to choose from for 'type of the object'
+- ERROR: The assertion triple <http://purl.org/nanopub/temp/shacl-shacl-record/file> <http://purl.org/dc/terms/license> <https://w3id.org/np/PLACEHOLDER-W3C-LICENCE> matches no statement of the assertion template; it does not fit the statement s5c because: <https://w3id.org/np/PLACEHOLDER-W3C-LICENCE> is not among the values to choose from for 'license'
+- ERROR: The assertion triple <http://purl.org/nanopub/temp/shacl-shacl-record/file> <http://spdx.org/rdf/terms#checksum> <http://purl.org/nanopub/temp/shacl-shacl-record/checksum> matches no statement of the assertion template
+- ERROR: The assertion triple <http://purl.org/nanopub/temp/shacl-shacl-record/file> <http://www.w3.org/ns/dcat#accessURL> <https://www.w3.org/ns/shacl-shacl> matches no statement of the assertion template
+- ERROR: The assertion triple <http://purl.org/nanopub/temp/shacl-shacl-record/file> <http://www.w3.org/ns/dcat#byteSize> "0"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> matches no statement of the assertion template
+- ERROR: The assertion triple <http://purl.org/nanopub/temp/shacl-shacl-record/file> <http://www.w3.org/ns/dcat#downloadURL> <https://www.w3.org/ns/shacl-shacl.ttl> matches no statement of the assertion template
+- ERROR: The assertion triple <http://purl.org/nanopub/temp/shacl-shacl-record/file> <http://www.w3.org/ns/dcat#mediaType> <http://www.iana.org/assignments/media-types/text/turtle> matches no statement of the assertion template
+- ERROR: The assertion triple <http://purl.org/nanopub/temp/shacl-shacl-record/file> <https://w3id.org/fdof/ontology#materializes> <http://www.w3.org/ns/shacl-shacl#ShapeShape> matches no statement of the assertion template
+- ERROR: The assertion triple <http://www.w3.org/ns/shacl-shacl#ShapeShape> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/shacl#NodeShape> matches no statement of the assertion template; it does not fit the statement s1 because: <http://www.w3.org/ns/shacl#NodeShape> is not among the values to choose from for 'type of the object'
+- ERROR: The publication info template <https://w3id.org/np/PLACEHOLDER-12-pubinfo-template-v0_2/templateVersion> cannot be used: nanopublication could not be retrieved
+- ERROR: The value of 'timestamp of the nanopublication' is of type xsd:dateTime instead of xsd:string
+DOES NOT COMPLY: http://purl.org/nanopub/temp/term-record-shape-record/
+- ERROR: Nothing matches the statement s1 (?referent <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ?type) of the assertion template
+- ERROR: The assertion triple <https://w3id.org/npfdo/shapes/term-record> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/shacl#NodeShape> matches no statement of the assertion template; it does not fit the statement s1 because: <http://www.w3.org/ns/shacl#NodeShape> is not among the values to choose from for 'type of the object'
+- ERROR: The publication info template <https://w3id.org/np/PLACEHOLDER-12-pubinfo-template-v0_2/templateVersion> cannot be used: nanopublication could not be retrieved
+- ERROR: The value of 'timestamp of the nanopublication' is of type xsd:dateTime instead of xsd:string
+DOES NOT COMPLY: http://purl.org/nanopub/temp/operation-definition-shape-record/
+- ERROR: Nothing matches the statement s1 (?referent <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ?type) of the assertion template
+- ERROR: The assertion triple <https://w3id.org/npfdo/shapes/operation-definition> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/shacl#NodeShape> matches no statement of the assertion template; it does not fit the statement s1 because: <http://www.w3.org/ns/shacl#NodeShape> is not among the values to choose from for 'type of the object'
+- ERROR: The publication info template <https://w3id.org/np/PLACEHOLDER-12-pubinfo-template-v0_2/templateVersion> cannot be used: nanopublication could not be retrieved
+- ERROR: The value of 'timestamp of the nanopublication' is of type xsd:dateTime instead of xsd:string
+Summary: 4 checked; 0 comply; 4 do not comply
+exit 1

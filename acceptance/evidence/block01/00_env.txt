@@ -1,0 +1,5 @@
+nanopub-java 1.102.1
+openjdk version "21.0.12.1" 2026-08-18 LTS
+pyshacl 0.40.2 rdflib 7.6.0
+e40d0e76155562a339bbcf89fe84649f1e39682984668b5e062ef61cbdd113e1  /Users/erikschultes/.nanopub/lib/nanopub-1.102.1-jar-with-dependencies.jar
+2026-12-02T21:54:07Z

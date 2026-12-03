@@ -1,0 +1,169 @@
+== /Users/erikschultes/npfdo-chatD
+total 184
+drwxr-xr-x  15 erikschultes  staff    480 Sep 28 15:13 .
+drwxr-xr-x@ 51 erikschultes  staff   1632 Dec  2 23:25 ..
+-rw-r--r--   1 erikschultes  staff   4387 Sep 28 09:41 05-term-FDORecord-v2-signed.trig
+-rw-r--r--   1 erikschultes  staff   3843 Sep 28 09:39 05-term-FDORecord-v2.trig
+-rw-r--r--   1 erikschultes  staff   4321 Sep 28 09:46 06-term-SlideDeck-v2-signed.trig
+-rw-r--r--   1 erikschultes  staff   3777 Sep 28 09:46 06-term-SlideDeck-v2.trig
+-rw-r--r--   1 erikschultes  staff   4172 Sep 28 09:51 07-term-Skill-v2-signed.trig
+-rw-r--r--   1 erikschultes  staff   3616 Sep 28 09:51 07-term-Skill-v2.trig
+-rw-r--r--   1 erikschultes  staff   5670 Sep 28 15:08 09-deck-FAIR-Ready-AI-v1.0-signed.trig
+-rw-r--r--   1 erikschultes  staff   5133 Sep 28 15:07 09-deck-FAIR-Ready-AI-v1.0.trig
+-rw-r--r--   1 erikschultes  staff   4888 Sep 28 10:03 10-skill-npfdo-mint-v0.1.0-signed.trig
+-rw-r--r--   1 erikschultes  staff   4344 Sep 28 10:03 10-skill-npfdo-mint-v0.1.0.trig
+-rw-r--r--   1 erikschultes  staff  10230 Sep 28 15:13 ACCEPTANCE_VERDICT.md
+-rw-r--r--   1 erikschultes  staff   5886 Sep 28 15:13 MERGE_NOTE.md
+-rw-r--r--   1 erikschultes  staff   1606 Sep 28 15:12 MINTING_LOG.md
+== /Users/erikschultes/npfdo-stage3a
+total 40
+drwxr-xr-x   5 erikschultes  staff   160 Sep 28 11:12 .
+drwxr-xr-x@ 51 erikschultes  staff  1632 Dec  2 23:25 ..
+-rw-r--r--   1 erikschultes  staff  4671 Sep 28 11:06 11-slidedeck-FAIR-Ready-AI-v0.2-signed.trig
+-rw-r--r--   1 erikschultes  staff  4181 Sep 28 11:06 11-slidedeck-FAIR-Ready-AI-v0.2.trig
+-rw-r--r--   1 erikschultes  staff   376 Sep 28 11:12 MINTING_LOG.md
+== /Users/erikschultes/code/npfdo-core
+total 168
+drwxr-xr-x   9 erikschultes  staff    288 Sep 27 22:51 .
+drwxr-xr-x  12 erikschultes  staff    384 Sep 28 08:57 ..
+drwxr-xr-x  12 erikschultes  staff    384 Sep 28 07:21 .git
+-rw-r--r--   1 erikschultes  staff      8 Sep 27 17:35 .gitattributes
+-rw-r--r--   1 erikschultes  staff   2755 Sep 27 22:51 MINTING_LOG.md
+-rw-------@  1 erikschultes  staff  11201 Sep 26 10:55 npfdo_bootstrap_terms_v0_1_d2.md
+-rw-------@  1 erikschultes  staff  45139 Sep 26 13:04 npfdo_core_spec_v0_1_d8.md
+-rw-------@  1 erikschultes  staff  13007 Sep 26 12:44 npfdo_starter_slots_v0_1_d6.md
+drwxr-xr-x  19 erikschultes  staff    608 Sep 27 22:46 records
+== /Users/erikschultes/code/npfdo-core
+total 168
+drwxr-xr-x   9 erikschultes  staff    288 Sep 27 22:51 .
+drwxr-xr-x  12 erikschultes  staff    384 Sep 28 08:57 ..
+drwxr-xr-x  12 erikschultes  staff    384 Sep 28 07:21 .git
+-rw-r--r--   1 erikschultes  staff      8 Sep 27 17:35 .gitattributes
+-rw-r--r--   1 erikschultes  staff   2755 Sep 27 22:51 MINTING_LOG.md
+-rw-------@  1 erikschultes  staff  11201 Sep 26 10:55 npfdo_bootstrap_terms_v0_1_d2.md
+-rw-------@  1 erikschultes  staff  45139 Sep 26 13:04 npfdo_core_spec_v0_1_d8.md
+-rw-------@  1 erikschultes  staff  13007 Sep 26 12:44 npfdo_starter_slots_v0_1_d6.md
+drwxr-xr-x  19 erikschultes  staff    608 Sep 27 22:46 records
+== MERGE_NOTE.md
+# Merge note, npfdo Chat D into npfdo-core
+
+Written at the close of Chat D (2026-09-28). The merge itself is done later, in a session run from
+`~/code`; nothing below has been merged, moved or committed by Chat D. Target paths in npfdo-core
+follow the paths cited in the npfdo-mint skill's `reference/pinned.md` (`npfdo-core/records/`,
+`npfdo-core/MINTING_LOG.md`); Chat D could not see the repository, so check them against its
+actual layout before copying.
+
+## 1. Records minted in Chat D (source folder `~/npfdo-chatD`)
+
+All five are published live, signed by `orcid:0000-0001-8888-635X` with the same key as record #1.
+
+| Merged log key | Object | Unsigned file | Signed file | Trusty URI | Signed-file SHA-256 |
+|---|---|---|---|---|---|
+| 5 (v2) | Term record FDORecord, supersedes `RAHgOMpNZQIyaymvafdq-qYruOFyMyYqTY2uVantrBDFE` | `05-term-FDORecord-v2.trig` | `05-term-FDORecord-v2-signed.trig` | `https://w3id.org/np/RAuMVooxAx5HODlj7jCjP1RyA_I-spO5f9hdHoQxXFrJQ` | `406f003a5756e1cf187092df0a01a5c1f6ad8e68bf128482848dbe8121f9c999` |
+| 6 (v2) | Term record SlideDeck, supersedes `RAIST6Eo_gng7uaCjnOPbRbDUX67FnGVxW01_bYHjLOqM` | `06-term-SlideDeck-v2.trig` | `06-term-SlideDeck-v2-signed.trig` | `https://w3id.org/np/RAMYZAjX-E2HEj_3a9OgssY_l4xotscCfs76Ee1TedVmI` | `a15ba27304b6db1e751a10c81d61159231501da1eadeed8b772b0d9242efbc07` |
+| 7 (v2) | Term record Skill, supersedes `RAxQWlDwrGKz4fKCVGX23WHCMlZjDHEGXu7JcMOBv85t0` | `07-term-Skill-v2.trig` | `07-term-Skill-v2-signed.trig` | `https://w3id.org/np/RATvgMiFNNW1FHeWIDQNQS8Pj2rfU95o592p4YwtiCl5g` | `5e92c5a7898c2b9354f3a62e641afda0d5e3cd60671d3464639a4e73957fb55a` |
+| 9 | Deck record FAIR-Ready AI v1.0, referent `.../deck` | `09-deck-FAIR-Ready-AI-v1.0.trig` | `09-deck-FAIR-Ready-AI-v1.0-signed.trig` | `https://w3id.org/np/RA3oaWWB1i3QAUXo9tcZk17eb6xvrUhtbuzEI9xZn_-24` | `434acaa40287176aad9a25e0eb9ca445bb8232c86df9e10c51f85a85842e31e7` |
+| 10 | Skill record npfdo-mint v0.1.0, referent `.../skill` | `10-skill-npfdo-mint-v0.1.0.trig` | `10-skill-npfdo-mint-v0.1.0-signed.trig` | `https://w3id.org/np/RACO5VQyaDSUgzTuGmgdUTh6lklXKBMYo6rnPuxadRZUI` | `2ed7a04203ddd55beb5c95d125f2873afb7406dc00a60d47bf6efbe88451e355` |
+
+Unsigned-file SHA-256, for the merge session's integrity check:
+
+| File | SHA-256 |
+|---|---|
+| `05-term-FDORecord-v2.trig` | `6c771408e86a0021dd0f0321c75e28ca2a9295aeabe8f4018635ca97e1878d73` |
+| `06-term-SlideDeck-v2.trig` | `5daa7f0edb205fe9d245b351520e9e8f0e60a0870ef901a47f567a71e8288a1d` |
+| `07-term-Skill-v2.trig` | `a58b235b4744d4dc72eb3455cce3459d8fe5b4693c0b2132e126959a760d4067` |
+| `09-deck-FAIR-Ready-AI-v1.0.trig` | `66ba525fee837a84ae853d042c5c381d18a804ac580206228de476d6b93b459b` |
+| `10-skill-npfdo-mint-v0.1.0.trig` | `70f3ec84781a3544ac08b632be5d6100898beb8303e490869212baba56cae389` |
+
+Also from this folder:
+
+- `MINTING_LOG.md`: five rows (5, 6, 7, 10, 9, in publication order), all `live`, dated
+  2026-09-28. In this folder the rows are keyed 5, 6, 7; in the merged log they take the keys of
+  section 3.
+- `MERGE_NOTE.md` (this file) and `ACCEPTANCE_VERDICT.md`: session documents; merge them where
+  the repository keeps session notes, or not at all, as you decide.
+
+## 2. Record 11, minted in a separate session (source folder `~/npfdo-stage3a`)
+
+- Files: `11-slidedeck-FAIR-Ready-AI-v0.2.trig` and `11-slidedeck-FAIR-Ready-AI-v0.2-signed.trig`.
+- Log: the row for record 11 in `~/npfdo-stage3a/MINTING_LOG.md`; merge it into the npfdo-core
+  log with key 11.
+- What Chat D verified from the network only (the folder was not opened in Chat D):
+  `https://w3id.org/np/RA1Ull3Z7SzOE0H1RJGw3jY9rlvdMKjYfLl815pArjCsU` is signed and trusty, signed
+  by `orcid:0000-0001-8888-635X` with the same key as record #1, created 2026-09-28T09:06:28Z,
+  label "FAIR-Ready AI, draft v0.2", introduces `.../referent`, and was the head of its chain when
+  Chat D checked. Record #9 points to it with `dct:replaces <.../RA1Ull3Z.../referent>`.
+- Check in the merge session: the Trusty URI in that folder's log row equals the one above, and the
+  SHA-256 of the signed file equals the log row's value.
+
+## 3. Log-key decision for the merged npfdo-core log
+
+Decision of Erik Schultes, given in Chat D: the superseding term records are keyed **"5 (v2)"**, **"6 (v2)"**
+and **"7 (v2)"**. The existing rows 5, 6 and 7 (the superseded records) stay as they are. The deck
+record is 9, the skill record is 10, the draft deck record is 11.
+
+## 4. Deck files in npfdo-core
+
+- `FAIR-Ready_AI_v1.0.pptx` and `FAIR-Ready_AI_v1.0.pdf` are at the repository root of npfdo-core
+  at commit `7ce7b88954ada8d753e80df8175887f1410782e4` ("Deck for the Bonn talk, frozen (record
+  #9)").
+- In the merge session, move them into `talks/` with `git mv`.
+- Record #9 pins that commit in all four URLs (access and download, for each file), so the move does
+  not affect it. Do not rewrite or squash history in a way that drops commit `7ce7b88...`.
+- Served bytes at that commit, as recorded in #9: `.pptx` SHA-256
+  `f3927f4b80d554b4b188e5f944bb25e1fe5d984217ce6ad128cf74b2520f54a2`, 247243 bytes; `.pdf` SHA-256
+  `f32b1f1163d723e3eaef58cb46fd17bd6eaf0110cb938b9d38ac5086cfef5740`, 576226 bytes.
+
+## 5. Branch `dryrun-deck`: do not delete
+
+Commit `b7bd4ed13dbdad74f5b4021faee06267684301bf` holds record 11's materialisation
+(`FAIR-Ready_AI_draft_v0.2.pptx`, pinned in record 11's access and download URLs). It must stay
+reachable: merge `dryrun-deck` into `main`, or keep the branch. Do not delete it and do not
+garbage-collect the commit.
+
+## 6. Follow-up outside npfdo-core (npfdo-skills, not part of this merge)
+
+`reference/pinned.md` in the npfdo-mint skill lists the old Trusty URIs for #5, #6 and #7. Its own
+rule (section 1) says a superseding record's Trusty URI replaces the old one, so a later skill
+release should update those three rows and add #9, #10 and #11. See also `ACCEPTANCE_VERDICT.md`.
+== git /Users/erikschultes/code/npfdo-core
+## main...origin/main
+* main                40478ca [origin/main] Record #8: conference record, published
+  remotes/origin/main 40478ca Record #8: conference record, published
+40478ca Record #8: conference record, published
+61ae009 Records #4 to #7: example record and three term records, published
+aacf872 Records #2 and #3: np-FDO assertion and publication-information templates, published
+7350ecb Record #1: specification record, published as https://w3id.org/np/RAYTT7oW0dbPdx3PqIA1m9XBLRGYVqmAhzLY7vLTMG1GI
+b400634 Freeze np-FDO core specification v0.1 (draft 8), starter slot list (draft 6) and bootstrap term set (draft 2)
+a345c6a Add .gitattributes: store all files byte-exact, no line-ending normalisation
+b7bd4ed13dbdad74f5b4021faee06267684301bf	refs/heads/dryrun-deck
+bff8cd818c6fe528bdee72b8fbccc27761c63c89	refs/heads/main
+-- log rows naming the Chat D records:
+none
+== git /Users/erikschultes/code/npfdo-core
+## main...origin/main
+* main                40478ca [origin/main] Record #8: conference record, published
+  remotes/origin/main 40478ca Record #8: conference record, published
+40478ca Record #8: conference record, published
+61ae009 Records #4 to #7: example record and three term records, published
+aacf872 Records #2 and #3: np-FDO assertion and publication-information templates, published
+7350ecb Record #1: specification record, published as https://w3id.org/np/RAYTT7oW0dbPdx3PqIA1m9XBLRGYVqmAhzLY7vLTMG1GI
+b400634 Freeze np-FDO core specification v0.1 (draft 8), starter slot list (draft 6) and bootstrap term set (draft 2)
+a345c6a Add .gitattributes: store all files byte-exact, no line-ending normalisation
+b7bd4ed13dbdad74f5b4021faee06267684301bf	refs/heads/dryrun-deck
+bff8cd818c6fe528bdee72b8fbccc27761c63c89	refs/heads/main
+-- log rows naming the Chat D records:
+none
+-- Chat D signed files:
+-rw-r--r--  1 erikschultes  staff  4387 Sep 28 09:41 /Users/erikschultes/npfdo-chatD/05-term-FDORecord-v2-signed.trig
+-rw-r--r--  1 erikschultes  staff  4321 Sep 28 09:46 /Users/erikschultes/npfdo-chatD/06-term-SlideDeck-v2-signed.trig
+-rw-r--r--  1 erikschultes  staff  4172 Sep 28 09:51 /Users/erikschultes/npfdo-chatD/07-term-Skill-v2-signed.trig
+-rw-r--r--  1 erikschultes  staff  5670 Sep 28 15:08 /Users/erikschultes/npfdo-chatD/09-deck-FAIR-Ready-AI-v1.0-signed.trig
+-rw-r--r--  1 erikschultes  staff  4888 Sep 28 10:03 /Users/erikschultes/npfdo-chatD/10-skill-npfdo-mint-v0.1.0-signed.trig
+-rw-r--r--  1 erikschultes  staff  4671 Sep 28 11:06 /Users/erikschultes/npfdo-stage3a/11-slidedeck-FAIR-Ready-AI-v0.2-signed.trig
+406f003a5756e1cf187092df0a01a5c1f6ad8e68bf128482848dbe8121f9c999  /Users/erikschultes/npfdo-chatD/05-term-FDORecord-v2-signed.trig
+a15ba27304b6db1e751a10c81d61159231501da1eadeed8b772b0d9242efbc07  /Users/erikschultes/npfdo-chatD/06-term-SlideDeck-v2-signed.trig
+5e92c5a7898c2b9354f3a62e641afda0d5e3cd60671d3464639a4e73957fb55a  /Users/erikschultes/npfdo-chatD/07-term-Skill-v2-signed.trig
+434acaa40287176aad9a25e0eb9ca445bb8232c86df9e10c51f85a85842e31e7  /Users/erikschultes/npfdo-chatD/09-deck-FAIR-Ready-AI-v1.0-signed.trig
+2ed7a04203ddd55beb5c95d125f2873afb7406dc00a60d47bf6efbe88451e355  /Users/erikschultes/npfdo-chatD/10-skill-npfdo-mint-v0.1.0-signed.trig
+c2c8309b99e2eeee88e029646510046b641a3ddccf8c39e3b40121ce990cc5f1  /Users/erikschultes/npfdo-stage3a/11-slidedeck-FAIR-Ready-AI-v0.2-signed.trig

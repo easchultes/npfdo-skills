@@ -1,0 +1,5 @@
+CONFORMANT      violations=0 warnings=0  14-root-shape-record.trig
+CONFORMANT      violations=0 warnings=1  15-shacl-shacl-record.trig
+   [Warning] assertion: Value does not match pattern '^[0-9a-f]+$' (focus nanopub/temp/shacl-shacl-record/checksum)
+CONFORMANT      violations=0 warnings=0  16-term-record-shape-record.trig
+CONFORMANT      violations=0 warnings=0  17-operation-definition-shape-record.trig

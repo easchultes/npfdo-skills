@@ -1,0 +1,11 @@
+[main] INFO org.nanopub.extra.server.NanopubServerUtils - Using 3 registry instance(s): 3 bootstrap + 3 discovered
+DOES NOT COMPLY: http://purl.org/nanopub/temp/tv-a-introduces/
+- ERROR: The value of 'timestamp of the nanopublication' is of type xsd:dateTime instead of xsd:string
+DOES NOT COMPLY: http://purl.org/nanopub/temp/tv-b-describes/
+- ERROR: The value of 'timestamp of the nanopublication' is of type xsd:dateTime instead of xsd:string
+DOES NOT COMPLY: http://purl.org/nanopub/temp/tv-c-introduces-two-shapes/
+- ERROR: The value of 'timestamp of the nanopublication' is of type xsd:dateTime instead of xsd:string
+DOES NOT COMPLY: http://purl.org/nanopub/temp/tv-d-introduces-and-describes/
+- ERROR: The value of 'timestamp of the nanopublication' is of type xsd:dateTime instead of xsd:string
+Summary: 4 checked; 0 comply; 4 do not comply
+exit 1

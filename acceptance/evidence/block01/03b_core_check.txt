@@ -1,0 +1,155 @@
+Reading file: core/1-RAYTT7oW0dbPdx3PqIA1m9XBLRGYVqmAhzLY7vLTMG1GI.trig
+Signed and trusty: https://w3id.org/np/RAYTT7oW0dbPdx3PqIA1m9XBLRGYVqmAhzLY7vLTMG1GI
+LABEL: np-FDO core specification
+TYPES:
+- http://purl.org/ontology/bibo/Specification
+- https://w3id.org/npfdo/terms/FDORecord
+DESCRIPTION:
+null
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0000-0001-8888-635X
+ISSUES:
+- Nanopub creation time is older than one hour.
+Reading file: core/10-RACO5VQyaDSUgzTuGmgdUTh6lklXKBMYo6rnPuxadRZUI.trig
+Signed and trusty: https://w3id.org/np/RACO5VQyaDSUgzTuGmgdUTh6lklXKBMYo6rnPuxadRZUI
+LABEL: npfdo-mint, the np-FDO minting skill, version 0.1.0
+TYPES:
+- https://w3id.org/npfdo/terms/Skill
+- https://w3id.org/npfdo/terms/FDORecord
+DESCRIPTION:
+npfdo-mint is an agent skill that prepares np-FDO records, the nanopublications that serve as metadata records of FAIR Digital Objects under the np-FDO core specification v0.1, up to a signed and verified file, and leaves publication to a human through a gated script. Code under Apache 2.0, documentation under CC BY 4.0.
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0000-0001-8888-635X
+ISSUES:
+- Nanopub creation time is older than one hour.
+Reading file: core/11-RA1Ull3Z7SzOE0H1RJGw3jY9rlvdMKjYfLl815pArjCsU.trig
+Signed and trusty: https://w3id.org/np/RA1Ull3Z7SzOE0H1RJGw3jY9rlvdMKjYfLl815pArjCsU
+LABEL: FAIR-Ready AI, draft v0.2
+TYPES:
+- https://w3id.org/npfdo/terms/FDORecord
+- https://w3id.org/npfdo/terms/SlideDeck
+DESCRIPTION:
+Draft v0.2 of the slides for the talk FAIR-Ready AI, Industry Symposium AI in Life Sciences and Medicine, Fraunhofer SCAI, Bonn, 29 September 2026.
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0000-0001-8888-635X
+ISSUES:
+- Nanopub creation time is older than one hour.
+Reading file: core/2-RA5OrG1-PCAa3Z4kTLKTxq8lhgNAsopAtQM5h0-xj3MSA.trig
+Signed and trusty: https://w3id.org/np/RA5OrG1-PCAa3Z4kTLKTxq8lhgNAsopAtQM5h0-xj3MSA
+LABEL: Describing a FAIR Digital Object (np-FDO core v0.1)
+TYPES:
+- https://w3id.org/np/o/ntemplate/AssertionTemplate
+DESCRIPTION:
+Generic assertion template of the np-FDO core specification v0.1: type, label, and optionally materialisations, description, creator and qualified references. Use with the np-FDO publication-information template.
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0000-0001-8888-635X
+ISSUES:
+- Nanopub creation time is older than one hour.
+Reading file: core/3-RAQV2LjRzG8BQ8wXb6Kbyytc8vVAUeS4pFdoOkG2WA_yI.trig
+Signed and trusty: https://w3id.org/np/RAQV2LjRzG8BQ8wXb6Kbyytc8vVAUeS4pFdoOkG2WA_yI
+LABEL: np-FDO record (core v0.1)
+TYPES:
+- https://w3id.org/np/o/ntemplate/PubinfoTemplate
+DESCRIPTION:
+Publication-information template of the np-FDO core specification v0.1: marks the nanopublication as an FDO record, binds it to specification version 0.1, and links it to its referent by npx:introduces or npx:describes.
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0000-0001-8888-635X
+ISSUES:
+- Nanopub creation time is older than one hour.
+Reading file: core/4-RAE8Y_jz4pP3qZrKg1_zdkD-KvuVraVyfgpTrmaCgnIFQ.trig
+Signed and trusty: https://w3id.org/np/RAE8Y_jz4pP3qZrKg1_zdkD-KvuVraVyfgpTrmaCgnIFQ
+LABEL: Example: fictitious conference on FAIR Digital Objects
+TYPES:
+- http://purl.org/nanopub/x/ExampleNanopub
+- https://w3id.org/npfdo/terms/FDORecord
+- http://purl.org/ontology/bibo/Conference
+DESCRIPTION:
+Example record of the np-FDO core specification v0.1. The conference is fictitious; the record exists to test the templates and is excluded from listings.
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0000-0001-8888-635X
+ISSUES:
+- Nanopub creation time is older than one hour.
+Reading file: core/5v2-RAuMVooxAx5HODlj7jCjP1RyA_I-spO5f9hdHoQxXFrJQ.trig
+Signed and trusty: https://w3id.org/np/RAuMVooxAx5HODlj7jCjP1RyA_I-spO5f9hdHoQxXFrJQ
+LABEL: FDO record
+TYPES:
+- https://w3id.org/npfdo/terms/FDORecord
+- http://www.w3.org/2002/07/owl#Class
+DESCRIPTION:
+A nanopublication that is the metadata record of one FAIR Digital Object under the np-FDO core specification: it types, labels and attributes exactly one referent, states the conditions of use of any materialisation, declares the specification version it conforms to, and is marked as such in its publication information.
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0000-0001-8888-635X
+ISSUES:
+- Nanopub creation time is older than one hour.
+Reading file: core/6v2-RAMYZAjX-E2HEj_3a9OgssY_l4xotscCfs76Ee1TedVmI.trig
+Signed and trusty: https://w3id.org/np/RAMYZAjX-E2HEj_3a9OgssY_l4xotscCfs76Ee1TedVmI
+LABEL: Slide deck
+TYPES:
+- https://w3id.org/npfdo/terms/FDORecord
+- http://www.w3.org/2002/07/owl#Class
+DESCRIPTION:
+A set of presentation slides authored as one document, typically for delivery at an event, and realised as one or more files.
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0000-0001-8888-635X
+ISSUES:
+- Nanopub creation time is older than one hour.
+Reading file: core/7v2-RATvgMiFNNW1FHeWIDQNQS8Pj2rfU95o592p4YwtiCl5g.trig
+Signed and trusty: https://w3id.org/np/RATvgMiFNNW1FHeWIDQNQS8Pj2rfU95o592p4YwtiCl5g
+LABEL: Skill
+TYPES:
+- https://w3id.org/npfdo/terms/FDORecord
+- http://www.w3.org/2002/07/owl#Class
+DESCRIPTION:
+An agent skill: a packaged, versioned set of instructions and supporting files that equips an AI agent or its runtime to perform a class of task, installed into a client rather than executed as a standalone program.
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0000-0001-8888-635X
+ISSUES:
+- Nanopub creation time is older than one hour.
+Reading file: core/8-RAwBRuyJaw0ogGwUTxl8woy3nHPcFvDGCXBUXSQJfhZVc.trig
+Signed and trusty: https://w3id.org/np/RAwBRuyJaw0ogGwUTxl8woy3nHPcFvDGCXBUXSQJfhZVc
+LABEL: Industry Symposium on “AI in Life Sciences and Medicine” – 3rd edition
+TYPES:
+- https://w3id.org/npfdo/terms/FDORecord
+- http://purl.org/ontology/bibo/Conference
+DESCRIPTION:
+Industry Symposium on “AI in Life Sciences and Medicine”, 3rd edition, Bonn, 2026, announced by Fraunhofer SCAI. Event page: https://www.scai.fraunhofer.de/en/events/industry-symposium-ai-life-sciences-3.html
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0000-0001-8888-635X
+ISSUES:
+- Nanopub creation time is older than one hour.
+Reading file: core/9-RA3oaWWB1i3QAUXo9tcZk17eb6xvrUhtbuzEI9xZn_-24.trig
+Signed and trusty: https://w3id.org/np/RA3oaWWB1i3QAUXo9tcZk17eb6xvrUhtbuzEI9xZn_-24
+LABEL: FAIR-Ready AI
+TYPES:
+- https://w3id.org/npfdo/terms/FDORecord
+- https://w3id.org/npfdo/terms/SlideDeck
+DESCRIPTION:
+Slides for the talk FAIR-Ready AI, Industry Symposium AI in Life Sciences and Medicine, 3rd edition, Fraunhofer SCAI, Bonn, 29 September 2026.
+AUTHORS:
+AUTHOR LIST:
+CREATORS:
+- https://orcid.org/0000-0001-8888-635X
+ISSUES:
+- Nanopub creation time is older than one hour.
+Summary: 11 trusty with signature; 11 nanopub with issues
+exit 0

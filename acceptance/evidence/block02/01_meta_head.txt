@@ -1,0 +1,2 @@
+"latest","date"
+"https://w3id.org/np/RAsEoQ5QFfOrL2tyKa2QHSa9YT7EjeInw-35SXfVYFC8Y","2026-12-02T11:47:00.055Z"

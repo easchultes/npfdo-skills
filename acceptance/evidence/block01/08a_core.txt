@@ -1,0 +1,55 @@
+[main] INFO org.nanopub.extra.server.NanopubServerUtils - Using 3 registry instance(s): 3 bootstrap + 3 discovered
+DOES NOT COMPLY: https://w3id.org/np/RAYTT7oW0dbPdx3PqIA1m9XBLRGYVqmAhzLY7vLTMG1GI
+- ERROR: The value of 'timestamp of the nanopublication' is of type xsd:dateTime instead of xsd:string
+- WARNING: The publication info triple <https://w3id.org/np/RAYTT7oW0dbPdx3PqIA1m9XBLRGYVqmAhzLY7vLTMG1GI> <http://purl.org/dc/terms/conformsTo> <https://w3id.org/np/RAYTT7oW0dbPdx3PqIA1m9XBLRGYVqmAhzLY7vLTMG1GI> matches no statement of the publication info templates
+DOES NOT COMPLY: https://w3id.org/np/RA5OrG1-PCAa3Z4kTLKTxq8lhgNAsopAtQM5h0-xj3MSA
+- ERROR: The value of 'timestamp of the nanopublication' is of type xsd:dateTime instead of xsd:string
+DOES NOT COMPLY: https://w3id.org/np/RAQV2LjRzG8BQ8wXb6Kbyytc8vVAUeS4pFdoOkG2WA_yI
+- ERROR: Nothing matches the statement stA010 (nt:ASSERTION <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> nt:PubinfoTemplate) of the assertion template
+- ERROR: Nothing matches the statement stA020 (nt:ASSERTION <http://www.w3.org/2000/01/rdf-schema#label> ?tlabel) of the assertion template
+- ERROR: Nothing matches the statement stC010 (nt:ASSERTION nt:hasStatement ?tstatementa) of the assertion template
+- ERROR: The assertion triple <https://w3id.org/np/RAQV2LjRzG8BQ8wXb6Kbyytc8vVAUeS4pFdoOkG2WA_yI/template> <http://purl.org/dc/terms/description> "Publication-information template of the np-FDO core specification v0.1: marks the nanopublication as an FDO record, binds it to specification version 0.1, and links it to its referent by npx:introduces or npx:describes." matches no statement of the assertion template
+- ERROR: The assertion triple <https://w3id.org/np/RAQV2LjRzG8BQ8wXb6Kbyytc8vVAUeS4pFdoOkG2WA_yI/template> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/np/o/ntemplate/PubinfoTemplate> matches no statement of the assertion template; it does not fit the statement stA010 because: <https://w3id.org/np/RAQV2LjRzG8BQ8wXb6Kbyytc8vVAUeS4pFdoOkG2WA_yI/template> is not <https://w3id.org/np/RAQV2LjRzG8BQ8wXb6Kbyytc8vVAUeS4pFdoOkG2WA_yI/assertion>
+- ERROR: <https://w3id.org/np/RAQV2LjRzG8BQ8wXb6Kbyytc8vVAUeS4pFdoOkG2WA_yI/template> is not among the values to choose from for 'short ID of grouped statement' (in 4 places)
+- ERROR: <https://w3id.org/np/RAQV2LjRzG8BQ8wXb6Kbyytc8vVAUeS4pFdoOkG2WA_yI/template> is not among the values to choose from for 'URI/placeholder mentioned above'
+- ERROR: The value of 'timestamp of the nanopublication' is of type xsd:dateTime instead of xsd:string
+DOES NOT COMPLY: https://w3id.org/np/RAE8Y_jz4pP3qZrKg1_zdkD-KvuVraVyfgpTrmaCgnIFQ
+- ERROR: The value of 'timestamp of the nanopublication' is of type xsd:dateTime instead of xsd:string
+DOES NOT COMPLY: https://w3id.org/np/RAHgOMpNZQIyaymvafdq-qYruOFyMyYqTY2uVantrBDFE
+- ERROR: Nothing matches the statement s1 (?referent <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ?type) of the assertion template
+- ERROR: The assertion triple <https://w3id.org/npfdo/terms/FDORecord> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> matches no statement of the assertion template; it does not fit the statement s1 because: <http://www.w3.org/2002/07/owl#Class> is not among the values to choose from for 'type of the object'
+- ERROR: The assertion triple <https://w3id.org/npfdo/terms/FDORecord> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/npfdo/terms/> matches no statement of the assertion template
+- ERROR: The assertion triple <https://w3id.org/npfdo/terms/FDORecord> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <http://purl.org/nanopub/x/ExampleNanopub> matches no statement of the assertion template
+- ERROR: The assertion triple <https://w3id.org/npfdo/terms/FDORecord> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <http://www.nanopub.org/nschema#Nanopublication> matches no statement of the assertion template
+- ERROR: The assertion triple <https://w3id.org/npfdo/terms/FDORecord> <http://www.w3.org/2004/02/skos/core#altLabel> "np-FDO record"@en matches no statement of the assertion template
+- ERROR: The assertion triple <https://w3id.org/npfdo/terms/FDORecord> <http://www.w3.org/2004/02/skos/core#definition> "A nanopublication that is the metadata record of one FAIR Digital Object under the np-FDO core specification: it types, labels and attributes exactly one referent, states the conditions of use of any materialisation, declares the specification version it conforms to, and is marked as such in its publication information."@en matches no statement of the assertion template
+- ERROR: The assertion triple <https://w3id.org/npfdo/terms/FDORecord> <http://www.w3.org/2004/02/skos/core#example> "The np-FDO core specification record."@en matches no statement of the assertion template
+- ERROR: The assertion triple <https://w3id.org/npfdo/terms/FDORecord> <http://www.w3.org/2004/02/skos/core#scopeNote> "A property of the record, not of the referent. Excludes nanopublications that mention or describe an FDO without conforming to the core, and excludes the templates that generate records. Used as the object of npx:hasNanopubType on the nanopublication."@en matches no statement of the assertion template
+- ERROR: The value of 'timestamp of the nanopublication' is of type xsd:dateTime instead of xsd:string
+DOES NOT COMPLY: https://w3id.org/np/RAIST6Eo_gng7uaCjnOPbRbDUX67FnGVxW01_bYHjLOqM
+- ERROR: Nothing matches the statement s1 (?referent <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ?type) of the assertion template
+- ERROR: The assertion triple <https://w3id.org/npfdo/terms/SlideDeck> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> matches no statement of the assertion template; it does not fit the statement s1 because: <http://www.w3.org/2002/07/owl#Class> is not among the values to choose from for 'type of the object'
+- ERROR: The assertion triple <https://w3id.org/npfdo/terms/SlideDeck> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/npfdo/terms/> matches no statement of the assertion template
+- ERROR: The assertion triple <https://w3id.org/npfdo/terms/SlideDeck> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <http://purl.org/ontology/bibo/Conference> matches no statement of the assertion template
+- ERROR: The assertion triple <https://w3id.org/npfdo/terms/SlideDeck> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <http://purl.org/ontology/bibo/Slide> matches no statement of the assertion template
+- ERROR: The assertion triple <https://w3id.org/npfdo/terms/SlideDeck> <http://www.w3.org/2004/02/skos/core#altLabel> "presentation slides"@en matches no statement of the assertion template
+- ERROR: The assertion triple <https://w3id.org/npfdo/terms/SlideDeck> <http://www.w3.org/2004/02/skos/core#altLabel> "slide set"@en matches no statement of the assertion template
+- ERROR: The assertion triple <https://w3id.org/npfdo/terms/SlideDeck> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://purl.org/ontology/bibo/Slideshow> matches no statement of the assertion template
+- ERROR: The assertion triple <https://w3id.org/npfdo/terms/SlideDeck> <http://www.w3.org/2004/02/skos/core#definition> "A set of presentation slides authored as one document, typically for delivery at an event, and realised as one or more files."@en matches no statement of the assertion template
+- ERROR: The assertion triple <https://w3id.org/npfdo/terms/SlideDeck> <http://www.w3.org/2004/02/skos/core#example> "FAIR-Ready AI: Inverting AI, presented at the Bonn 2026 meeting."@en matches no statement of the assertion template
+- ERROR: The assertion triple <https://w3id.org/npfdo/terms/SlideDeck> <http://www.w3.org/2004/02/skos/core#scopeNote> "The document, not the act of presenting it and not the event. The file is the deck's materialisation, not the deck. Distinguished from bibo:Slideshow, which names a presentation of a series of slides; this term names the artefact and carries extension slots."@en matches no statement of the assertion template
+- ERROR: The value of 'timestamp of the nanopublication' is of type xsd:dateTime instead of xsd:string
+DOES NOT COMPLY: https://w3id.org/np/RAxQWlDwrGKz4fKCVGX23WHCMlZjDHEGXu7JcMOBv85t0
+- ERROR: Nothing matches the statement s1 (?referent <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ?type) of the assertion template
+- ERROR: The assertion triple <https://w3id.org/npfdo/terms/Skill> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> matches no statement of the assertion template; it does not fit the statement s1 because: <http://www.w3.org/2002/07/owl#Class> is not among the values to choose from for 'type of the object'
+- ERROR: The assertion triple <https://w3id.org/npfdo/terms/Skill> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/npfdo/terms/> matches no statement of the assertion template
+- ERROR: The assertion triple <https://w3id.org/npfdo/terms/Skill> <http://www.w3.org/2004/02/skos/core#altLabel> "agent skill"@en matches no statement of the assertion template
+- ERROR: The assertion triple <https://w3id.org/npfdo/terms/Skill> <http://www.w3.org/2004/02/skos/core#definition> "An agent skill: a packaged, versioned set of instructions and supporting files that equips an AI agent or its runtime to perform a class of task, installed into a client rather than executed as a standalone program."@en matches no statement of the assertion template
+- ERROR: The assertion triple <https://w3id.org/npfdo/terms/Skill> <http://www.w3.org/2004/02/skos/core#example> "The nanopub skill published by Knowledge Pixels."@en matches no statement of the assertion template
+- ERROR: The assertion triple <https://w3id.org/npfdo/terms/Skill> <http://www.w3.org/2004/02/skos/core#scopeNote> "Excludes human competences and excludes software libraries and standalone programs. A skill is instruction-first material with optional scripts; its SKILL.md and supporting files are its materialisation."@en matches no statement of the assertion template
+- ERROR: The value of 'timestamp of the nanopublication' is of type xsd:dateTime instead of xsd:string
+DOES NOT COMPLY: https://w3id.org/np/RAwBRuyJaw0ogGwUTxl8woy3nHPcFvDGCXBUXSQJfhZVc
+- ERROR: The assertion triple <https://w3id.org/np/RAwBRuyJaw0ogGwUTxl8woy3nHPcFvDGCXBUXSQJfhZVc/conference> <http://www.w3.org/2004/02/skos/core#altLabel> "Fraunhofer Industry Symposium"@en matches no statement of the assertion template
+- ERROR: The value of 'timestamp of the nanopublication' is of type xsd:dateTime instead of xsd:string
+Summary: 8 checked; 0 comply; 8 do not comply
+exit 1
