@@ -1,0 +1,17 @@
+# Source extract for test S1. Lines copied verbatim from the plain-terminal output pasted by the
+# author in npfdo Chat D (https://claude.ai/chat/4f973293-8d6e-4e3b-bae1-12d535600d17), retrieved
+# with conversation_search on 2026-12-02 (Dec 9 webinar preparations, P07/R07).
+# P13 (#5 v2):
+DONE: https://w3id.org/np/RAuMVooxAx5HODlj7jCjP1RyA_I-spO5f9hdHoQxXFrJQ published to live and verified on fetch-back
+# P16 (#6 v2):
+DONE: https://w3id.org/np/RAMYZAjX-E2HEj_3a9OgssY_l4xotscCfs76Ee1TedVmI published to live and verified on fetch-back
+# P21 (#7 v2):
+DONE: https://w3id.org/np/RATvgMiFNNW1FHeWIDQNQS8Pj2rfU95o592p4YwtiCl5g published to live and verified on fetch-back
+# P26 (query service, old #7 invalidated by #7 v2):
+https://w3id.org/np/RATvgMiFNNW1FHeWIDQNQS8Pj2rfU95o592p4YwtiCl5g
+# P27 (#10):
+DONE: https://w3id.org/np/RACO5VQyaDSUgzTuGmgdUTh6lklXKBMYo6rnPuxadRZUI published to live and verified on fetch-back
+# P45 (#11, stage 3a):
+DONE: https://w3id.org/np/RA1Ull3Z7SzOE0H1RJGw3jY9rlvdMKjYfLl815pArjCsU published to live and verified on fetch-back
+# P66 (#9):
+DONE: https://w3id.org/np/RA3oaWWB1i3QAUXo9tcZk17eb6xvrUhtbuzEI9xZn_-24 published to live and verified on fetch-back

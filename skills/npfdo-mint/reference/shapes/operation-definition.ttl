@@ -1,0 +1,54 @@
+# AUTHOR: Erik Schultes (ORCID: 0000-0001-8888-635X)
+# SESSION: Making MAC FAIR/Dec 9 webinar preparations
+# DATE: 2026-12-01
+# URL: https://claude.ai/chat/24d3d469-5ca3-4442-8c01-1029a773c888
+# CREATED_AT: P02/R02
+# DESCRIPTION: Shape for operation-definition records (implementation profile I8-2): the referent is an invocable
+#   procedure (an agent skill, an MCP tool, a published query). It states its input shape (hydra:expects, [proposed]),
+#   optionally its output shape (hydra:returns, [proposed]), a description, and at least one materialisation pinned
+#   by checksum with a download URL: the instruction file or the JSON schema of the tool's inputSchema. Applicability
+#   is computed by query over hydra:expects (I8-3); nothing about applicability is stored. Extends the root shape.
+# STATUS: draft; not published. The two hydra predicates are a reuse-first proposal for the author's confirmation.
+
+@prefix sh:    <http://www.w3.org/ns/shacl#> .
+@prefix rdf:   <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs:  <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct:   <http://purl.org/dc/terms/> .
+@prefix dcat:  <http://www.w3.org/ns/dcat#> .
+@prefix spdx:  <http://spdx.org/rdf/terms#> .
+@prefix fdof:  <https://w3id.org/fdof/ontology#> .
+@prefix hydra: <http://www.w3.org/ns/hydra/core#> .
+@prefix root:  <https://w3id.org/npfdo/shapes/root#> .
+@prefix opdef: <https://w3id.org/npfdo/shapes/operation-definition#> .
+
+<https://w3id.org/npfdo/shapes/operation-definition> a sh:NodeShape ;
+    rdfs:label "np-FDO operation-definition shape"@en ;
+    rdfs:comment "Profile for operation definitions: records whose referent is an invocable procedure. The input shape names the profile an input record must conform to, so that the operations applicable to a record are found by query."@en ;
+    dct:hasPart opdef:assertion, opdef:provenance, opdef:pubinfo .
+
+opdef:assertion a sh:NodeShape ;
+    rdfs:label "operation-definition shape, assertion graph"@en ;
+    sh:node root:assertion ;
+    sh:property [
+        sh:name "description" ;
+        sh:path dct:description ; sh:minCount 1 ;
+        sh:message "Operation definition: a dct:description of what the operation does." ] ;
+    sh:property [
+        sh:name "input shape" ;
+        sh:path hydra:expects ; sh:minCount 1 ; sh:nodeKind sh:IRI ;
+        sh:message "Operation definition: hydra:expects names at least one input shape (an sh:NodeShape IRI)." ] ;
+    sh:property [
+        sh:name "output shape" ;
+        sh:path hydra:returns ; sh:nodeKind sh:IRI ] ;
+    sh:property [
+        sh:name "pinned definition file" ;
+        sh:path [ sh:inversePath fdof:materializes ] ; sh:minCount 1 ;
+        sh:node opdef:pinnedFile ;
+        sh:message "Operation definition: at least one materialisation (instruction file or JSON schema), with download URL and SHA-256." ] .
+
+opdef:pinnedFile a sh:NodeShape ;
+    sh:property [ sh:path dcat:downloadURL ; sh:minCount 1 ; sh:nodeKind sh:IRI ] ;
+    sh:property [ sh:path spdx:checksum ; sh:minCount 1 ] .
+
+opdef:provenance a sh:NodeShape ; sh:node root:provenance .
+opdef:pubinfo    a sh:NodeShape ; sh:node root:pubinfo .

@@ -1,10 +1,12 @@
 #!/usr/bin/env bash
 # AUTHOR: Erik Schultes (ORCID: 0000-0001-8888-635X)
-# SESSION: Making MAC FAIR/npfdo Chat B2
-# DATE: 2026-09-28
-# URL: https://claude.ai/chat/06e46b23-6173-46d6-a59e-5b7fb629498f
-# CREATED_AT: P04/R04 (revised P12/R12)
+# SESSION: Making MAC FAIR/Dec 9 webinar preparations
+# DATE: 2026-12-02
+# URL: https://claude.ai/chat/24d3d469-5ca3-4442-8c01-1029a773c888
+# CREATED_AT: P07/R07, v0.1.1 (v0.1.0 from npfdo Chat B2, P04/R04, revised P12/R12)
 # DESCRIPTION: Gate then publish one signed np-FDO record; test registry unless "live" is named.
+#   v0.1.1: gate 0 refuses a file that still contains a placeholder; optional gate d runs the shape
+#   validator when NPFDO_VALIDATOR and NPFDO_SHAPES are set.
 #
 # It never reads or uses the signing key; signing happens before this script, in the skill.
 # Bash 3.2 compatible (macOS default shell).
@@ -13,7 +15,10 @@
 #   npfdo-gate-publish.sh <signed-file.trig> <expected-artefact-code RA...> <expected-sha256> <test|live>
 #
 # Environment:
-#   NP_JAR   path to nanopub-<version>-jar-with-dependencies.jar (required)
+#   NP_JAR           path to nanopub-<version>-jar-with-dependencies.jar (required; upstream keeps it
+#                    in ~/.nanopub/lib/)
+#   NPFDO_VALIDATOR  path to npfdo_validate.py (optional; enables gate d)
+#   NPFDO_SHAPES     space-separated shape files, root first (optional; with NPFDO_VALIDATOR)
 
 set -u
 
@@ -39,6 +44,13 @@ case "$TARGET" in
 esac
 
 URI="https://w3id.org/np/${CODE}"
+
+# Gate 0: no placeholder left in the file (batch rule, SKILL.md step 9).
+if grep -q "PLACEHOLDER" "$FILE"; then
+  grep -n "PLACEHOLDER" "$FILE"
+  fail "gate 0: the file still contains a placeholder"
+fi
+echo "PASS gate 0: no placeholder"
 
 # Gate (a): SHA-256 equal.
 GOT_SHA=$(shasum -a 256 "$FILE" | cut -d' ' -f1)
@@ -67,6 +79,17 @@ if [ "$ISS" = "0" ]; then
 else
   printf '%s\n' "$OUT" | awk '/^ISSUES:/{f=1} /^Summary:/{f=0} f'
   fail "gate c: ISSUES block not empty ($ISS line(s))"
+fi
+
+# Gate (d), optional: the record conforms to the root shape and the declared community shapes.
+if [ -n "${NPFDO_VALIDATOR:-}" ] && [ -n "${NPFDO_SHAPES:-}" ]; then
+  # shellcheck disable=SC2086
+  VOUT=$(python3 -I "$NPFDO_VALIDATOR" "$FILE" $NPFDO_SHAPES 2>&1)
+  printf '%s\n' "$VOUT" | head -1 | grep -q "^CONFORMANT" \
+    || { printf '%s\n' "$VOUT"; fail "gate d: not conformant to the shapes"; }
+  echo "PASS gate d: $(printf '%s\n' "$VOUT" | head -1)"
+else
+  echo "SKIP gate d: NPFDO_VALIDATOR and NPFDO_SHAPES not set (the skill validated before signing)"
 fi
 
 echo "ALL GATES PASSED: publishing to ${TARGET}"

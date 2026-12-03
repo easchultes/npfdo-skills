@@ -1,0 +1,47 @@
+# AUTHOR: Erik Schultes (ORCID: 0000-0001-8888-635X)
+# SESSION: Making MAC FAIR/Dec 9 webinar preparations
+# DATE: 2026-12-01
+# URL: https://claude.ai/chat/24d3d469-5ca3-4442-8c01-1029a773c888
+# CREATED_AT: P02/R02
+# DESCRIPTION: Shape for term records (attribute-definition profile, implementation profile I5-2): a term record's
+#   referent is a class or property, with label (root C2), exactly one definition, exactly one rdfs:isDefinedBy and
+#   optional SKOS mappings. Extends the root shape by sh:node (I4-4); provenance and pubinfo are the root's.
+#   Matches the three v0.1 term records (FDORecord, SlideDeck, Skill), which carry skos:definition.
+# STATUS: draft; not published.
+
+@prefix sh:    <http://www.w3.org/ns/shacl#> .
+@prefix rdf:   <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs:  <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl:   <http://www.w3.org/2002/07/owl#> .
+@prefix skos:  <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct:   <http://purl.org/dc/terms/> .
+@prefix root:  <https://w3id.org/npfdo/shapes/root#> .
+@prefix term:  <https://w3id.org/npfdo/shapes/term-record#> .
+
+<https://w3id.org/npfdo/shapes/term-record> a sh:NodeShape ;
+    rdfs:label "np-FDO term-record shape"@en ;
+    rdfs:comment "Profile for term records: records whose referent is a vocabulary term (a class or a property). Extends the np-FDO root shape."@en ;
+    dct:hasPart term:assertion, term:provenance, term:pubinfo .
+
+term:assertion a sh:NodeShape ;
+    rdfs:label "term-record shape, assertion graph"@en ;
+    sh:node root:assertion ;
+    sh:property [
+        sh:name "term kind" ;
+        sh:path rdf:type ;
+        sh:qualifiedValueShape [ sh:in ( owl:Class rdfs:Class rdf:Property owl:ObjectProperty owl:DatatypeProperty owl:AnnotationProperty ) ] ;
+        sh:qualifiedMinCount 1 ;
+        sh:message "Term record: the referent must be typed as a class or a property." ] ;
+    sh:property [
+        sh:name "definition" ;
+        sh:path skos:definition ; sh:minCount 1 ; sh:maxCount 1 ;
+        sh:message "Term record: exactly one skos:definition." ] ;
+    sh:property [
+        sh:name "defined by" ;
+        sh:path rdfs:isDefinedBy ; sh:minCount 1 ; sh:maxCount 1 ; sh:nodeKind sh:IRI ;
+        sh:message "Term record: exactly one rdfs:isDefinedBy, the vocabulary IRI." ] ;
+    sh:property [ sh:path skos:closeMatch ; sh:nodeKind sh:IRI ] ;
+    sh:property [ sh:path skos:exactMatch ; sh:nodeKind sh:IRI ] .
+
+term:provenance a sh:NodeShape ; sh:node root:provenance .
+term:pubinfo    a sh:NodeShape ; sh:node root:pubinfo .

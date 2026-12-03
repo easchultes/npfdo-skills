@@ -1,0 +1,123 @@
+# AUTHOR: Erik Schultes (ORCID: 0000-0001-8888-635X)
+# SESSION: Making MAC FAIR/Dec 9 webinar preparations
+# DATE: 2026-12-01
+# URL: https://claude.ai/chat/24d3d469-5ca3-4442-8c01-1029a773c888
+# CREATED_AT: P02/R02
+# DESCRIPTION: np-FDO root shape (the root profile, I4-3): SHACL rendering of core v0.1 constraints C1 to C6 and M1,
+#   with the SHOULD-level rules of core §3.5 at severity Warning. Three graph-specific node shapes; the harness
+#   supplies the graph and the focus node (core §6): #assertion on the assertion graph with the referent (object of
+#   the identity link) as focus; #provenance on the provenance graph with the assertion-graph IRI as focus;
+#   #pubinfo on the publication-information graph with the nanopublication IRI as focus.
+#   C6 as clarified on 1 December 2026: exactly one dct:conformsTo value that is a specification record; further
+#   dct:conformsTo values (shape records) are permitted and not counted.
+# STATUS: draft v0.2 of the root shape; not published.
+
+@prefix sh:    <http://www.w3.org/ns/shacl#> .
+@prefix rdf:   <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs:  <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:   <http://www.w3.org/2001/XMLSchema#> .
+@prefix dct:   <http://purl.org/dc/terms/> .
+@prefix dcat:  <http://www.w3.org/ns/dcat#> .
+@prefix prov:  <http://www.w3.org/ns/prov#> .
+@prefix spdx:  <http://spdx.org/rdf/terms#> .
+@prefix npx:   <http://purl.org/nanopub/x/> .
+@prefix fdof:  <https://w3id.org/fdof/ontology#> .
+@prefix npfdo: <https://w3id.org/npfdo/terms/> .
+@prefix root:  <https://w3id.org/npfdo/shapes/root#> .
+
+<https://w3id.org/npfdo/shapes/root> a sh:NodeShape ;
+    rdfs:label "np-FDO root shape"@en ;
+    rdfs:comment "The root profile of np-FDO records: core v0.1 constraints C1 to C6 and M1. A profile in three parts, one per named graph, because SHACL has no notion of named graphs; the harness runs each part on its graph. Every np-FDO record MUST validate against it whether or not it links to it."@en ;
+    dct:hasPart root:assertion, root:provenance, root:pubinfo, root:materialisation, root:checksum-implies-download, root:checksum .
+
+# ---------------------------------------------------------------- assertion graph; focus: the referent
+root:assertion a sh:NodeShape ;
+    rdfs:label "np-FDO root shape, assertion graph"@en ;
+    sh:property root:C1-type, root:C2-label .
+
+root:C1-type a sh:PropertyShape ;
+    sh:name "C1 Type" ;
+    sh:path rdf:type ;
+    sh:minCount 1 ;
+    sh:nodeKind sh:IRI ;
+    sh:message "C1: the referent must carry at least one rdf:type, an IRI." .
+
+root:C2-label a sh:PropertyShape ;
+    sh:name "C2 Label" ;
+    sh:path rdfs:label ;
+    sh:minCount 1 ;
+    sh:uniqueLang true ;
+    sh:or ( [ sh:datatype rdf:langString ] [ sh:datatype xsd:string ] ) ;
+    sh:message "C2: the referent must carry at least one rdfs:label, at most one per language tag." .
+
+# Materialisation nodes are targeted directly (they are the subjects of fdof:materializes), so that each rule keeps
+# its own severity; a nested sh:node would report any warning inside as a violation of the referent.
+root:materialisation a sh:NodeShape ;
+    rdfs:label "np-FDO materialisation node (core §3.5), M1 binding"@en ;
+    sh:targetSubjectsOf fdof:materializes ;
+    sh:property [
+        sh:name "M1 Conditions of use" ;
+        sh:path dct:license ; sh:minCount 1 ; sh:nodeKind sh:IRI ;
+        sh:message "M1: every materialisation must carry at least one dct:license, an IRI." ] ;
+    sh:property [
+        sh:path fdof:materializes ; sh:maxCount 1 ; sh:severity sh:Warning ;
+        sh:message "§3.5: a materialisation node materialises one referent." ] ;
+    sh:property [
+        sh:path dcat:accessURL ; sh:minCount 1 ; sh:maxCount 1 ; sh:nodeKind sh:IRI ; sh:severity sh:Warning ;
+        sh:message "§3.5: a materialisation carries exactly one dcat:accessURL." ] ;
+    sh:property [
+        sh:path dcat:downloadURL ; sh:maxCount 1 ; sh:nodeKind sh:IRI ; sh:severity sh:Warning ] ;
+    sh:property [
+        sh:path dcat:mediaType ; sh:maxCount 1 ; sh:nodeKind sh:IRI ;
+        sh:pattern "^http://www\\.iana\\.org/assignments/media-types/[^/]+/[^/]+$" ; sh:severity sh:Warning ;
+        sh:message "§3.5: dcat:mediaType is an IANA media-type IRI in the DCAT 3 form." ] ;
+    sh:property [
+        sh:path dcat:byteSize ; sh:maxCount 1 ; sh:datatype xsd:nonNegativeInteger ; sh:severity sh:Warning ] ;
+    sh:property [
+        sh:path dct:issued ; sh:maxCount 1 ; sh:datatype xsd:date ; sh:severity sh:Warning ] ;
+    sh:property [
+        sh:path spdx:checksum ; sh:maxCount 1 ; sh:severity sh:Warning ] .
+
+root:checksum-implies-download a sh:NodeShape ;
+    rdfs:label "§3.5: where a checksum is present, the download URL SHOULD be present"@en ;
+    sh:targetSubjectsOf spdx:checksum ;
+    sh:property [ sh:path dcat:downloadURL ; sh:minCount 1 ; sh:severity sh:Warning ;
+                  sh:message "§3.5: a checksum without a dcat:downloadURL is unverifiable." ] .
+
+root:checksum a sh:NodeShape ;
+    rdfs:label "SPDX checksum node"@en ;
+    sh:targetObjectsOf spdx:checksum ;
+    sh:severity sh:Warning ;
+    sh:class spdx:Checksum ;
+    sh:property [ sh:path spdx:algorithm ; sh:minCount 1 ; sh:maxCount 1 ; sh:nodeKind sh:IRI ; sh:severity sh:Warning ] ;
+    sh:property [ sh:path spdx:checksumValue ; sh:minCount 1 ; sh:maxCount 1 ; sh:pattern "^[0-9a-f]+$" ; sh:severity sh:Warning ] .
+
+# ---------------------------------------------------------------- provenance graph; focus: the assertion graph
+root:provenance a sh:NodeShape ;
+    rdfs:label "np-FDO root shape, provenance graph"@en ;
+    sh:property [
+        sh:name "C3 Attribution" ;
+        sh:path prov:wasAttributedTo ; sh:minCount 1 ; sh:nodeKind sh:IRI ;
+        sh:message "C3: the description must be attributed (prov:wasAttributedTo an agent IRI)." ] .
+
+# ---------------------------------------------------------------- publication information; focus: the nanopublication
+root:pubinfo a sh:NodeShape ;
+    rdfs:label "np-FDO root shape, publication-information graph"@en ;
+    sh:property [
+        sh:name "C4 Marker" ;
+        sh:path npx:hasNanopubType ;
+        sh:qualifiedValueShape [ sh:hasValue npfdo:FDORecord ] ;
+        sh:qualifiedMinCount 1 ;
+        sh:message "C4: npx:hasNanopubType must include npfdo:FDORecord." ] ;
+    sh:property [
+        sh:name "C5 Identity link" ;
+        sh:path [ sh:alternativePath ( npx:introduces npx:describes ) ] ;
+        sh:minCount 1 ; sh:maxCount 1 ; sh:nodeKind sh:IRI ;
+        sh:message "C5: the record links to exactly one referent IRI by npx:introduces and/or npx:describes." ] ;
+    sh:property [
+        sh:name "C6 Conforms to" ;
+        sh:path dct:conformsTo ;
+        sh:nodeKind sh:IRI ;
+        sh:qualifiedValueShape [ sh:in ( <https://w3id.org/np/RAYTT7oW0dbPdx3PqIA1m9XBLRGYVqmAhzLY7vLTMG1GI> ) ] ;
+        sh:qualifiedMinCount 1 ; sh:qualifiedMaxCount 1 ;
+        sh:message "C6: exactly one dct:conformsTo value must be an np-FDO specification record (v0.1: RAYTT7oW...); further values (shape records) are permitted." ] .

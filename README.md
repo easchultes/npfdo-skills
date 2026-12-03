@@ -1,9 +1,9 @@
 <!--
 AUTHOR: Erik Schultes (ORCID: 0000-0001-8888-635X)
-SESSION: Making MAC FAIR/npfdo Chat B2
-DATE: 2026-09-28
-URL: https://claude.ai/chat/06e46b23-6173-46d6-a59e-5b7fb629498f
-CREATED_AT: P04/R04 (revised P12/R12, P22/R22)
+SESSION: Making MAC FAIR/Dec 9 webinar preparations
+DATE: 2026-12-02
+URL: https://claude.ai/chat/24d3d469-5ca3-4442-8c01-1029a773c888
+CREATED_AT: P07/R07 (v0.1.0 from npfdo Chat B2, P04/R04, revised P12/R12, P22/R22)
 DESCRIPTION: Repository readme for the np-FDO minting skill: purpose, install, licence split.
 -->
 
@@ -22,7 +22,8 @@ record itself.
 
 The skill adds only the np-FDO layer. It **depends on the Knowledge Pixels `nanopub` skill** and
 defers to it for the four-graph TriG structure, validation, signing, publishing, retraction,
-conformance checking and fetching. The upstream profile check is not used: the user declares their ORCID, and the skill verifies npx:signedBy against it after signing, because it never reads ~/.nanopub/. It never publishes: it ends with a signed, verified
+template checking and fetching. Every record is validated against the np-FDO root shape (and any
+declared community shape) before signing; templates are construction aids and gate nothing. The upstream profile check is not used: the user declares their ORCID, and the skill verifies npx:signedBy against it after signing, because it never reads ~/.nanopub/. It never publishes: it ends with a signed, verified
 file and prints a one-line gate command for a human to run in a separate terminal. It never reads
 or writes the signing key store under `~/.nanopub/`.
 
@@ -34,6 +35,12 @@ skills/npfdo-mint/
   scripts/npfdo-gate-publish.sh gate-then-publish helper for the human (test registry by default)
   reference/pinned.md          Trusty URIs, template links, term IRIs, FAIA predicates, with sources
   reference/record-skeleton.trig a non-normative record skeleton
+  reference/queries.md         query patterns: existing record, community shape, chain head
+  reference/acceptance.md      the acceptance list for this version
+  reference/shapes/            root, term-record and operation-definition shapes, with SHA256SUMS
+  scripts/npfdo_validate.py    the shape harness of np-FDO core §6 (rdflib, pyshacl)
+CHANGELOG.md                   changes with their sources
+acceptance/                    acceptance record, regression script, Chat D source extract
 ```
 
 ## Install
@@ -41,8 +48,12 @@ skills/npfdo-mint/
 1. Install the Knowledge Pixels `nanopub` skill first; this skill will stop without it.
 2. Copy `skills/npfdo-mint/` into your agent's skills directory (for Claude Code, e.g.
    `~/.claude/skills/npfdo-mint/`), or point your client's skill loader at this repository.
-3. Ensure a Java 21 runtime and the `nanopub` jar are available, and that `NP_JAR` names the jar,
-   as the `nanopub` skill describes. Publishing is done by the human with
+3. Ensure a Java 21 runtime and nanopub-java 1.98.1 or later in `~/.nanopub/lib/`, as the `nanopub`
+   skill describes, and that `NP_JAR` names the jar. Install the validator's dependencies with
+   `python3 -m pip install --user rdflib pyshacl`.
+4. **Permissions (Claude Code).** When the skill reads its dependency, Claude Code may offer a
+   blanket, persistent permission to read outside the working folder. Grant read access to the
+   skills folder (`~/.claude/skills/`) only, never to your home folder, and never to `~/.nanopub/`. Publishing is done by the human with
    `scripts/npfdo-gate-publish.sh`, never by the skill.
 
 ## Releases
@@ -54,7 +65,8 @@ are never replaced; a correction is a new version.
 ## Requirements
 
 - The `nanopub` skill (Knowledge Pixels), for all network mechanics.
-- Java 21 and the `nanopub` jar.
+- Java 21 and nanopub-java 1.98.1 or later.
+- Python 3 with `rdflib` and `pyshacl`, for shape validation.
 - A nanopub profile with the user's ORCID and signing key, as set up by the `nanopub` skill.
 
 ## Licence
