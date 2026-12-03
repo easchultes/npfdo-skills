@@ -62,12 +62,13 @@ Copy verbatim. Templates with embedded identity are cited by their node IRI.
 | `nt:wasCreatedFromPubinfoTemplate` | `https://w3id.org/np/RAQV2LjRzG8BQ8wXb6Kbyytc8vVAUeS4pFdoOkG2WA_yI/template` (#3) | until #12 is published |
 | `nt:wasCreatedFromPubinfoTemplate` | `<Trusty URI of #12>/templateVersion` | after #12 is published |
 | `nt:wasCreatedFromPubinfoTemplate` | `https://w3id.org/np/RA-N4_kFxcruvBTlo1yJv29E4SLOXsx5KO_th69PprMrA` (Creator) | always |
-| `nt:wasCreatedFromPubinfoTemplate` | `https://w3id.org/np/RALmzqHlrRfeTD8ESZdKFyDNYY6eFuyQ8GAe_4N5eVytc` (optional creation date) | always |
 | `nt:wasCreatedFromPubinfoTemplate` | `https://w3id.org/np/RACJ58Gvyn91LqCKIO9zu1eijDQIeEff28iyDrJgjSJF8` (License) | always |
 | `nt:wasCreatedFromPubinfoTemplate` | `https://w3id.org/np/RAoTD7udB2KtUuOuAe74tJi1t3VzK0DyWS7rYVAq1GRvw` ("Supersedes previous version") | when the record supersedes |
 
-Sources: the pubinfo of record #8 (provenance, Creator, date, License); the upstream `nanopub`
-skill at commit `60203d8`, section "3. Create the TriG file" ("Supersedes previous version").
+Sources: the pubinfo of record #8 (provenance, Creator, License); the upstream `nanopub`
+skill at commit `60203d8`, section "3. Create the TriG file" ("Supersedes previous version"; its default list names
+"License" and "Creator" only). The creation-date template `RALmzq…`, used in v0.1, is not linked: its timestamp field is
+typed as a string, so `check-template` reports every `xsd:dateTime` timestamp as an error (fix A-04, block 1 step 8c).
 
 ## 3. The np-FDO term IRIs
 

@@ -3,14 +3,13 @@ AUTHOR: Erik Schultes (ORCID: 0000-0001-8888-635X)
 SESSION: Making MAC FAIR/Dec 9 webinar preparations
 DATE: 2026-12-02
 URL: https://claude.ai/chat/24d3d469-5ca3-4442-8c01-1029a773c888
-CREATED_AT: P07/R07
-DESCRIPTION: Acceptance record for npfdo-mint v0.1.1 against reference/acceptance.md. Static part (S1 to S8) complete; online part (O1 to O6) pending, to be run in Claude Code on the author's machine.
+CREATED_AT: P07/R07 (block 1 results at P77/R77)
+DESCRIPTION: Acceptance record for npfdo-mint v0.1.1 against reference/acceptance.md. Static part (S1 to S8) complete; online part: O2 to O4 pass (block 1, 2 December), O1 partly, O5 and O6 pending (block 2).
 -->
 
 # Acceptance record, npfdo-mint v0.1.1
 
-**Status.** Static tests S1 to S8: **pass** (one fix, A-01, applied to the skill during the run). Online
-tests O1 to O6: **pending**. v0.1.1 is not accepted until O1 to O6 pass; no minting instruction is
+**Status.** Static tests S1 to S8: **pass** (one fix, A-01, applied to the skill during the run). Online tests: O2, O3 and O4 pass (block 1); O1 partly; O5, O6 and the rest of O1 pending (block 2). v0.1.1 is not accepted until O1 to O6 pass; no minting instruction is
 issued before.
 
 ## Static run
@@ -34,8 +33,25 @@ issued before.
 | S7 | **pass.** U1 to U5 and F-01 to F-15 each have a disposition in `CHANGELOG.md` (20 of 20) | as above |
 | S8 | **pass.** Drafts #14 to #17 CONFORMANT to the root shape; #15 carries one warning, its SHA-256 still being a placeholder. #14 materialises `root.ttl` (checksum `f78fb6f2…739d`, equal to `SHA256SUMS`) and conforms to it (R-PROF-7). Informative: the v1 term records #5 to #7 also conform to the term-record shape | as above |
 
-## Online run (pending)
+## Online run, part 1 (block 1 v0.2, 2 December 2026, 21:54 to 22:45 UTC, author's Mac)
 
-O1 (versions half), O2, O3 and O4 are steps 0, 2b, 3b, 5 and 8c of Claude Code block 1 v0.2, which is
-read-only. O1 (install half), O5 and O6 need the v0.1.1 release and the author's signing key; they form
-block 2, issued after block 1 has returned.
+| Item | Value |
+|---|---|
+| Tools | nanopub-java 1.102.1 (jar SHA-256 `e40d0e76…13e1`); OpenJDK 21.0.12.1; pySHACL 0.40.2 and rdflib 7.6.0 in a private environment (`.venv`) |
+| Evidence | `block01_out.zip` (72 files), verified in this chat against the values reported during the run |
+
+| ID | Result | Evidence |
+|---|---|---|
+| O1 (versions) | **pass** for nanopub-java (1.102.1 ≥ 1.98.1). **Finding:** the installed nanopub skill is upstream `fac74eb` (`SKILL.md` SHA-256 `8adb66ee…62bf`), not `60203d8`; it is updated at the start of block 2, before the install half of O1 | `out/00_env.txt` |
+| O2 | **pass.** Eleven heads fetched; `check -v`: 11 signed and trusty, exit 0 (the only ISSUES line is the jar's age notice for records older than one hour); each head is its own latest version | `out/02b_core_fetch.txt`, `out/03b_core_check.txt`, `out/05b_core_latest.tsv` |
+| O3 | **pass.** #4, #5 (v2) to #11 CONFORMANT to the root shape; #5 (v2) to #7 (v2) CONFORMANT to root and term-record shapes; no violations, no warnings. Regression S5 repeated on the author's machine: PASS | `out/03b_validate_*.txt`, `out/08d_s5.txt` |
+| O4 | **pass after fix A-04.** #12 COMPLIES with the pubinfo meta-template `RA4o9JqS…` (still the head). The four variants of #4 made from #12 failed only on the timestamp datatype, caused by the obsolete creation-date template `RALmzq…` they inherited; with that link removed all four COMPLY. Variant (d) (both identity links) gives no warning: the template tolerates both, and C5 enforces one referent IRI | `out/08b_tpl.txt`, `out/08c_variants.txt`, `out/08c_variants_r2.txt` |
+
+Further findings recorded for the drafts, not the skill:
+- the assertion meta-template `RAgeON_v…` was superseded on 2026-12-02 by `RAsEoQ5Q…` (backward compatible); #13 now names it (`out/09_meta_head.txt`, `out/meta/`);
+- the shape drafts named template #2, whose closed type list rejects `sh:NodeShape`, and linked `RALmzq…`; both corrected (#13 named, link removed);
+- `python3 -I` ignores user-installed libraries; every block now uses a private environment.
+
+## Online run, part 2 (pending)
+
+O1 (install half), O4 for #13 (A-03), O5 and O6 run in block 2 on release candidate rc2 (rc1 plus fix A-04).

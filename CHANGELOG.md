@@ -58,6 +58,8 @@ DESCRIPTION: Changes to npfdo-mint, with the source of each change: the upstream
 |---|---|---|---|
 | A-01 | With two linked referents (a C5 violation), the harness applied the assertion shapes to both, so a single mutation also produced C1 and C2 findings on an IRI the assertion graph does not describe | S5, mutation C5b | `npfdo_validate.py`: when more than one referent is linked, the assertion shapes target only the linked IRIs the assertion graph describes (all of them if it describes none). Findings stay at their root cause; the verdict is unchanged (non-conformant on C5) |
 
+| A-04 | The creation-date pubinfo template `RALmzq…`, linked in v0.1 and in the pinned list, types its timestamp as a string; `check-template` then reports every `xsd:dateTime` timestamp as an ERROR (block 1, steps 8a and 8c) | O4 | Removed from `reference/pinned.md` §2 and `reference/record-skeleton.trig`; the upstream default list names "License" and "Creator" only. With the link removed, all four O4 variants comply (block 1 step 8c, second run) |
+
 ### Files
 
 - `skills/npfdo-mint/SKILL.md`: rewritten for the above.
