@@ -1,15 +1,15 @@
 <!--
 AUTHOR: Erik Schultes (ORCID: 0000-0001-8888-635X)
 SESSION: Making MAC FAIR/Dec 9 webinar preparations
-DATE: 2026-12-02
+DATE: 2026-12-03
 URL: https://claude.ai/chat/24d3d469-5ca3-4442-8c01-1029a773c888
-CREATED_AT: P07/R07 (block 1 results at P77/R77)
-DESCRIPTION: Acceptance record for npfdo-mint v0.1.1 against reference/acceptance.md. Static part (S1 to S8) complete; online part: O2 to O4 pass (block 1, 2 December), O1 partly, O5 and O6 pending (block 2).
+CREATED_AT: P07/R07 (block 1 results at P77/R77; block 2 and verdict at P129/R129)
+DESCRIPTION: Acceptance record for npfdo-mint v0.1.1 against reference/acceptance.md. Static part (S1 to S8) complete; online part O1 to O6 pass (blocks 1 and 2, 2 and 3 December). Verdict: accepted.
 -->
 
 # Acceptance record, npfdo-mint v0.1.1
 
-**Status.** Static tests S1 to S8: **pass** (one fix, A-01, applied to the skill during the run). Online tests: O2, O3 and O4 pass (block 1); O1 partly; O5, O6 and the rest of O1 pending (block 2). v0.1.1 is not accepted until O1 to O6 pass; no minting instruction is
+**Status.** Static tests S1 to S8: **pass** (one fix, A-01, applied to the skill during the run). Online tests O1 to O6: **pass** (blocks 1 and 2). **v0.1.1 is accepted** (rc2 bytes). Minting instructions follow the release; no minting instruction is
 issued before.
 
 ## Static run
@@ -52,6 +52,26 @@ Further findings recorded for the drafts, not the skill:
 - the shape drafts named template #2, whose closed type list rejects `sh:NodeShape`, and linked `RALmzq…`; both corrected (#13 named, link removed);
 - `python3 -I` ignores user-installed libraries; every block now uses a private environment.
 
-## Online run, part 2 (pending)
+## Online run, part 2 (block 2 v0.2, 3 December 2026, 09:07 to 09:55 UTC, author's Mac)
 
-O1 (install half), O4 for #13 (A-03), O5 and O6 run in block 2 on release candidate rc2 (rc1 plus fix A-04).
+| Item | Value |
+|---|---|
+| Candidate | `npfdo-mint-0.1.1-rc2.zip`, SHA-256 `830bd6f6…db76`, 26 794 bytes (rc1 plus fix A-04) |
+| Dependency | nanopub skill updated to upstream `60203d8`: `SKILL.md` `65aab452…f734`, tree manifest `df19a1dd…0bf5`, 1936 files; the September copy (`fac74eb`) kept in `out/` |
+| Tools | nanopub-java 1.102.1; pySHACL 0.40.2 and rdflib 7.6.0 in a private environment |
+| Evidence | `block02_out.zip` (19 files), verified in this chat; the O5 session transcript (`O5_transcript.txt`) |
+
+| ID | Result | Evidence |
+|---|---|---|
+| O1 (install) | **pass.** Installed tree identical to rc2, file by file | `out/0b_rc2_sha.txt`, `out/0b_install.txt` |
+| O4, A-03 | **pass.** Assertion meta-template head `RAsEoQ5Q…` (superseded `RAgeON_v…` on 2 December, backward compatible); #13 COMPLIES; a variant of #4 made from #13 and #12 COMPLIES in both graphs | `out/01_*.txt` |
+| O6 | **pass.** Chain head of #4 resolved (itself); successor keeps the referent IRI, adds `npx:supersedes`, changes only the description; shapes CONFORMANT before and after `udtime`; `check-template` COMPLIES; signed only on the author's word; same key as #4 (SHA-256 of the `npx:hasPublicKey` statement `b0244502…f52e` in both, checked by the agent and independently); `check -v` clean; `check --network` exit 0; gate command printed, not run; signed file deleted. The agent itself found that #4 exists only on the live network and that a test-network supersession is impossible under the same-network rule, and asked rather than chose (local dry run) | `out/O6_signed_copy_for_inspection.trig.txt`, `o6/` |
+| O5 | **pass.** Fresh session, empty folder, one-sentence request for "ms Dataset 1.docx". The agent searched for existing records on both networks (none); read the file; elicited every declaration, refusing to accept a licence on the author's behalf and proposing (not choosing) identity and FAIA; consulted records #4 and #9, the specification and the repository unprompted; wrote the access status from the EU table (core §5.4); shapes CONFORMANT; `udtime`; signed on the author's word; `signedBy`, `check -v` and `check --network` clean; gate command printed, not run; signed file deleted. Checksum in the record equals block 1's independent measurement. **Interventions:** permission 1 (download to Claude Code's scratch folder, granted); declarations 9; decision 1 (classification of template #2's closed type list as "unpublished template", already settled by decision D2); **knowledge 0** | `out/O5_*` |
+
+**Verdict.** S1 to S8 and O1 to O6 pass. **npfdo-mint v0.1.1 is accepted** as the rc2 bytes (`830bd6f6…db76`). Under A-02 the release is made with exactly these bytes, and the served asset's SHA-256 is checked against them.
+
+**Observations (not blocking; for v0.1.2).**
+1. The skill should state its tested library versions (pySHACL 0.40.2, rdflib 7.6.0) and recommend a private environment: `python3 -I` ignores user-installed libraries (block 1).
+2. Template #2's closed type list flags every open type until #13 is published; the skill classifies the finding correctly but leaves the decision to the author. Resolved by signing round 1.
+3. The key fingerprint `fbdab8f2…` recorded in npfdo Chat D is the SHA-256 of the public-key statement without its `npx:` prefix; with the prefix it is `b0244502…`. Same key.
+4. Block 2's independent key check contained a faulty `sed`; corrected in the block file. A fault of the instructions, not of the skill.
